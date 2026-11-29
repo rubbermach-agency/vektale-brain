@@ -1,0 +1,499 @@
+{
+  "format": "vektale-scene",
+  "version": 1,
+  "id": "acceptance-science",
+  "name": "Earth's journey around the Sun",
+  "canvas": {
+    "width": 1280,
+    "height": 720,
+    "fps": 24,
+    "duration": 15
+  },
+  "layers": [
+    {
+      "id": "space",
+      "name": "Deep space",
+      "visible": true,
+      "locked": false,
+      "objects": [
+        {
+          "id": "sky",
+          "type": "rect",
+          "transform": {
+            "x": 640,
+            "y": 360
+          },
+          "width": 1280,
+          "height": 720,
+          "fill": "#111631"
+        },
+        {
+          "id": "star-0",
+          "type": "ellipse",
+          "transform": {
+            "x": 41,
+            "y": 29
+          },
+          "width": 4,
+          "height": 4,
+          "fill": "#B7C8FF"
+        },
+        {
+          "id": "star-1",
+          "type": "ellipse",
+          "transform": {
+            "x": 234,
+            "y": 156
+          },
+          "width": 4,
+          "height": 4,
+          "fill": "#B7C8FF"
+        },
+        {
+          "id": "star-2",
+          "type": "ellipse",
+          "transform": {
+            "x": 427,
+            "y": 283
+          },
+          "width": 4,
+          "height": 4,
+          "fill": "#B7C8FF"
+        },
+        {
+          "id": "star-3",
+          "type": "ellipse",
+          "transform": {
+            "x": 620,
+            "y": 410
+          },
+          "width": 4,
+          "height": 4,
+          "fill": "#B7C8FF"
+        },
+        {
+          "id": "star-4",
+          "type": "ellipse",
+          "transform": {
+            "x": 813,
+            "y": 537
+          },
+          "width": 4,
+          "height": 4,
+          "fill": "#B7C8FF"
+        },
+        {
+          "id": "star-5",
+          "type": "ellipse",
+          "transform": {
+            "x": 1006,
+            "y": 664
+          },
+          "width": 4,
+          "height": 4,
+          "fill": "#B7C8FF"
+        },
+        {
+          "id": "star-6",
+          "type": "ellipse",
+          "transform": {
+            "x": 1199,
+            "y": 71
+          },
+          "width": 4,
+          "height": 4,
+          "fill": "#B7C8FF"
+        },
+        {
+          "id": "star-7",
+          "type": "ellipse",
+          "transform": {
+            "x": 112,
+            "y": 198
+          },
+          "width": 4,
+          "height": 4,
+          "fill": "#B7C8FF"
+        },
+        {
+          "id": "star-8",
+          "type": "ellipse",
+          "transform": {
+            "x": 305,
+            "y": 325
+          },
+          "width": 4,
+          "height": 4,
+          "fill": "#B7C8FF"
+        },
+        {
+          "id": "star-9",
+          "type": "ellipse",
+          "transform": {
+            "x": 498,
+            "y": 452
+          },
+          "width": 4,
+          "height": 4,
+          "fill": "#B7C8FF"
+        },
+        {
+          "id": "star-10",
+          "type": "ellipse",
+          "transform": {
+            "x": 691,
+            "y": 579
+          },
+          "width": 4,
+          "height": 4,
+          "fill": "#B7C8FF"
+        },
+        {
+          "id": "star-11",
+          "type": "ellipse",
+          "transform": {
+            "x": 884,
+            "y": 706
+          },
+          "width": 4,
+          "height": 4,
+          "fill": "#B7C8FF"
+        },
+        {
+          "id": "star-12",
+          "type": "ellipse",
+          "transform": {
+            "x": 1077,
+            "y": 113
+          },
+          "width": 4,
+          "height": 4,
+          "fill": "#B7C8FF"
+        },
+        {
+          "id": "star-13",
+          "type": "ellipse",
+          "transform": {
+            "x": 1270,
+            "y": 240
+          },
+          "width": 4,
+          "height": 4,
+          "fill": "#B7C8FF"
+        },
+        {
+          "id": "star-14",
+          "type": "ellipse",
+          "transform": {
+            "x": 183,
+            "y": 367
+          },
+          "width": 4,
+          "height": 4,
+          "fill": "#B7C8FF"
+        },
+        {
+          "id": "star-15",
+          "type": "ellipse",
+          "transform": {
+            "x": 376,
+            "y": 494
+          },
+          "width": 4,
+          "height": 4,
+          "fill": "#B7C8FF"
+        },
+        {
+          "id": "star-16",
+          "type": "ellipse",
+          "transform": {
+            "x": 569,
+            "y": 621
+          },
+          "width": 4,
+          "height": 4,
+          "fill": "#B7C8FF"
+        },
+        {
+          "id": "star-17",
+          "type": "ellipse",
+          "transform": {
+            "x": 762,
+            "y": 28
+          },
+          "width": 4,
+          "height": 4,
+          "fill": "#B7C8FF"
+        },
+        {
+          "id": "star-18",
+          "type": "ellipse",
+          "transform": {
+            "x": 955,
+            "y": 155
+          },
+          "width": 4,
+          "height": 4,
+          "fill": "#B7C8FF"
+        },
+        {
+          "id": "star-19",
+          "type": "ellipse",
+          "transform": {
+            "x": 1148,
+            "y": 282
+          },
+          "width": 4,
+          "height": 4,
+          "fill": "#B7C8FF"
+        },
+        {
+          "id": "star-20",
+          "type": "ellipse",
+          "transform": {
+            "x": 61,
+            "y": 409
+          },
+          "width": 4,
+          "height": 4,
+          "fill": "#B7C8FF"
+        },
+        {
+          "id": "star-21",
+          "type": "ellipse",
+          "transform": {
+            "x": 254,
+            "y": 536
+          },
+          "width": 4,
+          "height": 4,
+          "fill": "#B7C8FF"
+        },
+        {
+          "id": "star-22",
+          "type": "ellipse",
+          "transform": {
+            "x": 447,
+            "y": 663
+          },
+          "width": 4,
+          "height": 4,
+          "fill": "#B7C8FF"
+        },
+        {
+          "id": "star-23",
+          "type": "ellipse",
+          "transform": {
+            "x": 640,
+            "y": 70
+          },
+          "width": 4,
+          "height": 4,
+          "fill": "#B7C8FF"
+        }
+      ]
+    },
+    {
+      "id": "orbit-layer",
+      "name": "Orbital path",
+      "visible": true,
+      "locked": false,
+      "objects": [
+        {
+          "id": "orbit",
+          "type": "path",
+          "transform": {
+            "x": 0,
+            "y": 0
+          },
+          "points": [
+            [
+              640,
+              360
+            ],
+            [
+              805,
+              270
+            ],
+            [
+              970,
+              360
+            ],
+            [
+              805,
+              450
+            ]
+          ],
+          "closed": true,
+          "fill": null,
+          "stroke": {
+            "color": "#6372A8",
+            "width": 3
+          }
+        }
+      ]
+    },
+    {
+      "id": "bodies",
+      "name": "Celestial bodies",
+      "visible": true,
+      "locked": false,
+      "objects": [
+        {
+          "id": "sun",
+          "type": "ellipse",
+          "transform": {
+            "x": 640,
+            "y": 360
+          },
+          "width": 142,
+          "height": 142,
+          "fill": "#FFB83E",
+          "keyframes": [
+            {
+              "time": 0,
+              "property": "scaleX",
+              "value": 1
+            },
+            {
+              "time": 7.5,
+              "property": "scaleX",
+              "value": 1.12,
+              "easing": "easeInOut"
+            },
+            {
+              "time": 15,
+              "property": "scaleX",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "id": "earth",
+          "type": "ellipse",
+          "transform": {
+            "x": 805,
+            "y": 270
+          },
+          "width": 72,
+          "height": 72,
+          "fill": "#4AB8FF",
+          "keyframes": [
+            {
+              "time": 0,
+              "property": "x",
+              "value": 805
+            },
+            {
+              "time": 7.5,
+              "property": "x",
+              "value": 970,
+              "easing": "easeInOut"
+            },
+            {
+              "time": 15,
+              "property": "x",
+              "value": 805
+            },
+            {
+              "time": 0,
+              "property": "y",
+              "value": 270
+            },
+            {
+              "time": 7.5,
+              "property": "y",
+              "value": 360
+            },
+            {
+              "time": 15,
+              "property": "y",
+              "value": 270
+            }
+          ]
+        },
+        {
+          "id": "moon",
+          "type": "ellipse",
+          "transform": {
+            "x": 843,
+            "y": 261
+          },
+          "width": 19,
+          "height": 19,
+          "fill": "#E7EAF3",
+          "keyframes": [
+            {
+              "time": 0,
+              "property": "x",
+              "value": 843
+            },
+            {
+              "time": 7.5,
+              "property": "x",
+              "value": 1008,
+              "easing": "easeInOut"
+            },
+            {
+              "time": 15,
+              "property": "x",
+              "value": 843
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "labels",
+      "name": "Labels",
+      "visible": true,
+      "locked": false,
+      "objects": [
+        {
+          "id": "title",
+          "type": "text",
+          "transform": {
+            "x": 640,
+            "y": 68
+          },
+          "text": "A YEAR IN MOTION",
+          "fontSize": 42,
+          "fill": "#FFD166"
+        },
+        {
+          "id": "earth-label",
+          "type": "text",
+          "transform": {
+            "x": 930,
+            "y": 208
+          },
+          "text": "EARTH",
+          "fontSize": 26,
+          "fill": "#F7F1FF"
+        },
+        {
+          "id": "sun-label",
+          "type": "text",
+          "transform": {
+            "x": 640,
+            "y": 468
+          },
+          "text": "SUN",
+          "fontSize": 26,
+          "fill": "#F7F1FF"
+        },
+        {
+          "id": "caption",
+          "type": "text",
+          "transform": {
+            "x": 640,
+            "y": 650
+          },
+          "text": "Gravity shapes the path. Inertia keeps the world moving.",
+          "fontSize": 25,
+          "fill": "#F7F1FF"
+        }
+      ]
+    }
+  ]
+}

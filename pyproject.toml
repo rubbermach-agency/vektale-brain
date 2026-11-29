@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vektale-brain"
+version = "1.0.0"
+description = "VEKTALE Brain 1.0 — Standalone local-first AI video-generation engine, CLI, SDK, and loopback API"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+render = ["numpy", "pillow", "resvg_py==0.5.0"]
+voice = ["pocket-tts", "torch", "safetensors"]
+full = ["numpy", "pillow", "resvg_py==0.5.0", "psutil", "pocket-tts", "torch", "safetensors"]
+
+[project.scripts]
+vektale-brain = "vektale_brain.__main__:main"
+
+[tool.setuptools]
+packages = [
+    "vektale_brain",
+    "vektale",
+    "vektale_renderer",
+    "vektale_audio",
+    "vektale_speech",
+    "tools",
+    "assets",
+]
+py-modules = ["inkscript"]
+include-package-data = false
+
+[tool.setuptools.package-data]
+vektale_brain = ["_meme_runtime.py", "runtime-manifest.json", "NOTICE", "LICENSE-APACHE-2.0.txt", "LICENSE_SCOPE.md", "THIRD_PARTY_NOTICES.md"]
+vektale_speech = ["voices.json"]
+assets = ["README.md", "registry.json", "cloud01.svg", "library/LICENSE", "library/catalog.json", "library/**/*.svg", "svg_library/manifest.json", "svg_library/tabler/LICENSE", "svg_library/tabler/**/*.svg"]

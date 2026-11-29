@@ -1,0 +1,1487 @@
+{
+  "format": "vektale-scene",
+  "version": 2,
+  "id": "mission02-urban-character",
+  "name": "Mission 02: articulated character in urban world",
+  "canvas": {
+    "width": 1280,
+    "height": 720,
+    "fps": 24,
+    "duration": 5.0
+  },
+  "layers": [
+    {
+      "id": "sky",
+      "name": "Sky",
+      "visible": true,
+      "locked": false,
+      "depth": 0,
+      "parallax": 0.04,
+      "objects": [
+        {
+          "id": "urban-001",
+          "type": "rect",
+          "transform": {
+            "x": 640.0,
+            "y": 360.0,
+            "scaleX": 1,
+            "scaleY": 1
+          },
+          "fill": "#18243B",
+          "width": 1280,
+          "height": 720
+        }
+      ]
+    },
+    {
+      "id": "skyline",
+      "name": "Skyline",
+      "visible": true,
+      "locked": false,
+      "depth": 1,
+      "parallax": 0.25,
+      "objects": [
+        {
+          "id": "urban-002",
+          "type": "rect",
+          "transform": {
+            "x": 49.23,
+            "y": 462.32,
+            "scaleX": 1,
+            "scaleY": 1
+          },
+          "fill": "#455B75",
+          "width": 70.89,
+          "height": 315.36
+        },
+        {
+          "id": "urban-003",
+          "type": "rect",
+          "transform": {
+            "x": 49.23,
+            "y": 324,
+            "scaleX": 1,
+            "scaleY": 1
+          },
+          "fill": "#F5C96A",
+          "width": 8.51,
+          "height": 8
+        },
+        {
+          "id": "urban-004",
+          "type": "rect",
+          "transform": {
+            "x": 49.23,
+            "y": 376,
+            "scaleX": 1,
+            "scaleY": 1
+          },
+          "fill": "#F5C96A",
+          "width": 8.51,
+          "height": 8
+        },
+        {
+          "id": "urban-005",
+          "type": "rect",
+          "transform": {
+            "x": 49.23,
+            "y": 428,
+            "scaleX": 1,
+            "scaleY": 1
+          },
+          "fill": "#F5C96A",
+          "width": 8.51,
+          "height": 8
+        },
+        {
+          "id": "urban-006",
+          "type": "rect",
+          "transform": {
+            "x": 49.23,
+            "y": 480,
+            "scaleX": 1,
+            "scaleY": 1
+          },
+          "fill": "#F5C96A",
+          "width": 8.51,
+          "height": 8
+        },
+        {
+          "id": "urban-007",
+          "type": "rect",
+          "transform": {
+            "x": 49.23,
+            "y": 532,
+            "scaleX": 1,
+            "scaleY": 1
+          },
+          "fill": "#F5C96A",
+          "width": 8.51,
+          "height": 8
+        },
+        {
+          "id": "urban-008",
+          "type": "rect",
+          "transform": {
+            "x": 49.23,
+            "y": 584,
+            "scaleX": 1,
+            "scaleY": 1
+          },
+          "fill": "#F5C96A",
+          "width": 8.51,
+          "height": 8
+        },
+        {
+          "id": "urban-009",
+          "type": "rect",
+          "transform": {
+            "x": 147.69,
+            "y": 493.48,
+            "scaleX": 1,
+            "scaleY": 1
+          },
+          "fill": "#455B75",
+          "width": 70.89,
+          "height": 253.05
+        },
+        {
+          "id": "urban-010",
+          "type": "rect",
+          "transform": {
+            "x": 147.69,
+            "y": 386,
+            "scaleX": 1,
+            "scaleY": 1
+          },
+          "fill": "#F5C96A",
+          "width": 8.51,
+          "height": 8
+        },
+        {
+          "id": "urban-011",
+          "type": "rect",
+          "transform": {
+            "x": 147.69,
+            "y": 438,
+            "scaleX": 1,
+            "scaleY": 1
+          },
+          "fill": "#F5C96A",
+          "width": 8.51,
+          "height": 8
+        },
+        {
+          "id": "urban-012",
+          "type": "rect",
+          "transform": {
+            "x": 147.69,
+            "y": 490,
+            "scaleX": 1,
+            "scaleY": 1
+          },
+          "fill": "#F5C96A",
+          "width": 8.51,
+          "height": 8
+        },
+        {
+          "id": "urban-013",
+          "type": "rect",
+          "transform": {
+            "x": 147.69,
+            "y": 542,
+            "scaleX": 1,
+            "scaleY": 1
+          },
+          "fill": "#F5C96A",
+          "width": 8.51,
+          "height": 8
+        },
+        {
+          "id": "urban-014",
+          "type": "rect",
+          "transform": {
+            "x": 147.69,
+            "y": 594,
+            "scaleX": 1,
+            "scaleY": 1
+          },
+          "fill": "#F5C96A",
+          "width": 8.51,
+          "height": 8
+        },
+        {
+          "id": "urban-015",
+          "type": "rect",
+          "transform": {
+            "x": 246.15,
+            "y": 550.14,
+            "scaleX": 1,
+            "scaleY": 1
+          },
+          "fill": "#455B75",
+          "width": 70.89,
+          "height": 139.72
+        },
+        {
+          "id": "urban-016",
+          "type": "rect",
+          "transform": {
+            "x": 246.15,
+            "y": 500,
+            "scaleX": 1,
+            "scaleY": 1
+          },
+          "fill": "#F5C96A",
+          "width": 8.51,
+          "height": 8
+        },
+        {
+          "id": "urban-017",
+          "type": "rect",
+          "transform": {
+            "x": 246.15,
+            "y": 552,
+            "scaleX": 1,
+            "scaleY": 1
+          },
+          "fill": "#F5C96A",
+          "width": 8.51,
+          "height": 8
+        },
+        {
+          "id": "urban-018",
+          "type": "rect",
+          "transform": {
+            "x": 246.15,
+            "y": 604,
+            "scaleX": 1,
+            "scaleY": 1
+          },
+          "fill": "#F5C96A",
+          "width": 8.51,
+          "height": 8
+        },
+        {
+          "id": "urban-019",
+          "type": "rect",
+          "transform": {
+            "x": 344.62,
+            "y": 486.65,
+            "scaleX": 1,
+            "scaleY": 1
+          },
+          "fill": "#455B75",
+          "width": 70.89,
+          "height": 266.69
+        },
+        {
+          "id": "urban-020",
+          "type": "rect",
+          "transform": {
+            "x": 344.62,
+            "y": 373,
+            "scaleX": 1,
+            "scaleY": 1
+          },
+          "fill": "#F5C96A",
+          "width": 8.51,
+          "height": 8
+        },
+        {
+          "id": "urban-021",
+          "type": "rect",
+          "transform": {
+            "x": 344.62,
+            "y": 425,
+            "scaleX": 1,
+            "scaleY": 1
+          },
+          "fill": "#F5C96A",
+          "width": 8.51,
+          "height": 8
+        },
+        {
+          "id": "urban-022",
+          "type": "rect",
+          "transform": {
+            "x": 344.62,
+            "y": 477,
+            "scaleX": 1,
+            "scaleY": 1
+          },
+          "fill": "#F5C96A",
+          "width": 8.51,
+          "height": 8
+        },
+        {
+          "id": "urban-023",
+          "type": "rect",
+          "transform": {
+            "x": 344.62,
+            "y": 529,
+            "scaleX": 1,
+            "scaleY": 1
+          },
+          "fill": "#F5C96A",
+          "width": 8.51,
+          "height": 8
+        },
+        {
+          "id": "urban-024",
+          "type": "rect",
+          "transform": {
+            "x": 344.62,
+            "y": 581,
+            "scaleX": 1,
+            "scaleY": 1
+          },
+          "fill": "#F5C96A",
+          "width": 8.51,
+          "height": 8
+        },
+        {
+          "id": "urban-025",
+          "type": "rect",
+          "transform": {
+            "x": 443.08,
+            "y": 523.54,
+            "scaleX": 1,
+            "scaleY": 1
+          },
+          "fill": "#455B75",
+          "width": 70.89,
+          "height": 192.93
+        },
+        {
+          "id": "urban-026",
+          "type": "rect",
+          "transform": {
+            "x": 443.08,
+            "y": 447,
+            "scaleX": 1,
+            "scaleY": 1
+          },
+          "fill": "#F5C96A",
+          "width": 8.51,
+          "height": 8
+        },
+        {
+          "id": "urban-027",
+          "type": "rect",
+          "transform": {
+            "x": 443.08,
+            "y": 499,
+            "scaleX": 1,
+            "scaleY": 1
+          },
+          "fill": "#F5C96A",
+          "width": 8.51,
+          "height": 8
+        },
+        {
+          "id": "urban-028",
+          "type": "rect",
+          "transform": {
+            "x": 443.08,
+            "y": 551,
+            "scaleX": 1,
+            "scaleY": 1
+          },
+          "fill": "#F5C96A",
+          "width": 8.51,
+          "height": 8
+        },
+        {
+          "id": "urban-029",
+          "type": "rect",
+          "transform": {
+            "x": 443.08,
+            "y": 603,
+            "scaleX": 1,
+            "scaleY": 1
+          },
+          "fill": "#F5C96A",
+          "width": 8.51,
+          "height": 8
+        },
+        {
+          "id": "urban-030",
+          "type": "rect",
+          "transform": {
+            "x": 541.54,
+            "y": 504.18,
+            "scaleX": 1,
+            "scaleY": 1
+          },
+          "fill": "#455B75",
+          "width": 70.89,
+          "height": 231.64
+        },
+        {
+          "id": "urban-031",
+          "type": "rect",
+          "transform": {
+            "x": 541.54,
+            "y": 408,
+            "scaleX": 1,
+            "scaleY": 1
+          },
+          "fill": "#F5C96A",
+          "width": 8.51,
+          "height": 8
+        },
+        {
+          "id": "urban-032",
+          "type": "rect",
+          "transform": {
+            "x": 541.54,
+            "y": 460,
+            "scaleX": 1,
+            "scaleY": 1
+          },
+          "fill": "#F5C96A",
+          "width": 8.51,
+          "height": 8
+        },
+        {
+          "id": "urban-033",
+          "type": "rect",
+          "transform": {
+            "x": 541.54,
+            "y": 512,
+            "scaleX": 1,
+            "scaleY": 1
+          },
+          "fill": "#F5C96A",
+          "width": 8.51,
+          "height": 8
+        },
+        {
+          "id": "urban-034",
+          "type": "rect",
+          "transform": {
+            "x": 541.54,
+            "y": 564,
+            "scaleX": 1,
+            "scaleY": 1
+          },
+          "fill": "#F5C96A",
+          "width": 8.51,
+          "height": 8
+        },
+        {
+          "id": "urban-035",
+          "type": "rect",
+          "transform": {
+            "x": 640.0,
+            "y": 454.39,
+            "scaleX": 1,
+            "scaleY": 1
+          },
+          "fill": "#455B75",
+          "width": 70.89,
+          "height": 331.22
+        },
+        {
+          "id": "urban-036",
+          "type": "rect",
+          "transform": {
+            "x": 640.0,
+            "y": 308,
+            "scaleX": 1,
+            "scaleY": 1
+          },
+          "fill": "#F5C96A",
+          "width": 8.51,
+          "height": 8
+        },
+        {
+          "id": "urban-037",
+          "type": "rect",
+          "transform": {
+            "x": 640.0,
+            "y": 360,
+            "scaleX": 1,
+            "scaleY": 1
+          },
+          "fill": "#F5C96A",
+          "width": 8.51,
+          "height": 8
+        },
+        {
+          "id": "urban-038",
+          "type": "rect",
+          "transform": {
+            "x": 640.0,
+            "y": 412,
+            "scaleX": 1,
+            "scaleY": 1
+          },
+          "fill": "#F5C96A",
+          "width": 8.51,
+          "height": 8
+        },
+        {
+          "id": "urban-039",
+          "type": "rect",
+          "transform": {
+            "x": 640.0,
+            "y": 464,
+            "scaleX": 1,
+            "scaleY": 1
+          },
+          "fill": "#F5C96A",
+          "width": 8.51,
+          "height": 8
+        },
+        {
+          "id": "urban-040",
+          "type": "rect",
+          "transform": {
+            "x": 640.0,
+            "y": 516,
+            "scaleX": 1,
+            "scaleY": 1
+          },
+          "fill": "#F5C96A",
+          "width": 8.51,
+          "height": 8
+        },
+        {
+          "id": "urban-041",
+          "type": "rect",
+          "transform": {
+            "x": 640.0,
+            "y": 568,
+            "scaleX": 1,
+            "scaleY": 1
+          },
+          "fill": "#F5C96A",
+          "width": 8.51,
+          "height": 8
+        },
+        {
+          "id": "urban-042",
+          "type": "rect",
+          "transform": {
+            "x": 738.46,
+            "y": 553.32,
+            "scaleX": 1,
+            "scaleY": 1
+          },
+          "fill": "#455B75",
+          "width": 70.89,
+          "height": 133.36
+        },
+        {
+          "id": "urban-043",
+          "type": "rect",
+          "transform": {
+            "x": 738.46,
+            "y": 506,
+            "scaleX": 1,
+            "scaleY": 1
+          },
+          "fill": "#F5C96A",
+          "width": 8.51,
+          "height": 8
+        },
+        {
+          "id": "urban-044",
+          "type": "rect",
+          "transform": {
+            "x": 738.46,
+            "y": 558,
+            "scaleX": 1,
+            "scaleY": 1
+          },
+          "fill": "#F5C96A",
+          "width": 8.51,
+          "height": 8
+        },
+        {
+          "id": "urban-045",
+          "type": "rect",
+          "transform": {
+            "x": 836.92,
+            "y": 519.19,
+            "scaleX": 1,
+            "scaleY": 1
+          },
+          "fill": "#455B75",
+          "width": 70.89,
+          "height": 201.63
+        },
+        {
+          "id": "urban-046",
+          "type": "rect",
+          "transform": {
+            "x": 836.92,
+            "y": 438,
+            "scaleX": 1,
+            "scaleY": 1
+          },
+          "fill": "#F5C96A",
+          "width": 8.51,
+          "height": 8
+        },
+        {
+          "id": "urban-047",
+          "type": "rect",
+          "transform": {
+            "x": 836.92,
+            "y": 490,
+            "scaleX": 1,
+            "scaleY": 1
+          },
+          "fill": "#F5C96A",
+          "width": 8.51,
+          "height": 8
+        },
+        {
+          "id": "urban-048",
+          "type": "rect",
+          "transform": {
+            "x": 836.92,
+            "y": 542,
+            "scaleX": 1,
+            "scaleY": 1
+          },
+          "fill": "#F5C96A",
+          "width": 8.51,
+          "height": 8
+        },
+        {
+          "id": "urban-049",
+          "type": "rect",
+          "transform": {
+            "x": 836.92,
+            "y": 594,
+            "scaleX": 1,
+            "scaleY": 1
+          },
+          "fill": "#F5C96A",
+          "width": 8.51,
+          "height": 8
+        },
+        {
+          "id": "urban-050",
+          "type": "rect",
+          "transform": {
+            "x": 935.38,
+            "y": 451.47,
+            "scaleX": 1,
+            "scaleY": 1
+          },
+          "fill": "#455B75",
+          "width": 70.89,
+          "height": 337.06
+        },
+        {
+          "id": "urban-051",
+          "type": "rect",
+          "transform": {
+            "x": 935.38,
+            "y": 302,
+            "scaleX": 1,
+            "scaleY": 1
+          },
+          "fill": "#F5C96A",
+          "width": 8.51,
+          "height": 8
+        },
+        {
+          "id": "urban-052",
+          "type": "rect",
+          "transform": {
+            "x": 935.38,
+            "y": 354,
+            "scaleX": 1,
+            "scaleY": 1
+          },
+          "fill": "#F5C96A",
+          "width": 8.51,
+          "height": 8
+        },
+        {
+          "id": "urban-053",
+          "type": "rect",
+          "transform": {
+            "x": 935.38,
+            "y": 406,
+            "scaleX": 1,
+            "scaleY": 1
+          },
+          "fill": "#F5C96A",
+          "width": 8.51,
+          "height": 8
+        },
+        {
+          "id": "urban-054",
+          "type": "rect",
+          "transform": {
+            "x": 935.38,
+            "y": 458,
+            "scaleX": 1,
+            "scaleY": 1
+          },
+          "fill": "#F5C96A",
+          "width": 8.51,
+          "height": 8
+        },
+        {
+          "id": "urban-055",
+          "type": "rect",
+          "transform": {
+            "x": 935.38,
+            "y": 510,
+            "scaleX": 1,
+            "scaleY": 1
+          },
+          "fill": "#F5C96A",
+          "width": 8.51,
+          "height": 8
+        },
+        {
+          "id": "urban-056",
+          "type": "rect",
+          "transform": {
+            "x": 935.38,
+            "y": 562,
+            "scaleX": 1,
+            "scaleY": 1
+          },
+          "fill": "#F5C96A",
+          "width": 8.51,
+          "height": 8
+        },
+        {
+          "id": "urban-057",
+          "type": "rect",
+          "transform": {
+            "x": 1033.85,
+            "y": 532.64,
+            "scaleX": 1,
+            "scaleY": 1
+          },
+          "fill": "#455B75",
+          "width": 70.89,
+          "height": 174.72
+        },
+        {
+          "id": "urban-058",
+          "type": "rect",
+          "transform": {
+            "x": 1033.85,
+            "y": 465,
+            "scaleX": 1,
+            "scaleY": 1
+          },
+          "fill": "#F5C96A",
+          "width": 8.51,
+          "height": 8
+        },
+        {
+          "id": "urban-059",
+          "type": "rect",
+          "transform": {
+            "x": 1033.85,
+            "y": 517,
+            "scaleX": 1,
+            "scaleY": 1
+          },
+          "fill": "#F5C96A",
+          "width": 8.51,
+          "height": 8
+        },
+        {
+          "id": "urban-060",
+          "type": "rect",
+          "transform": {
+            "x": 1033.85,
+            "y": 569,
+            "scaleX": 1,
+            "scaleY": 1
+          },
+          "fill": "#F5C96A",
+          "width": 8.51,
+          "height": 8
+        },
+        {
+          "id": "urban-061",
+          "type": "rect",
+          "transform": {
+            "x": 1132.31,
+            "y": 479.05,
+            "scaleX": 1,
+            "scaleY": 1
+          },
+          "fill": "#455B75",
+          "width": 70.89,
+          "height": 281.9
+        },
+        {
+          "id": "urban-062",
+          "type": "rect",
+          "transform": {
+            "x": 1132.31,
+            "y": 358,
+            "scaleX": 1,
+            "scaleY": 1
+          },
+          "fill": "#F5C96A",
+          "width": 8.51,
+          "height": 8
+        },
+        {
+          "id": "urban-063",
+          "type": "rect",
+          "transform": {
+            "x": 1132.31,
+            "y": 410,
+            "scaleX": 1,
+            "scaleY": 1
+          },
+          "fill": "#F5C96A",
+          "width": 8.51,
+          "height": 8
+        },
+        {
+          "id": "urban-064",
+          "type": "rect",
+          "transform": {
+            "x": 1132.31,
+            "y": 462,
+            "scaleX": 1,
+            "scaleY": 1
+          },
+          "fill": "#F5C96A",
+          "width": 8.51,
+          "height": 8
+        },
+        {
+          "id": "urban-065",
+          "type": "rect",
+          "transform": {
+            "x": 1132.31,
+            "y": 514,
+            "scaleX": 1,
+            "scaleY": 1
+          },
+          "fill": "#F5C96A",
+          "width": 8.51,
+          "height": 8
+        },
+        {
+          "id": "urban-066",
+          "type": "rect",
+          "transform": {
+            "x": 1132.31,
+            "y": 566,
+            "scaleX": 1,
+            "scaleY": 1
+          },
+          "fill": "#F5C96A",
+          "width": 8.51,
+          "height": 8
+        },
+        {
+          "id": "urban-067",
+          "type": "rect",
+          "transform": {
+            "x": 1230.77,
+            "y": 532.8,
+            "scaleX": 1,
+            "scaleY": 1
+          },
+          "fill": "#455B75",
+          "width": 70.89,
+          "height": 174.41
+        },
+        {
+          "id": "urban-068",
+          "type": "rect",
+          "transform": {
+            "x": 1230.77,
+            "y": 465,
+            "scaleX": 1,
+            "scaleY": 1
+          },
+          "fill": "#F5C96A",
+          "width": 8.51,
+          "height": 8
+        },
+        {
+          "id": "urban-069",
+          "type": "rect",
+          "transform": {
+            "x": 1230.77,
+            "y": 517,
+            "scaleX": 1,
+            "scaleY": 1
+          },
+          "fill": "#F5C96A",
+          "width": 8.51,
+          "height": 8
+        },
+        {
+          "id": "urban-070",
+          "type": "rect",
+          "transform": {
+            "x": 1230.77,
+            "y": 569,
+            "scaleX": 1,
+            "scaleY": 1
+          },
+          "fill": "#F5C96A",
+          "width": 8.51,
+          "height": 8
+        }
+      ]
+    },
+    {
+      "id": "street",
+      "name": "Street",
+      "visible": true,
+      "locked": false,
+      "depth": 2,
+      "parallax": 1.0,
+      "objects": [
+        {
+          "id": "urban-071",
+          "type": "rect",
+          "transform": {
+            "x": 640.0,
+            "y": 675,
+            "scaleX": 1,
+            "scaleY": 1
+          },
+          "fill": "#18243B",
+          "width": 1280,
+          "height": 90
+        }
+      ]
+    },
+    {
+      "id": "character",
+      "name": "Character",
+      "visible": true,
+      "locked": false,
+      "depth": 3,
+      "parallax": 1.0,
+      "objects": [
+        {
+          "id": "traveler-instance",
+          "type": "instance",
+          "ref": "traveler",
+          "transform": {
+            "x": 260,
+            "y": 500
+          },
+          "keyframes": [
+            {
+              "time": 0,
+              "property": "x",
+              "value": 260
+            },
+            {
+              "time": 5.0,
+              "property": "x",
+              "value": 1020,
+              "easing": "easeInOut"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "definitions": {
+    "characters": [
+      {
+        "id": "traveler",
+        "name": "Traveler",
+        "root": {
+          "type": "procedural-rig",
+          "coordinate_system": "2d-y-down-degrees",
+          "joints": [
+            {
+              "name": "neck",
+              "parent": null,
+              "x": 0.0,
+              "y": 0.0,
+              "length": 0.0,
+              "angle": 0.0,
+              "min_angle": -180.0,
+              "max_angle": 180.0
+            },
+            {
+              "name": "hip",
+              "parent": "neck",
+              "x": 0.0,
+              "y": 48.0,
+              "length": 0.0,
+              "angle": 0.0,
+              "min_angle": -180.0,
+              "max_angle": 180.0
+            },
+            {
+              "name": "head",
+              "parent": "neck",
+              "x": 0.0,
+              "y": -28.0,
+              "length": 0.0,
+              "angle": 0.0,
+              "min_angle": -180.0,
+              "max_angle": 180.0
+            },
+            {
+              "name": "left_shoulder",
+              "parent": "neck",
+              "x": -22.0,
+              "y": 8.0,
+              "length": 0.0,
+              "angle": 0.0,
+              "min_angle": -180.0,
+              "max_angle": 180.0,
+              "keyframes": [
+                {
+                  "time": 0.0,
+                  "property": "angle",
+                  "value": 42.0,
+                  "easing": "linear"
+                },
+                {
+                  "time": 0.5,
+                  "property": "angle",
+                  "value": 27.0,
+                  "easing": "linear"
+                },
+                {
+                  "time": 1.0,
+                  "property": "angle",
+                  "value": 42.0,
+                  "easing": "linear"
+                },
+                {
+                  "time": 1.5,
+                  "property": "angle",
+                  "value": 57.0,
+                  "easing": "linear"
+                },
+                {
+                  "time": 2.0,
+                  "property": "angle",
+                  "value": 42.0,
+                  "easing": "linear"
+                },
+                {
+                  "time": 2.5,
+                  "property": "angle",
+                  "value": 27.0,
+                  "easing": "linear"
+                },
+                {
+                  "time": 3.0,
+                  "property": "angle",
+                  "value": 42.0,
+                  "easing": "linear"
+                },
+                {
+                  "time": 3.5,
+                  "property": "angle",
+                  "value": 57.0,
+                  "easing": "linear"
+                },
+                {
+                  "time": 4.0,
+                  "property": "angle",
+                  "value": 42.0,
+                  "easing": "linear"
+                },
+                {
+                  "time": 4.5,
+                  "property": "angle",
+                  "value": 27.0,
+                  "easing": "linear"
+                },
+                {
+                  "time": 5.0,
+                  "property": "angle",
+                  "value": 42.0,
+                  "easing": "linear"
+                }
+              ]
+            },
+            {
+              "name": "left_elbow",
+              "parent": "left_shoulder",
+              "x": -25.0,
+              "y": 0.0,
+              "length": 25.0,
+              "angle": 0.0,
+              "min_angle": -180.0,
+              "max_angle": 180.0
+            },
+            {
+              "name": "left_wrist",
+              "parent": "left_elbow",
+              "x": -23.0,
+              "y": 0.0,
+              "length": 23.0,
+              "angle": 0.0,
+              "min_angle": -180.0,
+              "max_angle": 180.0
+            },
+            {
+              "name": "right_shoulder",
+              "parent": "neck",
+              "x": 22.0,
+              "y": 8.0,
+              "length": 0.0,
+              "angle": 0.0,
+              "min_angle": -180.0,
+              "max_angle": 180.0,
+              "keyframes": [
+                {
+                  "time": 0.0,
+                  "property": "angle",
+                  "value": -42.0,
+                  "easing": "linear"
+                },
+                {
+                  "time": 0.5,
+                  "property": "angle",
+                  "value": -27.0,
+                  "easing": "linear"
+                },
+                {
+                  "time": 1.0,
+                  "property": "angle",
+                  "value": -42.0,
+                  "easing": "linear"
+                },
+                {
+                  "time": 1.5,
+                  "property": "angle",
+                  "value": -57.0,
+                  "easing": "linear"
+                },
+                {
+                  "time": 2.0,
+                  "property": "angle",
+                  "value": -42.0,
+                  "easing": "linear"
+                },
+                {
+                  "time": 2.5,
+                  "property": "angle",
+                  "value": -27.0,
+                  "easing": "linear"
+                },
+                {
+                  "time": 3.0,
+                  "property": "angle",
+                  "value": -42.0,
+                  "easing": "linear"
+                },
+                {
+                  "time": 3.5,
+                  "property": "angle",
+                  "value": -57.0,
+                  "easing": "linear"
+                },
+                {
+                  "time": 4.0,
+                  "property": "angle",
+                  "value": -42.0,
+                  "easing": "linear"
+                },
+                {
+                  "time": 4.5,
+                  "property": "angle",
+                  "value": -27.0,
+                  "easing": "linear"
+                },
+                {
+                  "time": 5.0,
+                  "property": "angle",
+                  "value": -42.0,
+                  "easing": "linear"
+                }
+              ]
+            },
+            {
+              "name": "right_elbow",
+              "parent": "right_shoulder",
+              "x": 25.0,
+              "y": 0.0,
+              "length": 25.0,
+              "angle": 0.0,
+              "min_angle": -180.0,
+              "max_angle": 180.0
+            },
+            {
+              "name": "right_wrist",
+              "parent": "right_elbow",
+              "x": 23.0,
+              "y": 0.0,
+              "length": 23.0,
+              "angle": 0.0,
+              "min_angle": -180.0,
+              "max_angle": 180.0
+            },
+            {
+              "name": "left_hip",
+              "parent": "hip",
+              "x": -12.0,
+              "y": 0.0,
+              "length": 0.0,
+              "angle": 0.0,
+              "min_angle": -180.0,
+              "max_angle": 180.0,
+              "keyframes": [
+                {
+                  "time": 0.0,
+                  "property": "angle",
+                  "value": 0.0,
+                  "easing": "linear"
+                },
+                {
+                  "time": 0.5,
+                  "property": "angle",
+                  "value": 23.0,
+                  "easing": "linear"
+                },
+                {
+                  "time": 1.0,
+                  "property": "angle",
+                  "value": 0.0,
+                  "easing": "linear"
+                },
+                {
+                  "time": 1.5,
+                  "property": "angle",
+                  "value": -23.0,
+                  "easing": "linear"
+                },
+                {
+                  "time": 2.0,
+                  "property": "angle",
+                  "value": -0.0,
+                  "easing": "linear"
+                },
+                {
+                  "time": 2.5,
+                  "property": "angle",
+                  "value": 23.0,
+                  "easing": "linear"
+                },
+                {
+                  "time": 3.0,
+                  "property": "angle",
+                  "value": 0.0,
+                  "easing": "linear"
+                },
+                {
+                  "time": 3.5,
+                  "property": "angle",
+                  "value": -23.0,
+                  "easing": "linear"
+                },
+                {
+                  "time": 4.0,
+                  "property": "angle",
+                  "value": -0.0,
+                  "easing": "linear"
+                },
+                {
+                  "time": 4.5,
+                  "property": "angle",
+                  "value": 23.0,
+                  "easing": "linear"
+                },
+                {
+                  "time": 5.0,
+                  "property": "angle",
+                  "value": 0.0,
+                  "easing": "linear"
+                }
+              ]
+            },
+            {
+              "name": "left_knee",
+              "parent": "left_hip",
+              "x": 0.0,
+              "y": 34.0,
+              "length": 34.0,
+              "angle": 0.0,
+              "min_angle": -180.0,
+              "max_angle": 180.0
+            },
+            {
+              "name": "left_ankle",
+              "parent": "left_knee",
+              "x": 0.0,
+              "y": 34.0,
+              "length": 34.0,
+              "angle": 0.0,
+              "min_angle": -180.0,
+              "max_angle": 180.0
+            },
+            {
+              "name": "right_hip",
+              "parent": "hip",
+              "x": 12.0,
+              "y": 0.0,
+              "length": 0.0,
+              "angle": 0.0,
+              "min_angle": -180.0,
+              "max_angle": 180.0,
+              "keyframes": [
+                {
+                  "time": 0.0,
+                  "property": "angle",
+                  "value": 0.0,
+                  "easing": "linear"
+                },
+                {
+                  "time": 0.5,
+                  "property": "angle",
+                  "value": -23.0,
+                  "easing": "linear"
+                },
+                {
+                  "time": 1.0,
+                  "property": "angle",
+                  "value": -0.0,
+                  "easing": "linear"
+                },
+                {
+                  "time": 1.5,
+                  "property": "angle",
+                  "value": 23.0,
+                  "easing": "linear"
+                },
+                {
+                  "time": 2.0,
+                  "property": "angle",
+                  "value": 0.0,
+                  "easing": "linear"
+                },
+                {
+                  "time": 2.5,
+                  "property": "angle",
+                  "value": -23.0,
+                  "easing": "linear"
+                },
+                {
+                  "time": 3.0,
+                  "property": "angle",
+                  "value": -0.0,
+                  "easing": "linear"
+                },
+                {
+                  "time": 3.5,
+                  "property": "angle",
+                  "value": 23.0,
+                  "easing": "linear"
+                },
+                {
+                  "time": 4.0,
+                  "property": "angle",
+                  "value": 0.0,
+                  "easing": "linear"
+                },
+                {
+                  "time": 4.5,
+                  "property": "angle",
+                  "value": -23.0,
+                  "easing": "linear"
+                },
+                {
+                  "time": 5.0,
+                  "property": "angle",
+                  "value": -0.0,
+                  "easing": "linear"
+                }
+              ]
+            },
+            {
+              "name": "right_knee",
+              "parent": "right_hip",
+              "x": 0.0,
+              "y": 34.0,
+              "length": 34.0,
+              "angle": 0.0,
+              "min_angle": -180.0,
+              "max_angle": 180.0
+            },
+            {
+              "name": "right_ankle",
+              "parent": "right_knee",
+              "x": 0.0,
+              "y": 34.0,
+              "length": 34.0,
+              "angle": 0.0,
+              "min_angle": -180.0,
+              "max_angle": 180.0
+            }
+          ],
+          "design": {
+            "colors": {
+              "skin": "#F1BD91",
+              "clothing": "#D45C9F",
+              "accent": "#F5BF4F",
+              "hair": "#302238",
+              "eye": "#17152A",
+              "mouth": "#883C55"
+            },
+            "widths": {
+              "head": 18,
+              "torso": 24,
+              "upper_arm": 9,
+              "lower_arm": 7,
+              "upper_leg": 10,
+              "lower_leg": 8,
+              "hand": 5,
+              "foot": 8
+            },
+            "head_radius": 15
+          }
+        },
+        "parts": [],
+        "metadata": {
+          "animation_states": {}
+        }
+      }
+    ],
+    "environments": []
+  },
+  "camera": {
+    "transform": {
+      "x": 640,
+      "y": 500,
+      "zoom": 1.0
+    },
+    "target": "traveler-instance",
+    "offset": {
+      "x": 0,
+      "y": 0
+    },
+    "keyframes": [
+      {
+        "time": 0,
+        "property": "zoom",
+        "value": 1.0
+      },
+      {
+        "time": 5.0,
+        "property": "zoom",
+        "value": 1.08,
+        "easing": "easeInOut"
+      }
+    ]
+  },
+  "styles": []
+}

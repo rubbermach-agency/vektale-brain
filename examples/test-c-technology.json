@@ -1,0 +1,333 @@
+{
+  "format": "vektale-scene",
+  "version": 1,
+  "id": "acceptance-technology",
+  "name": "How the local animation pipeline works",
+  "canvas": {
+    "width": 1280,
+    "height": 720,
+    "fps": 24,
+    "duration": 15
+  },
+  "layers": [
+    {
+      "id": "panel",
+      "name": "Background",
+      "visible": true,
+      "locked": false,
+      "objects": [
+        {
+          "id": "dark",
+          "type": "rect",
+          "transform": {
+            "x": 640,
+            "y": 360
+          },
+          "width": 1280,
+          "height": 720,
+          "fill": "#111729"
+        }
+      ]
+    },
+    {
+      "id": "pipeline",
+      "name": "Information flow",
+      "visible": true,
+      "locked": false,
+      "objects": [
+        {
+          "id": "node-0",
+          "type": "rect",
+          "transform": {
+            "x": 200,
+            "y": 350
+          },
+          "width": 150,
+          "height": 100,
+          "fill": "#5043B8",
+          "stroke": {
+            "color": "#EDE7F6",
+            "width": 3
+          }
+        },
+        {
+          "id": "node-1",
+          "type": "rect",
+          "transform": {
+            "x": 430,
+            "y": 350
+          },
+          "width": 150,
+          "height": 100,
+          "fill": "#753EB8",
+          "stroke": {
+            "color": "#EDE7F6",
+            "width": 3
+          }
+        },
+        {
+          "id": "node-2",
+          "type": "rect",
+          "transform": {
+            "x": 660,
+            "y": 350
+          },
+          "width": 150,
+          "height": 100,
+          "fill": "#9B46A8",
+          "stroke": {
+            "color": "#EDE7F6",
+            "width": 3
+          }
+        },
+        {
+          "id": "node-3",
+          "type": "rect",
+          "transform": {
+            "x": 890,
+            "y": 350
+          },
+          "width": 150,
+          "height": 100,
+          "fill": "#CE4D8A",
+          "stroke": {
+            "color": "#EDE7F6",
+            "width": 3
+          }
+        },
+        {
+          "id": "node-4",
+          "type": "rect",
+          "transform": {
+            "x": 1120,
+            "y": 350
+          },
+          "width": 150,
+          "height": 100,
+          "fill": "#F4765B",
+          "stroke": {
+            "color": "#EDE7F6",
+            "width": 3
+          }
+        },
+        {
+          "id": "label-0",
+          "type": "text",
+          "transform": {
+            "x": 200,
+            "y": 350
+          },
+          "text": "REQUEST",
+          "fontSize": 19,
+          "fill": "#F7F1FF"
+        },
+        {
+          "id": "label-1",
+          "type": "text",
+          "transform": {
+            "x": 430,
+            "y": 350
+          },
+          "text": "INTERPRET",
+          "fontSize": 19,
+          "fill": "#F7F1FF"
+        },
+        {
+          "id": "label-2",
+          "type": "text",
+          "transform": {
+            "x": 660,
+            "y": 350
+          },
+          "text": "PLAN",
+          "fontSize": 19,
+          "fill": "#F7F1FF"
+        },
+        {
+          "id": "label-3",
+          "type": "text",
+          "transform": {
+            "x": 890,
+            "y": 350
+          },
+          "text": "RENDER",
+          "fontSize": 19,
+          "fill": "#F7F1FF"
+        },
+        {
+          "id": "label-4",
+          "type": "text",
+          "transform": {
+            "x": 1120,
+            "y": 350
+          },
+          "text": "VIDEO",
+          "fontSize": 19,
+          "fill": "#F7F1FF"
+        },
+        {
+          "id": "flow-0",
+          "type": "path",
+          "transform": {
+            "x": 0,
+            "y": 0
+          },
+          "points": [
+            [
+              276,
+              350
+            ],
+            [
+              353,
+              350
+            ]
+          ],
+          "fill": null,
+          "stroke": {
+            "color": "#6FE7D8",
+            "width": 6
+          }
+        },
+        {
+          "id": "flow-1",
+          "type": "path",
+          "transform": {
+            "x": 0,
+            "y": 0
+          },
+          "points": [
+            [
+              506,
+              350
+            ],
+            [
+              583,
+              350
+            ]
+          ],
+          "fill": null,
+          "stroke": {
+            "color": "#6FE7D8",
+            "width": 6
+          }
+        },
+        {
+          "id": "flow-2",
+          "type": "path",
+          "transform": {
+            "x": 0,
+            "y": 0
+          },
+          "points": [
+            [
+              736,
+              350
+            ],
+            [
+              813,
+              350
+            ]
+          ],
+          "fill": null,
+          "stroke": {
+            "color": "#6FE7D8",
+            "width": 6
+          }
+        },
+        {
+          "id": "flow-3",
+          "type": "path",
+          "transform": {
+            "x": 0,
+            "y": 0
+          },
+          "points": [
+            [
+              966,
+              350
+            ],
+            [
+              1043,
+              350
+            ]
+          ],
+          "fill": null,
+          "stroke": {
+            "color": "#6FE7D8",
+            "width": 6
+          }
+        },
+        {
+          "id": "processing-packet",
+          "type": "ellipse",
+          "transform": {
+            "x": 200,
+            "y": 490
+          },
+          "width": 26,
+          "height": 26,
+          "fill": "#FFF176",
+          "keyframes": [
+            {
+              "time": 0,
+              "property": "x",
+              "value": 200
+            },
+            {
+              "time": 3,
+              "property": "x",
+              "value": 430,
+              "easing": "easeInOut"
+            },
+            {
+              "time": 6,
+              "property": "x",
+              "value": 660,
+              "easing": "easeInOut"
+            },
+            {
+              "time": 9,
+              "property": "x",
+              "value": 890,
+              "easing": "easeInOut"
+            },
+            {
+              "time": 12,
+              "property": "x",
+              "value": 1120,
+              "easing": "easeInOut"
+            },
+            {
+              "time": 15,
+              "property": "x",
+              "value": 1120,
+              "easing": "easeInOut"
+            }
+          ]
+        },
+        {
+          "id": "title",
+          "type": "text",
+          "transform": {
+            "x": 640,
+            "y": 85
+          },
+          "text": "FROM PROMPT TO PICTURE",
+          "fontSize": 42,
+          "fill": "#8EF0DD"
+        },
+        {
+          "id": "caption",
+          "type": "text",
+          "transform": {
+            "x": 640,
+            "y": 590
+          },
+          "text": "A local pipeline transforms intent into timed scenes and frames.",
+          "fontSize": 25,
+          "fill": "#F7F1FF"
+        }
+      ]
+    }
+  ]
+}

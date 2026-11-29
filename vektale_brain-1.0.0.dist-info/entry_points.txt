@@ -1,0 +1,2 @@
+[console_scripts]
+vektale-brain = vektale_brain.__main__:main

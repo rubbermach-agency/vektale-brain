@@ -1,0 +1,567 @@
+{
+  "format": "vektale-scene",
+  "version": 1,
+  "id": "acceptance-general",
+  "name": "Ideas take shape",
+  "canvas": {
+    "width": 1280,
+    "height": 720,
+    "fps": 24,
+    "duration": 15
+  },
+  "layers": [
+    {
+      "id": "backdrop",
+      "name": "Color field",
+      "visible": true,
+      "locked": false,
+      "objects": [
+        {
+          "id": "field",
+          "type": "rect",
+          "transform": {
+            "x": 640,
+            "y": 360
+          },
+          "width": 1280,
+          "height": 720,
+          "fill": "#20132F"
+        }
+      ]
+    },
+    {
+      "id": "ribbons",
+      "name": "Kinetic strokes",
+      "visible": true,
+      "locked": false,
+      "objects": [
+        {
+          "id": "ribbon-0",
+          "type": "path",
+          "transform": {
+            "x": 0,
+            "y": 0
+          },
+          "points": [
+            [
+              50,
+              155
+            ],
+            [
+              80,
+              245
+            ],
+            [
+              45,
+              360
+            ],
+            [
+              85,
+              475
+            ],
+            [
+              50,
+              565
+            ]
+          ],
+          "fill": null,
+          "stroke": {
+            "color": "#FC6D6D",
+            "width": 8
+          }
+        },
+        {
+          "id": "ribbon-1",
+          "type": "path",
+          "transform": {
+            "x": 0,
+            "y": 0
+          },
+          "points": [
+            [
+              156,
+              155
+            ],
+            [
+              186,
+              245
+            ],
+            [
+              151,
+              360
+            ],
+            [
+              191,
+              475
+            ],
+            [
+              156,
+              565
+            ]
+          ],
+          "fill": null,
+          "stroke": {
+            "color": "#F6C85F",
+            "width": 8
+          }
+        },
+        {
+          "id": "ribbon-2",
+          "type": "path",
+          "transform": {
+            "x": 0,
+            "y": 0
+          },
+          "points": [
+            [
+              262,
+              155
+            ],
+            [
+              292,
+              245
+            ],
+            [
+              257,
+              360
+            ],
+            [
+              297,
+              475
+            ],
+            [
+              262,
+              565
+            ]
+          ],
+          "fill": null,
+          "stroke": {
+            "color": "#6DE0CE",
+            "width": 8
+          }
+        },
+        {
+          "id": "ribbon-3",
+          "type": "path",
+          "transform": {
+            "x": 0,
+            "y": 0
+          },
+          "points": [
+            [
+              368,
+              155
+            ],
+            [
+              398,
+              245
+            ],
+            [
+              363,
+              360
+            ],
+            [
+              403,
+              475
+            ],
+            [
+              368,
+              565
+            ]
+          ],
+          "fill": null,
+          "stroke": {
+            "color": "#FC6D6D",
+            "width": 8
+          }
+        },
+        {
+          "id": "ribbon-4",
+          "type": "path",
+          "transform": {
+            "x": 0,
+            "y": 0
+          },
+          "points": [
+            [
+              474,
+              155
+            ],
+            [
+              504,
+              245
+            ],
+            [
+              469,
+              360
+            ],
+            [
+              509,
+              475
+            ],
+            [
+              474,
+              565
+            ]
+          ],
+          "fill": null,
+          "stroke": {
+            "color": "#F6C85F",
+            "width": 8
+          }
+        },
+        {
+          "id": "ribbon-5",
+          "type": "path",
+          "transform": {
+            "x": 0,
+            "y": 0
+          },
+          "points": [
+            [
+              580,
+              155
+            ],
+            [
+              610,
+              245
+            ],
+            [
+              575,
+              360
+            ],
+            [
+              615,
+              475
+            ],
+            [
+              580,
+              565
+            ]
+          ],
+          "fill": null,
+          "stroke": {
+            "color": "#6DE0CE",
+            "width": 8
+          }
+        },
+        {
+          "id": "ribbon-6",
+          "type": "path",
+          "transform": {
+            "x": 0,
+            "y": 0
+          },
+          "points": [
+            [
+              686,
+              155
+            ],
+            [
+              716,
+              245
+            ],
+            [
+              681,
+              360
+            ],
+            [
+              721,
+              475
+            ],
+            [
+              686,
+              565
+            ]
+          ],
+          "fill": null,
+          "stroke": {
+            "color": "#FC6D6D",
+            "width": 8
+          }
+        },
+        {
+          "id": "ribbon-7",
+          "type": "path",
+          "transform": {
+            "x": 0,
+            "y": 0
+          },
+          "points": [
+            [
+              792,
+              155
+            ],
+            [
+              822,
+              245
+            ],
+            [
+              787,
+              360
+            ],
+            [
+              827,
+              475
+            ],
+            [
+              792,
+              565
+            ]
+          ],
+          "fill": null,
+          "stroke": {
+            "color": "#F6C85F",
+            "width": 8
+          }
+        },
+        {
+          "id": "ribbon-8",
+          "type": "path",
+          "transform": {
+            "x": 0,
+            "y": 0
+          },
+          "points": [
+            [
+              898,
+              155
+            ],
+            [
+              928,
+              245
+            ],
+            [
+              893,
+              360
+            ],
+            [
+              933,
+              475
+            ],
+            [
+              898,
+              565
+            ]
+          ],
+          "fill": null,
+          "stroke": {
+            "color": "#6DE0CE",
+            "width": 8
+          }
+        },
+        {
+          "id": "ribbon-9",
+          "type": "path",
+          "transform": {
+            "x": 0,
+            "y": 0
+          },
+          "points": [
+            [
+              1004,
+              155
+            ],
+            [
+              1034,
+              245
+            ],
+            [
+              999,
+              360
+            ],
+            [
+              1039,
+              475
+            ],
+            [
+              1004,
+              565
+            ]
+          ],
+          "fill": null,
+          "stroke": {
+            "color": "#FC6D6D",
+            "width": 8
+          }
+        },
+        {
+          "id": "ribbon-10",
+          "type": "path",
+          "transform": {
+            "x": 0,
+            "y": 0
+          },
+          "points": [
+            [
+              1110,
+              155
+            ],
+            [
+              1140,
+              245
+            ],
+            [
+              1105,
+              360
+            ],
+            [
+              1145,
+              475
+            ],
+            [
+              1110,
+              565
+            ]
+          ],
+          "fill": null,
+          "stroke": {
+            "color": "#F6C85F",
+            "width": 8
+          }
+        },
+        {
+          "id": "ribbon-11",
+          "type": "path",
+          "transform": {
+            "x": 0,
+            "y": 0
+          },
+          "points": [
+            [
+              1216,
+              155
+            ],
+            [
+              1246,
+              245
+            ],
+            [
+              1211,
+              360
+            ],
+            [
+              1251,
+              475
+            ],
+            [
+              1216,
+              565
+            ]
+          ],
+          "fill": null,
+          "stroke": {
+            "color": "#6DE0CE",
+            "width": 8
+          }
+        }
+      ]
+    },
+    {
+      "id": "type",
+      "name": "Kinetic type",
+      "visible": true,
+      "locked": false,
+      "objects": [
+        {
+          "id": "word-one",
+          "type": "text",
+          "transform": {
+            "x": 640,
+            "y": 300
+          },
+          "text": "IDEAS",
+          "fontSize": 75,
+          "fill": "#FFFFFF",
+          "keyframes": [
+            {
+              "time": 0,
+              "property": "x",
+              "value": -500
+            },
+            {
+              "time": 6,
+              "property": "x",
+              "value": 640,
+              "easing": "easeInOut"
+            },
+            {
+              "time": 15,
+              "property": "x",
+              "value": 640
+            }
+          ]
+        },
+        {
+          "id": "word-two",
+          "type": "text",
+          "transform": {
+            "x": 640,
+            "y": 395
+          },
+          "text": "TAKE",
+          "fontSize": 68,
+          "fill": "#EBD7FF",
+          "keyframes": [
+            {
+              "time": 0,
+              "property": "x",
+              "value": 1800
+            },
+            {
+              "time": 6,
+              "property": "x",
+              "value": 640,
+              "easing": "easeInOut"
+            },
+            {
+              "time": 15,
+              "property": "x",
+              "value": 640
+            }
+          ]
+        },
+        {
+          "id": "word-three",
+          "type": "text",
+          "transform": {
+            "x": 640,
+            "y": 485
+          },
+          "text": "SHAPE",
+          "fontSize": 82,
+          "fill": "#72F1D2",
+          "keyframes": [
+            {
+              "time": 0,
+              "property": "x",
+              "value": -500
+            },
+            {
+              "time": 6,
+              "property": "x",
+              "value": 640,
+              "easing": "easeInOut"
+            },
+            {
+              "time": 15,
+              "property": "x",
+              "value": 640
+            }
+          ]
+        },
+        {
+          "id": "endcard",
+          "type": "text",
+          "transform": {
+            "x": 640,
+            "y": 650
+          },
+          "text": "A new INKScript, same renderer.",
+          "fontSize": 22,
+          "fill": "#C7B5DA"
+        }
+      ]
+    }
+  ]
+}

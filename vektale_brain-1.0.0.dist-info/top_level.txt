@@ -1,0 +1,8 @@
+assets
+inkscript
+tools
+vektale
+vektale_audio
+vektale_brain
+vektale_renderer
+vektale_speech

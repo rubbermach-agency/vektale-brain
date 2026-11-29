@@ -1,0 +1,137 @@
+Metadata-Version: 2.4
+Name: vektale-brain
+Version: 1.0.0
+Summary: VEKTALE Brain 1.0 — Standalone local-first AI video-generation engine, CLI, SDK, and loopback API
+Requires-Python: >=3.10
+Description-Content-Type: text/markdown
+Provides-Extra: render
+Requires-Dist: numpy; extra == "render"
+Requires-Dist: pillow; extra == "render"
+Requires-Dist: resvg_py==0.5.0; extra == "render"
+Provides-Extra: voice
+Requires-Dist: pocket-tts; extra == "voice"
+Requires-Dist: torch; extra == "voice"
+Requires-Dist: safetensors; extra == "voice"
+Provides-Extra: full
+Requires-Dist: numpy; extra == "full"
+Requires-Dist: pillow; extra == "full"
+Requires-Dist: resvg_py==0.5.0; extra == "full"
+Requires-Dist: psutil; extra == "full"
+Requires-Dist: pocket-tts; extra == "full"
+Requires-Dist: torch; extra == "full"
+Requires-Dist: safetensors; extra == "full"
+
+# VEKTALE
+
+**Mission 04 engineering checkpoint**: the repository preserves its experimental local prompt-to-video pipeline and now has an opt-in bounded static SVG-fragment cache, measured cache equivalence, SQLite experience search filters, and opt-in durable exporter frame checkpoints. The Android debug app rebuilt and passed parser tests, but no Android device is connected. This remains an experimental Windows-led prototype, not a verified mobile or cinematic-quality product.
+
+## Local toolchain
+
+- Python 3.10+ for INKScript, Scene IR, renderer, and SLEEP CLI.
+- `resvg_py==0.5.0` for deterministic headless SVG-to-PNG conversion (MIT wrapper; Rust `resvg` upstream is Apache-2.0 OR MIT).
+- FFmpeg on `PATH` for H.264/MP4 muxing. Video export does not call a network service.
+
+Install rasterizer with `python -m pip install -r requirements-render.txt`. Install FFmpeg separately, checking the exact build configuration and license before redistributing it. SVG authoring and frame rendering to `.svg` work without either media dependency.
+
+## Validate and render
+
+```text
+python tools/validate_inkscript.py examples/bouncing-dot.ink
+python tools/render_inkscript.py examples/bouncing-dot.ink preview.svg --time 1
+python tools/validate_scene.py examples/moving-square.json
+python tools/vektale_export.py examples/moving-square.json outputs/moving-square.mp4
+python tools/vektale_export.py examples/moving-square.json outputs/moving-square.mp4 --checkpoint-dir outputs/moving-square.frames
+python tools/vektale_export.py examples/moving-square.json outputs/frames --format svg
+```
+
+`INKScript` v1 compiles to renderer-independent Scene IR v1; Scene IR v2 adds explicit definitions/instances, world-space camera tracks, layer parallax, timeline metadata, effects, styles, and audio references. The headless renderer supports rect, ellipse, paths, text, bounded procedural-rig instances, transforms, camera moves, style profiles, and selected keyframe tracks. It outputs deterministic SVG frames; local `resvg_py` and FFmpeg produce raster frames and MP4. MP4 `--checkpoint-dir` is opt-in and reuses validated rendered PNG frames after interruption, but does not resume generation or encoding. See the subsystem specifications below for exact limits.
+
+## Acceptance demonstrations
+
+```text
+python tools/make_demos.py
+python tools/validate_scene.py examples/test-a-science.json
+python tools/vektale_export.py examples/test-a-science.json outputs/test-a-science.mp4
+python tools/vektale_export.py examples/test-b-character.json outputs/test-b-character.mp4
+python tools/vektale_export.py examples/test-c-technology.json outputs/test-c-technology.mp4 --audio assets/pipeline-sync.wav
+python tools/vektale_export.py examples/test-d-generalization.json outputs/test-d-generalization.mp4
+```
+
+`tools/make_demos.py` writes four editable 15-second 1280x720 24-FPS inputs: scientific orbit, stylized walker/city, information flow, and a new generalization scene. `tools/make_sync_audio.py` creates an original 15-second four-cue WAV for the technology scene; `--audio local.wav` muxes a local WAV into MP4 as AAC. This is a synchronized SFX cue demonstration, not narration, speech synthesis, or a music system. Output files go in `outputs/` and are not tracked by Git.
+
+## Mission 03 prompt generation (experimental)
+
+The local planning CLI uses Ollama's loopback API and a locally installed model. The default substitute is `qwen2.5-coder:1.5b` (986 MB in this workstation's current `ollama list` output), not Rubbermach's original Feather model. No model download or remote inference fallback is performed by VEKTALE.
+
+Run with a newly entered prompt and optional offline voiceover on Windows:
+
+```text
+ollama serve
+python tools/vektale_generate.py "Explain how sunlight helps a leaf make sugar. Use a forest setting, three clear visual steps, and short narration." --synthesize-narration --voice "Microsoft Zira Desktop"
+```
+
+The voice option uses an already-installed Windows SAPI voice, not a bundled model. It fits the generated narration WAV to the video duration and muxes it into MP4. Voice licensing and redistribution rights remain unverified; this is not available on Android and provides no phoneme/lip sync. Omit the flags to generate without speech.
+
+
+The verified fresh-inference outputs include a 15-second photosynthesis explainer and a second technology explainer, both with a local Windows SAPI voiceover. The latter demonstrates deterministic setting repair, short narration, and a final beat held on screen through the end. Both are still experimental, narrow symbolic compilations rather than general-purpose prompt-to-video or professional cinematic animation. See [Mission 03 acceptance](MISSION_03_ACCEPTANCE.md) for files, measured results and visual limitations.
+
+## Vektale Brain SDK (local integration)
+
+Install the small, pure-Python SDK from a checkout with `python -m pip install .`.
+It includes the request/capabilities API, loopback service, CLI, offline
+procedural meme primitives, and dependency-free Openverse audio discovery.
+No model weights or media assets are packaged. The audio API is metadata-first,
+network opt-in, and retrieves only caller-selected candidates into a bounded
+cache. `Brain.generate()` still requires the reviewed Vektale source checkout
+with its generation dependencies installed. The SDK distribution alone does not
+provide independent video generation or connected image discovery.
+
+The source runtime's image integration supports selected still PNG/JPEG assets
+from the configured Wikimedia-backed providers. Animated GIFs, video templates,
+and meme packs are not included. Provider license metadata is preserved and
+checked against a narrow reuse policy, but is not legal advice or independent
+proof of a rights holder's authority. Saved generated projects keep selected
+media in their project-local `assets/` folder.
+
+Run the isolated, no-network packaging smoke check from the checkout:
+
+```text
+python tests/brain_packaging_smoke.py
+```
+
+It builds a wheel locally, installs it into a temporary target without
+dependencies, then checks imports and CLI capabilities with the source tree
+removed from Python's import path. It downloads nothing and uploads nothing.
+
+## Mission 02 authored scene preview
+
+```text
+python tools/build_mission02_demo.py --family urban --duration 15 --output examples/mission02-walk.json
+python tools/validate_scene.py examples/mission02-walk.json
+python tools/vektale_export.py examples/mission02-walk.json outputs/mission02-walk.mp4 --style cinematic-comic --profile-json outputs/mission02-walk.profile.json --sample-process-tree
+```
+
+The generator combines a seeded editable World Engine environment with a data-defined articulated character, joint-angle motion, camera tracking and parallax. Use `--family nature` for another environment family. The visuals remain geometric and the audio engine is WAV mixing, not TTS.
+
+## Architecture and status
+
+
+- `inkscript.py`, `tools/validate_inkscript.py`: parser, structural checks, CLI.
+- `schema/scene-ir.schema.json`, `tools/validate_scene.py`, `docs/scene-ir.md`: canonical versioned interchange format.
+- `vektale_renderer/renderer.py`: headless CPU SVG renderer.
+- `tools/vektale_export.py`: frame sampling, SVG rasterization, FFmpeg encoding.
+- `vektale/world.py`: deterministic procedural environment families and bounded local asset metadata registry.
+- `vektale/character.py`: data-defined rig, FK, two-bone IK, vector conversion, pose/cycle helpers.
+- `vektale/camera.py`, `vektale/styles.py`: camera tracks/parallax and three art-direction profiles.
+- `vektale_audio/`: local WAV timeline mixer; exporter can mux a caller-provided WAV.
+- `tools/sleep_lab.py`, `tools/vektale_export.py`, `vektale/process_monitor.py`: actual validation/SVG/raster/encode timings and optional sampled process-tree resources.
+- `vektale/contracts.py`: future Feather / Animation Brain protocols.
+- `vektale/experience.py`: persistent SQLite observations; not autonomous learning.
+
+See [Architecture](ARCHITECTURE.md), [Character Engine](CHARACTER_ENGINE.md), [World Engine](WORLD_ENGINE.md), [Camera Engine](CAMERA_ENGINE.md), [Visual Styles](VISUAL_STYLES.md), [Asset Registry](ASSET_REGISTRY.md), [Audio Engine](AUDIO_ENGINE.md), [Android implementation](ANDROID_IMPLEMENTATION.md), [Mobile Benchmarks](MOBILE_BENCHMARKS.md), [Mission 02 acceptance](MISSION_02_ACCEPTANCE.md), [Mission 03 acceptance](MISSION_03_ACCEPTANCE.md), [Mission 04 acceptance](MISSION_04_ACCEPTANCE.md), [SLEEP architecture](SLEEP_ARCHITECTURE.md), [renderer benchmarks](RENDERER_BENCHMARKS.md), [offline acceptance](OFFLINE_ACCEPTANCE.md), [Feather integration](FEATHER_INTEGRATION_GUIDE.md), [INKScript spec](docs/inkscript.md), [Scene IR spec](docs/scene-ir.md), [SLEEP lab](docs/sleep-lab.md), [open-source registry](OPEN_SOURCE_REGISTRY.md), and [handoff](HANDOFF.md).
+
+Run tests with `python -m unittest discover -s tests -v` and `python -m unittest discover -s tests_speech -v` (latest run: 112 core and 3 speech tests passed, including actual Windows SAPI synthesis). Android build and 10 parser tests passed on 2026-11-27, but no device/emulator is attached.
+
+## Honest limitations
+
+The current engine's baseline artistic output remains stylized procedural geometry rather than professional cinematic illustration. Narration works through an installed Windows SAPI system voice only; voice redistribution rights and audible quality are not verified, and there is no dialogue timing or lip sync. The compiler supports a narrow scene grammar; city story, two-character dialogue, cosmic and unfamiliar-subject video acceptance remain untested. Android v2 parity remains partial, on-device generation and model inference are unverified, as are network-disabled end-to-end operation, end-to-end cancellation/resume, full-pipeline RAM, and release-grade SBOM/license decisions. The local Windows FFmpeg detected for prior output is a GPL-enabled full build with libx264. No project-level license exists in this checkout. Mission 04 cache and frame-checkpoint evidence is explicitly limited in [acceptance](MISSION_04_ACCEPTANCE.md).

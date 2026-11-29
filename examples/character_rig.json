@@ -1,0 +1,12 @@
+{
+  "rig": {"joints": [
+    {"name": "root", "x": 0, "y": 0, "angle": 0},
+    {"name": "upper_arm", "parent": "root", "x": 12, "y": -18, "length": 20, "min_angle": -120, "max_angle": 120},
+    {"name": "forearm", "parent": "upper_arm", "x": 20, "length": 18, "min_angle": -145, "max_angle": 5},
+    {"name": "hand", "parent": "forearm", "x": 18}
+  ]},
+  "poses": {"wave": {"upper_arm": -55, "forearm": -70}},
+  "expressions": {"smile": {"mouth_curve": 1.0}},
+  "visemes": {"aa": {"jaw_open": 0.8}},
+  "locomotion": {"walk": {"hip_swing": 12, "bounce": 3}, "gesture": {"hip_swing": -2}}
+}

@@ -1,0 +1,3288 @@
+{
+ "version": 1,
+ "source": "https://github.com/microsoft/fluentui-emoji",
+ "license": "MIT",
+ "attribution": "Fluent Emoji by Microsoft Corporation, MIT License (Copyright (c) Microsoft Corporation)",
+ "assets": [
+  {
+   "id": "person",
+   "path": "people/person.svg",
+   "name": "Person",
+   "categories": [
+    "people"
+   ],
+   "synonyms": [
+    "human",
+    "individual",
+    "someone",
+    "adult"
+   ],
+   "source_url": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Person/Default/Flat",
+   "download_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Person/Default/Flat/person_flat_default.svg",
+   "license": "MIT",
+   "attribution": "Fluent Emoji by Microsoft Corporation, MIT License (Copyright (c) Microsoft Corporation)",
+   "dimensions": {
+    "width": 32.0,
+    "height": 32.0
+   },
+   "anchor": "bottom",
+   "style": "fluent-flat",
+   "transformations": [
+    "none (byte-identical upstream file); flattened to polylines at load time"
+   ]
+  },
+  {
+   "id": "man",
+   "path": "people/man.svg",
+   "name": "Man",
+   "categories": [
+    "people"
+   ],
+   "synonyms": [
+    "male",
+    "gentleman",
+    "father"
+   ],
+   "source_url": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Man/Default/Flat",
+   "download_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Man/Default/Flat/man_flat_default.svg",
+   "license": "MIT",
+   "attribution": "Fluent Emoji by Microsoft Corporation, MIT License (Copyright (c) Microsoft Corporation)",
+   "dimensions": {
+    "width": 32.0,
+    "height": 32.0
+   },
+   "anchor": "bottom",
+   "style": "fluent-flat",
+   "transformations": [
+    "none (byte-identical upstream file); flattened to polylines at load time"
+   ]
+  },
+  {
+   "id": "woman",
+   "path": "people/woman.svg",
+   "name": "Woman",
+   "categories": [
+    "people"
+   ],
+   "synonyms": [
+    "female",
+    "lady",
+    "mother"
+   ],
+   "source_url": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Woman/Default/Flat",
+   "download_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Woman/Default/Flat/woman_flat_default.svg",
+   "license": "MIT",
+   "attribution": "Fluent Emoji by Microsoft Corporation, MIT License (Copyright (c) Microsoft Corporation)",
+   "dimensions": {
+    "width": 32.0,
+    "height": 32.0
+   },
+   "anchor": "bottom",
+   "style": "fluent-flat",
+   "transformations": [
+    "none (byte-identical upstream file); flattened to polylines at load time"
+   ]
+  },
+  {
+   "id": "child",
+   "path": "people/child.svg",
+   "name": "Child",
+   "categories": [
+    "people"
+   ],
+   "synonyms": [
+    "kid",
+    "children",
+    "youngster"
+   ],
+   "source_url": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Child/Default/Flat",
+   "download_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Child/Default/Flat/child_flat_default.svg",
+   "license": "MIT",
+   "attribution": "Fluent Emoji by Microsoft Corporation, MIT License (Copyright (c) Microsoft Corporation)",
+   "dimensions": {
+    "width": 32.0,
+    "height": 32.0
+   },
+   "anchor": "bottom",
+   "style": "fluent-flat",
+   "transformations": [
+    "none (byte-identical upstream file); flattened to polylines at load time"
+   ]
+  },
+  {
+   "id": "baby",
+   "path": "people/baby.svg",
+   "name": "Baby",
+   "categories": [
+    "people"
+   ],
+   "synonyms": [
+    "infant",
+    "newborn",
+    "toddler"
+   ],
+   "source_url": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Baby/Default/Flat",
+   "download_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Baby/Default/Flat/baby_flat_default.svg",
+   "license": "MIT",
+   "attribution": "Fluent Emoji by Microsoft Corporation, MIT License (Copyright (c) Microsoft Corporation)",
+   "dimensions": {
+    "width": 32.0,
+    "height": 32.0
+   },
+   "anchor": "bottom",
+   "style": "fluent-flat",
+   "transformations": [
+    "none (byte-identical upstream file); flattened to polylines at load time"
+   ]
+  },
+  {
+   "id": "older_person",
+   "path": "people/older_person.svg",
+   "name": "Older person",
+   "categories": [
+    "people"
+   ],
+   "synonyms": [
+    "elder",
+    "elderly",
+    "grandparent",
+    "senior"
+   ],
+   "source_url": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Older%20person/Default/Flat",
+   "download_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Older%20person/Default/Flat/older_person_flat_default.svg",
+   "license": "MIT",
+   "attribution": "Fluent Emoji by Microsoft Corporation, MIT License (Copyright (c) Microsoft Corporation)",
+   "dimensions": {
+    "width": 32.0,
+    "height": 32.0
+   },
+   "anchor": "bottom",
+   "style": "fluent-flat",
+   "transformations": [
+    "none (byte-identical upstream file); flattened to polylines at load time"
+   ]
+  },
+  {
+   "id": "student",
+   "path": "people/student.svg",
+   "name": "Student",
+   "categories": [
+    "people"
+   ],
+   "synonyms": [
+    "pupil",
+    "learner",
+    "graduate"
+   ],
+   "source_url": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Student/Default/Flat",
+   "download_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Student/Default/Flat/student_flat_default.svg",
+   "license": "MIT",
+   "attribution": "Fluent Emoji by Microsoft Corporation, MIT License (Copyright (c) Microsoft Corporation)",
+   "dimensions": {
+    "width": 32.0,
+    "height": 32.0
+   },
+   "anchor": "bottom",
+   "style": "fluent-flat",
+   "transformations": [
+    "none (byte-identical upstream file); flattened to polylines at load time"
+   ]
+  },
+  {
+   "id": "teacher",
+   "path": "people/teacher.svg",
+   "name": "Teacher",
+   "categories": [
+    "people"
+   ],
+   "synonyms": [
+    "professor",
+    "educator",
+    "instructor"
+   ],
+   "source_url": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Teacher/Default/Flat",
+   "download_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Teacher/Default/Flat/teacher_flat_default.svg",
+   "license": "MIT",
+   "attribution": "Fluent Emoji by Microsoft Corporation, MIT License (Copyright (c) Microsoft Corporation)",
+   "dimensions": {
+    "width": 32.0,
+    "height": 32.0
+   },
+   "anchor": "bottom",
+   "style": "fluent-flat",
+   "transformations": [
+    "none (byte-identical upstream file); flattened to polylines at load time"
+   ]
+  },
+  {
+   "id": "scientist",
+   "path": "people/scientist.svg",
+   "name": "Scientist",
+   "categories": [
+    "people"
+   ],
+   "synonyms": [
+    "researcher",
+    "chemist",
+    "lab worker"
+   ],
+   "source_url": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Scientist/Default/Flat",
+   "download_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Scientist/Default/Flat/scientist_flat_default.svg",
+   "license": "MIT",
+   "attribution": "Fluent Emoji by Microsoft Corporation, MIT License (Copyright (c) Microsoft Corporation)",
+   "dimensions": {
+    "width": 32.0,
+    "height": 32.0
+   },
+   "anchor": "bottom",
+   "style": "fluent-flat",
+   "transformations": [
+    "none (byte-identical upstream file); flattened to polylines at load time"
+   ]
+  },
+  {
+   "id": "health_worker",
+   "path": "people/health_worker.svg",
+   "name": "Health worker",
+   "categories": [
+    "people"
+   ],
+   "synonyms": [
+    "doctor",
+    "nurse",
+    "physician",
+    "medic"
+   ],
+   "source_url": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Health%20worker/Default/Flat",
+   "download_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Health%20worker/Default/Flat/health_worker_flat_default.svg",
+   "license": "MIT",
+   "attribution": "Fluent Emoji by Microsoft Corporation, MIT License (Copyright (c) Microsoft Corporation)",
+   "dimensions": {
+    "width": 32.0,
+    "height": 32.0
+   },
+   "anchor": "bottom",
+   "style": "fluent-flat",
+   "transformations": [
+    "none (byte-identical upstream file); flattened to polylines at load time"
+   ]
+  },
+  {
+   "id": "farmer",
+   "path": "people/farmer.svg",
+   "name": "Farmer",
+   "categories": [
+    "people"
+   ],
+   "synonyms": [
+    "gardener",
+    "agriculture worker"
+   ],
+   "source_url": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Farmer/Default/Flat",
+   "download_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Farmer/Default/Flat/farmer_flat_default.svg",
+   "license": "MIT",
+   "attribution": "Fluent Emoji by Microsoft Corporation, MIT License (Copyright (c) Microsoft Corporation)",
+   "dimensions": {
+    "width": 32.0,
+    "height": 32.0
+   },
+   "anchor": "bottom",
+   "style": "fluent-flat",
+   "transformations": [
+    "none (byte-identical upstream file); flattened to polylines at load time"
+   ]
+  },
+  {
+   "id": "technologist",
+   "path": "people/technologist.svg",
+   "name": "Technologist",
+   "categories": [
+    "people"
+   ],
+   "synonyms": [
+    "programmer",
+    "developer",
+    "coder",
+    "engineer"
+   ],
+   "source_url": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Technologist/Default/Flat",
+   "download_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Technologist/Default/Flat/technologist_flat_default.svg",
+   "license": "MIT",
+   "attribution": "Fluent Emoji by Microsoft Corporation, MIT License (Copyright (c) Microsoft Corporation)",
+   "dimensions": {
+    "width": 32.0,
+    "height": 32.0
+   },
+   "anchor": "bottom",
+   "style": "fluent-flat",
+   "transformations": [
+    "none (byte-identical upstream file); flattened to polylines at load time"
+   ]
+  },
+  {
+   "id": "astronaut",
+   "path": "people/astronaut.svg",
+   "name": "Astronaut",
+   "categories": [
+    "people"
+   ],
+   "synonyms": [
+    "cosmonaut",
+    "spaceman",
+    "space traveler"
+   ],
+   "source_url": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Astronaut/Default/Flat",
+   "download_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Astronaut/Default/Flat/astronaut_flat_default.svg",
+   "license": "MIT",
+   "attribution": "Fluent Emoji by Microsoft Corporation, MIT License (Copyright (c) Microsoft Corporation)",
+   "dimensions": {
+    "width": 32.0,
+    "height": 32.0
+   },
+   "anchor": "bottom",
+   "style": "fluent-flat",
+   "transformations": [
+    "none (byte-identical upstream file); flattened to polylines at load time"
+   ]
+  },
+  {
+   "id": "cook",
+   "path": "people/cook.svg",
+   "name": "Cook",
+   "categories": [
+    "people"
+   ],
+   "synonyms": [
+    "chef"
+   ],
+   "source_url": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Cook/Default/Flat",
+   "download_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Cook/Default/Flat/cook_flat_default.svg",
+   "license": "MIT",
+   "attribution": "Fluent Emoji by Microsoft Corporation, MIT License (Copyright (c) Microsoft Corporation)",
+   "dimensions": {
+    "width": 32.0,
+    "height": 32.0
+   },
+   "anchor": "bottom",
+   "style": "fluent-flat",
+   "transformations": [
+    "none (byte-identical upstream file); flattened to polylines at load time"
+   ]
+  },
+  {
+   "id": "person_walking",
+   "path": "people/person_walking.svg",
+   "name": "Person walking",
+   "categories": [
+    "people"
+   ],
+   "synonyms": [
+    "walker",
+    "pedestrian",
+    "traveler",
+    "hiker"
+   ],
+   "source_url": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Person%20walking/Default/Flat",
+   "download_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Person%20walking/Default/Flat/person_walking_flat_default.svg",
+   "license": "MIT",
+   "attribution": "Fluent Emoji by Microsoft Corporation, MIT License (Copyright (c) Microsoft Corporation)",
+   "dimensions": {
+    "width": 32.0,
+    "height": 32.0
+   },
+   "anchor": "bottom",
+   "style": "fluent-flat",
+   "transformations": [
+    "none (byte-identical upstream file); flattened to polylines at load time"
+   ]
+  },
+  {
+   "id": "person_running",
+   "path": "people/person_running.svg",
+   "name": "Person running",
+   "categories": [
+    "people"
+   ],
+   "synonyms": [
+    "runner",
+    "jogger",
+    "athlete"
+   ],
+   "source_url": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Person%20running/Default/Flat",
+   "download_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Person%20running/Default/Flat/person_running_flat_default.svg",
+   "license": "MIT",
+   "attribution": "Fluent Emoji by Microsoft Corporation, MIT License (Copyright (c) Microsoft Corporation)",
+   "dimensions": {
+    "width": 32.0,
+    "height": 32.0
+   },
+   "anchor": "bottom",
+   "style": "fluent-flat",
+   "transformations": [
+    "none (byte-identical upstream file); flattened to polylines at load time"
+   ]
+  },
+  {
+   "id": "deciduous_tree",
+   "path": "plants/deciduous_tree.svg",
+   "name": "Deciduous tree",
+   "categories": [
+    "plants"
+   ],
+   "synonyms": [
+    "tree",
+    "trees",
+    "oak",
+    "forest"
+   ],
+   "source_url": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Deciduous%20tree/Flat",
+   "download_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Deciduous%20tree/Flat/deciduous_tree_flat.svg",
+   "license": "MIT",
+   "attribution": "Fluent Emoji by Microsoft Corporation, MIT License (Copyright (c) Microsoft Corporation)",
+   "dimensions": {
+    "width": 32.0,
+    "height": 32.0
+   },
+   "anchor": "bottom",
+   "style": "fluent-flat",
+   "transformations": [
+    "none (byte-identical upstream file); flattened to polylines at load time"
+   ]
+  },
+  {
+   "id": "evergreen_tree",
+   "path": "plants/evergreen_tree.svg",
+   "name": "Evergreen tree",
+   "categories": [
+    "plants"
+   ],
+   "synonyms": [
+    "pine",
+    "pine tree",
+    "fir",
+    "conifer",
+    "christmas tree"
+   ],
+   "source_url": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Evergreen%20tree/Flat",
+   "download_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Evergreen%20tree/Flat/evergreen_tree_flat.svg",
+   "license": "MIT",
+   "attribution": "Fluent Emoji by Microsoft Corporation, MIT License (Copyright (c) Microsoft Corporation)",
+   "dimensions": {
+    "width": 32.0,
+    "height": 32.0
+   },
+   "anchor": "bottom",
+   "style": "fluent-flat",
+   "transformations": [
+    "none (byte-identical upstream file); flattened to polylines at load time"
+   ]
+  },
+  {
+   "id": "palm_tree",
+   "path": "plants/palm_tree.svg",
+   "name": "Palm tree",
+   "categories": [
+    "plants"
+   ],
+   "synonyms": [
+    "palm",
+    "tropical tree",
+    "coconut tree",
+    "palm tree"
+   ],
+   "source_url": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Palm%20tree/Flat",
+   "download_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Palm%20tree/Flat/palm_tree_flat.svg",
+   "license": "MIT",
+   "attribution": "Fluent Emoji by Microsoft Corporation, MIT License (Copyright (c) Microsoft Corporation)",
+   "dimensions": {
+    "width": 32.0,
+    "height": 32.0
+   },
+   "anchor": "bottom",
+   "style": "fluent-flat",
+   "transformations": [
+    "none (byte-identical upstream file); flattened to polylines at load time"
+   ]
+  },
+  {
+   "id": "cactus",
+   "path": "plants/cactus.svg",
+   "name": "Cactus",
+   "categories": [
+    "plants"
+   ],
+   "synonyms": [
+    "succulent",
+    "desert plant"
+   ],
+   "source_url": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Cactus/Flat",
+   "download_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Cactus/Flat/cactus_flat.svg",
+   "license": "MIT",
+   "attribution": "Fluent Emoji by Microsoft Corporation, MIT License (Copyright (c) Microsoft Corporation)",
+   "dimensions": {
+    "width": 32.0,
+    "height": 32.0
+   },
+   "anchor": "bottom",
+   "style": "fluent-flat",
+   "transformations": [
+    "none (byte-identical upstream file); flattened to polylines at load time"
+   ]
+  },
+  {
+   "id": "seedling",
+   "path": "plants/seedling.svg",
+   "name": "Seedling",
+   "categories": [
+    "plants"
+   ],
+   "synonyms": [
+    "sprout",
+    "plant",
+    "plants",
+    "sapling",
+    "young plant"
+   ],
+   "source_url": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Seedling/Flat",
+   "download_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Seedling/Flat/seedling_flat.svg",
+   "license": "MIT",
+   "attribution": "Fluent Emoji by Microsoft Corporation, MIT License (Copyright (c) Microsoft Corporation)",
+   "dimensions": {
+    "width": 32.0,
+    "height": 32.0
+   },
+   "anchor": "bottom",
+   "style": "fluent-flat",
+   "transformations": [
+    "none (byte-identical upstream file); flattened to polylines at load time"
+   ]
+  },
+  {
+   "id": "herb",
+   "path": "plants/herb.svg",
+   "name": "Herb",
+   "categories": [
+    "plants"
+   ],
+   "synonyms": [
+    "herbs",
+    "greenery"
+   ],
+   "source_url": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Herb/Flat",
+   "download_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Herb/Flat/herb_flat.svg",
+   "license": "MIT",
+   "attribution": "Fluent Emoji by Microsoft Corporation, MIT License (Copyright (c) Microsoft Corporation)",
+   "dimensions": {
+    "width": 32.0,
+    "height": 32.0
+   },
+   "anchor": "bottom",
+   "style": "fluent-flat",
+   "transformations": [
+    "none (byte-identical upstream file); flattened to polylines at load time"
+   ]
+  },
+  {
+   "id": "leaf_fluttering",
+   "path": "plants/leaf_fluttering.svg",
+   "name": "Leaf fluttering in wind",
+   "categories": [
+    "plants"
+   ],
+   "synonyms": [
+    "leaf",
+    "leaves",
+    "foliage"
+   ],
+   "source_url": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Leaf%20fluttering%20in%20wind/Flat",
+   "download_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Leaf%20fluttering%20in%20wind/Flat/leaf_fluttering_in_wind_flat.svg",
+   "license": "MIT",
+   "attribution": "Fluent Emoji by Microsoft Corporation, MIT License (Copyright (c) Microsoft Corporation)",
+   "dimensions": {
+    "width": 32.0,
+    "height": 32.0
+   },
+   "anchor": "center",
+   "style": "fluent-flat",
+   "transformations": [
+    "none (byte-identical upstream file); flattened to polylines at load time"
+   ]
+  },
+  {
+   "id": "fallen_leaf",
+   "path": "plants/fallen_leaf.svg",
+   "name": "Fallen leaf",
+   "categories": [
+    "plants"
+   ],
+   "synonyms": [
+    "autumn leaf",
+    "dry leaf"
+   ],
+   "source_url": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Fallen%20leaf/Flat",
+   "download_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Fallen%20leaf/Flat/fallen_leaf_flat.svg",
+   "license": "MIT",
+   "attribution": "Fluent Emoji by Microsoft Corporation, MIT License (Copyright (c) Microsoft Corporation)",
+   "dimensions": {
+    "width": 32.0,
+    "height": 32.0
+   },
+   "anchor": "center",
+   "style": "fluent-flat",
+   "transformations": [
+    "none (byte-identical upstream file); flattened to polylines at load time"
+   ]
+  },
+  {
+   "id": "sunflower",
+   "path": "plants/sunflower.svg",
+   "name": "Sunflower",
+   "categories": [
+    "plants"
+   ],
+   "synonyms": [
+    "flower",
+    "flowers",
+    "bloom"
+   ],
+   "source_url": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Sunflower/Flat",
+   "download_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Sunflower/Flat/sunflower_flat.svg",
+   "license": "MIT",
+   "attribution": "Fluent Emoji by Microsoft Corporation, MIT License (Copyright (c) Microsoft Corporation)",
+   "dimensions": {
+    "width": 32.0,
+    "height": 32.0
+   },
+   "anchor": "bottom",
+   "style": "fluent-flat",
+   "transformations": [
+    "none (byte-identical upstream file); flattened to polylines at load time"
+   ]
+  },
+  {
+   "id": "tulip",
+   "path": "plants/tulip.svg",
+   "name": "Tulip",
+   "categories": [
+    "plants"
+   ],
+   "synonyms": [
+    "blossom"
+   ],
+   "source_url": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Tulip/Flat",
+   "download_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Tulip/Flat/tulip_flat.svg",
+   "license": "MIT",
+   "attribution": "Fluent Emoji by Microsoft Corporation, MIT License (Copyright (c) Microsoft Corporation)",
+   "dimensions": {
+    "width": 32.0,
+    "height": 32.0
+   },
+   "anchor": "bottom",
+   "style": "fluent-flat",
+   "transformations": [
+    "none (byte-identical upstream file); flattened to polylines at load time"
+   ]
+  },
+  {
+   "id": "rose",
+   "path": "plants/rose.svg",
+   "name": "Rose",
+   "categories": [
+    "plants"
+   ],
+   "synonyms": [
+    "roses"
+   ],
+   "source_url": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Rose/Flat",
+   "download_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Rose/Flat/rose_flat.svg",
+   "license": "MIT",
+   "attribution": "Fluent Emoji by Microsoft Corporation, MIT License (Copyright (c) Microsoft Corporation)",
+   "dimensions": {
+    "width": 32.0,
+    "height": 32.0
+   },
+   "anchor": "bottom",
+   "style": "fluent-flat",
+   "transformations": [
+    "none (byte-identical upstream file); flattened to polylines at load time"
+   ]
+  },
+  {
+   "id": "mushroom",
+   "path": "plants/mushroom.svg",
+   "name": "Mushroom",
+   "categories": [
+    "plants"
+   ],
+   "synonyms": [
+    "fungus",
+    "fungi",
+    "toadstool"
+   ],
+   "source_url": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Mushroom/Flat",
+   "download_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Mushroom/Flat/mushroom_flat.svg",
+   "license": "MIT",
+   "attribution": "Fluent Emoji by Microsoft Corporation, MIT License (Copyright (c) Microsoft Corporation)",
+   "dimensions": {
+    "width": 32.0,
+    "height": 32.0
+   },
+   "anchor": "bottom",
+   "style": "fluent-flat",
+   "transformations": [
+    "none (byte-identical upstream file); flattened to polylines at load time"
+   ]
+  },
+  {
+   "id": "potted_plant",
+   "path": "plants/potted_plant.svg",
+   "name": "Potted plant",
+   "categories": [
+    "plants"
+   ],
+   "synonyms": [
+    "houseplant",
+    "pot plant"
+   ],
+   "source_url": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Potted%20plant/Flat",
+   "download_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Potted%20plant/Flat/potted_plant_flat.svg",
+   "license": "MIT",
+   "attribution": "Fluent Emoji by Microsoft Corporation, MIT License (Copyright (c) Microsoft Corporation)",
+   "dimensions": {
+    "width": 32.0,
+    "height": 32.0
+   },
+   "anchor": "bottom",
+   "style": "fluent-flat",
+   "transformations": [
+    "none (byte-identical upstream file); flattened to polylines at load time"
+   ]
+  },
+  {
+   "id": "mountain",
+   "path": "nature/mountain.svg",
+   "name": "Mountain",
+   "categories": [
+    "nature"
+   ],
+   "synonyms": [
+    "mountains",
+    "peak",
+    "hill",
+    "hills"
+   ],
+   "source_url": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Mountain/Flat",
+   "download_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Mountain/Flat/mountain_flat.svg",
+   "license": "MIT",
+   "attribution": "Fluent Emoji by Microsoft Corporation, MIT License (Copyright (c) Microsoft Corporation)",
+   "dimensions": {
+    "width": 32.0,
+    "height": 32.0
+   },
+   "anchor": "bottom",
+   "style": "fluent-flat",
+   "transformations": [
+    "none (byte-identical upstream file); flattened to polylines at load time"
+   ]
+  },
+  {
+   "id": "volcano",
+   "path": "nature/volcano.svg",
+   "name": "Volcano",
+   "categories": [
+    "nature"
+   ],
+   "synonyms": [
+    "eruption",
+    "lava"
+   ],
+   "source_url": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Volcano/Flat",
+   "download_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Volcano/Flat/volcano_flat.svg",
+   "license": "MIT",
+   "attribution": "Fluent Emoji by Microsoft Corporation, MIT License (Copyright (c) Microsoft Corporation)",
+   "dimensions": {
+    "width": 32.0,
+    "height": 32.0
+   },
+   "anchor": "bottom",
+   "style": "fluent-flat",
+   "transformations": [
+    "none (byte-identical upstream file); flattened to polylines at load time"
+   ]
+  },
+  {
+   "id": "rock",
+   "path": "nature/rock.svg",
+   "name": "Rock",
+   "categories": [
+    "nature"
+   ],
+   "synonyms": [
+    "stone",
+    "boulder",
+    "rocks"
+   ],
+   "source_url": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Rock/Flat",
+   "download_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Rock/Flat/rock_flat.svg",
+   "license": "MIT",
+   "attribution": "Fluent Emoji by Microsoft Corporation, MIT License (Copyright (c) Microsoft Corporation)",
+   "dimensions": {
+    "width": 32.0,
+    "height": 32.0
+   },
+   "anchor": "bottom",
+   "style": "fluent-flat",
+   "transformations": [
+    "none (byte-identical upstream file); flattened to polylines at load time"
+   ]
+  },
+  {
+   "id": "desert",
+   "path": "nature/desert.svg",
+   "name": "Desert",
+   "categories": [
+    "nature"
+   ],
+   "synonyms": [
+    "dunes",
+    "sand dunes"
+   ],
+   "source_url": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Desert/Flat",
+   "download_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Desert/Flat/desert_flat.svg",
+   "license": "MIT",
+   "attribution": "Fluent Emoji by Microsoft Corporation, MIT License (Copyright (c) Microsoft Corporation)",
+   "dimensions": {
+    "width": 32.0,
+    "height": 32.0
+   },
+   "anchor": "bottom",
+   "style": "fluent-flat",
+   "transformations": [
+    "none (byte-identical upstream file); flattened to polylines at load time"
+   ]
+  },
+  {
+   "id": "globe",
+   "path": "nature/globe.svg",
+   "name": "Globe showing americas",
+   "categories": [
+    "nature"
+   ],
+   "synonyms": [
+    "earth",
+    "world",
+    "planet earth",
+    "globe"
+   ],
+   "source_url": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Globe%20showing%20americas/Flat",
+   "download_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Globe%20showing%20americas/Flat/globe_showing_americas_flat.svg",
+   "license": "MIT",
+   "attribution": "Fluent Emoji by Microsoft Corporation, MIT License (Copyright (c) Microsoft Corporation)",
+   "dimensions": {
+    "width": 32.0,
+    "height": 32.0
+   },
+   "anchor": "center",
+   "style": "fluent-flat",
+   "transformations": [
+    "none (byte-identical upstream file); flattened to polylines at load time"
+   ]
+  },
+  {
+   "id": "dog",
+   "path": "animals/dog.svg",
+   "name": "Dog",
+   "categories": [
+    "animals"
+   ],
+   "synonyms": [
+    "puppy",
+    "dogs",
+    "hound"
+   ],
+   "source_url": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Dog/Flat",
+   "download_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Dog/Flat/dog_flat.svg",
+   "license": "MIT",
+   "attribution": "Fluent Emoji by Microsoft Corporation, MIT License (Copyright (c) Microsoft Corporation)",
+   "dimensions": {
+    "width": 32.0,
+    "height": 32.0
+   },
+   "anchor": "bottom",
+   "style": "fluent-flat",
+   "transformations": [
+    "none (byte-identical upstream file); flattened to polylines at load time"
+   ]
+  },
+  {
+   "id": "cat",
+   "path": "animals/cat.svg",
+   "name": "Cat",
+   "categories": [
+    "animals"
+   ],
+   "synonyms": [
+    "kitten",
+    "cats",
+    "kitty"
+   ],
+   "source_url": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Cat/Flat",
+   "download_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Cat/Flat/cat_flat.svg",
+   "license": "MIT",
+   "attribution": "Fluent Emoji by Microsoft Corporation, MIT License (Copyright (c) Microsoft Corporation)",
+   "dimensions": {
+    "width": 32.0,
+    "height": 32.0
+   },
+   "anchor": "bottom",
+   "style": "fluent-flat",
+   "transformations": [
+    "none (byte-identical upstream file); flattened to polylines at load time"
+   ]
+  },
+  {
+   "id": "bird",
+   "path": "animals/bird.svg",
+   "name": "Bird",
+   "categories": [
+    "animals"
+   ],
+   "synonyms": [
+    "birds"
+   ],
+   "source_url": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Bird/Flat",
+   "download_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Bird/Flat/bird_flat.svg",
+   "license": "MIT",
+   "attribution": "Fluent Emoji by Microsoft Corporation, MIT License (Copyright (c) Microsoft Corporation)",
+   "dimensions": {
+    "width": 32.0,
+    "height": 32.0
+   },
+   "anchor": "center",
+   "style": "fluent-flat",
+   "transformations": [
+    "none (byte-identical upstream file); flattened to polylines at load time"
+   ]
+  },
+  {
+   "id": "fish",
+   "path": "animals/fish.svg",
+   "name": "Fish",
+   "categories": [
+    "animals"
+   ],
+   "synonyms": [
+    "fishes"
+   ],
+   "source_url": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Fish/Flat",
+   "download_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Fish/Flat/fish_flat.svg",
+   "license": "MIT",
+   "attribution": "Fluent Emoji by Microsoft Corporation, MIT License (Copyright (c) Microsoft Corporation)",
+   "dimensions": {
+    "width": 32.0,
+    "height": 32.0
+   },
+   "anchor": "center",
+   "style": "fluent-flat",
+   "transformations": [
+    "none (byte-identical upstream file); flattened to polylines at load time"
+   ]
+  },
+  {
+   "id": "horse",
+   "path": "animals/horse.svg",
+   "name": "Horse",
+   "categories": [
+    "animals"
+   ],
+   "synonyms": [
+    "pony",
+    "stallion"
+   ],
+   "source_url": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Horse/Flat",
+   "download_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Horse/Flat/horse_flat.svg",
+   "license": "MIT",
+   "attribution": "Fluent Emoji by Microsoft Corporation, MIT License (Copyright (c) Microsoft Corporation)",
+   "dimensions": {
+    "width": 32.0,
+    "height": 32.0
+   },
+   "anchor": "bottom",
+   "style": "fluent-flat",
+   "transformations": [
+    "none (byte-identical upstream file); flattened to polylines at load time"
+   ]
+  },
+  {
+   "id": "cow",
+   "path": "animals/cow.svg",
+   "name": "Cow",
+   "categories": [
+    "animals"
+   ],
+   "synonyms": [
+    "cattle",
+    "cows"
+   ],
+   "source_url": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Cow/Flat",
+   "download_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Cow/Flat/cow_flat.svg",
+   "license": "MIT",
+   "attribution": "Fluent Emoji by Microsoft Corporation, MIT License (Copyright (c) Microsoft Corporation)",
+   "dimensions": {
+    "width": 32.0,
+    "height": 32.0
+   },
+   "anchor": "bottom",
+   "style": "fluent-flat",
+   "transformations": [
+    "none (byte-identical upstream file); flattened to polylines at load time"
+   ]
+  },
+  {
+   "id": "elephant",
+   "path": "animals/elephant.svg",
+   "name": "Elephant",
+   "categories": [
+    "animals"
+   ],
+   "synonyms": [
+    "elephants"
+   ],
+   "source_url": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Elephant/Flat",
+   "download_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Elephant/Flat/elephant_flat.svg",
+   "license": "MIT",
+   "attribution": "Fluent Emoji by Microsoft Corporation, MIT License (Copyright (c) Microsoft Corporation)",
+   "dimensions": {
+    "width": 32.0,
+    "height": 32.0
+   },
+   "anchor": "bottom",
+   "style": "fluent-flat",
+   "transformations": [
+    "none (byte-identical upstream file); flattened to polylines at load time"
+   ]
+  },
+  {
+   "id": "butterfly",
+   "path": "animals/butterfly.svg",
+   "name": "Butterfly",
+   "categories": [
+    "animals"
+   ],
+   "synonyms": [
+    "butterflies",
+    "insect"
+   ],
+   "source_url": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Butterfly/Flat",
+   "download_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Butterfly/Flat/butterfly_flat.svg",
+   "license": "MIT",
+   "attribution": "Fluent Emoji by Microsoft Corporation, MIT License (Copyright (c) Microsoft Corporation)",
+   "dimensions": {
+    "width": 32.0,
+    "height": 32.0
+   },
+   "anchor": "center",
+   "style": "fluent-flat",
+   "transformations": [
+    "none (byte-identical upstream file); flattened to polylines at load time"
+   ]
+  },
+  {
+   "id": "honeybee",
+   "path": "animals/honeybee.svg",
+   "name": "Honeybee",
+   "categories": [
+    "animals"
+   ],
+   "synonyms": [
+    "bee",
+    "bees",
+    "pollinator"
+   ],
+   "source_url": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Honeybee/Flat",
+   "download_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Honeybee/Flat/honeybee_flat.svg",
+   "license": "MIT",
+   "attribution": "Fluent Emoji by Microsoft Corporation, MIT License (Copyright (c) Microsoft Corporation)",
+   "dimensions": {
+    "width": 32.0,
+    "height": 32.0
+   },
+   "anchor": "center",
+   "style": "fluent-flat",
+   "transformations": [
+    "none (byte-identical upstream file); flattened to polylines at load time"
+   ]
+  },
+  {
+   "id": "turtle",
+   "path": "animals/turtle.svg",
+   "name": "Turtle",
+   "categories": [
+    "animals"
+   ],
+   "synonyms": [
+    "tortoise"
+   ],
+   "source_url": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Turtle/Flat",
+   "download_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Turtle/Flat/turtle_flat.svg",
+   "license": "MIT",
+   "attribution": "Fluent Emoji by Microsoft Corporation, MIT License (Copyright (c) Microsoft Corporation)",
+   "dimensions": {
+    "width": 32.0,
+    "height": 32.0
+   },
+   "anchor": "bottom",
+   "style": "fluent-flat",
+   "transformations": [
+    "none (byte-identical upstream file); flattened to polylines at load time"
+   ]
+  },
+  {
+   "id": "whale",
+   "path": "animals/whale.svg",
+   "name": "Spouting whale",
+   "categories": [
+    "animals"
+   ],
+   "synonyms": [
+    "whale",
+    "whales"
+   ],
+   "source_url": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Spouting%20whale/Flat",
+   "download_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Spouting%20whale/Flat/spouting_whale_flat.svg",
+   "license": "MIT",
+   "attribution": "Fluent Emoji by Microsoft Corporation, MIT License (Copyright (c) Microsoft Corporation)",
+   "dimensions": {
+    "width": 32.0,
+    "height": 32.0
+   },
+   "anchor": "center",
+   "style": "fluent-flat",
+   "transformations": [
+    "none (byte-identical upstream file); flattened to polylines at load time"
+   ]
+  },
+  {
+   "id": "owl",
+   "path": "animals/owl.svg",
+   "name": "Owl",
+   "categories": [
+    "animals"
+   ],
+   "synonyms": [
+    "owls"
+   ],
+   "source_url": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Owl/Flat",
+   "download_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Owl/Flat/owl_flat.svg",
+   "license": "MIT",
+   "attribution": "Fluent Emoji by Microsoft Corporation, MIT License (Copyright (c) Microsoft Corporation)",
+   "dimensions": {
+    "width": 32.0,
+    "height": 32.0
+   },
+   "anchor": "bottom",
+   "style": "fluent-flat",
+   "transformations": [
+    "none (byte-identical upstream file); flattened to polylines at load time"
+   ]
+  },
+  {
+   "id": "lion",
+   "path": "animals/lion.svg",
+   "name": "Lion",
+   "categories": [
+    "animals"
+   ],
+   "synonyms": [
+    "lions"
+   ],
+   "source_url": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Lion/Flat",
+   "download_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Lion/Flat/lion_flat.svg",
+   "license": "MIT",
+   "attribution": "Fluent Emoji by Microsoft Corporation, MIT License (Copyright (c) Microsoft Corporation)",
+   "dimensions": {
+    "width": 32.0,
+    "height": 32.0
+   },
+   "anchor": "center",
+   "style": "fluent-flat",
+   "transformations": [
+    "none (byte-identical upstream file); flattened to polylines at load time"
+   ]
+  },
+  {
+   "id": "frog",
+   "path": "animals/frog.svg",
+   "name": "Frog",
+   "categories": [
+    "animals"
+   ],
+   "synonyms": [
+    "toad",
+    "frogs"
+   ],
+   "source_url": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Frog/Flat",
+   "download_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Frog/Flat/frog_flat.svg",
+   "license": "MIT",
+   "attribution": "Fluent Emoji by Microsoft Corporation, MIT License (Copyright (c) Microsoft Corporation)",
+   "dimensions": {
+    "width": 32.0,
+    "height": 32.0
+   },
+   "anchor": "center",
+   "style": "fluent-flat",
+   "transformations": [
+    "none (byte-identical upstream file); flattened to polylines at load time"
+   ]
+  },
+  {
+   "id": "ant",
+   "path": "animals/ant.svg",
+   "name": "Ant",
+   "categories": [
+    "animals"
+   ],
+   "synonyms": [
+    "ants"
+   ],
+   "source_url": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Ant/Flat",
+   "download_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Ant/Flat/ant_flat.svg",
+   "license": "MIT",
+   "attribution": "Fluent Emoji by Microsoft Corporation, MIT License (Copyright (c) Microsoft Corporation)",
+   "dimensions": {
+    "width": 32.0,
+    "height": 32.0
+   },
+   "anchor": "center",
+   "style": "fluent-flat",
+   "transformations": [
+    "none (byte-identical upstream file); flattened to polylines at load time"
+   ]
+  },
+  {
+   "id": "rabbit",
+   "path": "animals/rabbit.svg",
+   "name": "Rabbit face",
+   "categories": [
+    "animals"
+   ],
+   "synonyms": [
+    "bunny",
+    "hare"
+   ],
+   "source_url": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Rabbit%20face/Flat",
+   "download_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Rabbit%20face/Flat/rabbit_face_flat.svg",
+   "license": "MIT",
+   "attribution": "Fluent Emoji by Microsoft Corporation, MIT License (Copyright (c) Microsoft Corporation)",
+   "dimensions": {
+    "width": 32.0,
+    "height": 32.0
+   },
+   "anchor": "center",
+   "style": "fluent-flat",
+   "transformations": [
+    "none (byte-identical upstream file); flattened to polylines at load time"
+   ]
+  },
+  {
+   "id": "penguin",
+   "path": "animals/penguin.svg",
+   "name": "Penguin",
+   "categories": [
+    "animals"
+   ],
+   "synonyms": [
+    "penguins"
+   ],
+   "source_url": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Penguin/Flat",
+   "download_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Penguin/Flat/penguin_flat.svg",
+   "license": "MIT",
+   "attribution": "Fluent Emoji by Microsoft Corporation, MIT License (Copyright (c) Microsoft Corporation)",
+   "dimensions": {
+    "width": 32.0,
+    "height": 32.0
+   },
+   "anchor": "bottom",
+   "style": "fluent-flat",
+   "transformations": [
+    "none (byte-identical upstream file); flattened to polylines at load time"
+   ]
+  },
+  {
+   "id": "snail",
+   "path": "animals/snail.svg",
+   "name": "Snail",
+   "categories": [
+    "animals"
+   ],
+   "synonyms": [
+    "slug"
+   ],
+   "source_url": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Snail/Flat",
+   "download_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Snail/Flat/snail_flat.svg",
+   "license": "MIT",
+   "attribution": "Fluent Emoji by Microsoft Corporation, MIT License (Copyright (c) Microsoft Corporation)",
+   "dimensions": {
+    "width": 32.0,
+    "height": 32.0
+   },
+   "anchor": "bottom",
+   "style": "fluent-flat",
+   "transformations": [
+    "none (byte-identical upstream file); flattened to polylines at load time"
+   ]
+  },
+  {
+   "id": "microbe",
+   "path": "animals/microbe.svg",
+   "name": "Microbe",
+   "categories": [
+    "animals"
+   ],
+   "synonyms": [
+    "bacteria",
+    "germ",
+    "virus",
+    "microorganism",
+    "cell"
+   ],
+   "source_url": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Microbe/Flat",
+   "download_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Microbe/Flat/microbe_flat.svg",
+   "license": "MIT",
+   "attribution": "Fluent Emoji by Microsoft Corporation, MIT License (Copyright (c) Microsoft Corporation)",
+   "dimensions": {
+    "width": 32.0,
+    "height": 32.0
+   },
+   "anchor": "center",
+   "style": "fluent-flat",
+   "transformations": [
+    "none (byte-identical upstream file); flattened to polylines at load time"
+   ]
+  },
+  {
+   "id": "droplet",
+   "path": "water/droplet.svg",
+   "name": "Droplet",
+   "categories": [
+    "water"
+   ],
+   "synonyms": [
+    "water",
+    "drop",
+    "droplet",
+    "droplets",
+    "raindrop",
+    "water drop",
+    "evaporation",
+    "evaporate",
+    "evaporates",
+    "evaporating"
+   ],
+   "source_url": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Droplet/Flat",
+   "download_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Droplet/Flat/droplet_flat.svg",
+   "license": "MIT",
+   "attribution": "Fluent Emoji by Microsoft Corporation, MIT License (Copyright (c) Microsoft Corporation)",
+   "dimensions": {
+    "width": 32.0,
+    "height": 32.0
+   },
+   "anchor": "center",
+   "style": "fluent-flat",
+   "transformations": [
+    "none (byte-identical upstream file); flattened to polylines at load time"
+   ]
+  },
+  {
+   "id": "water_wave",
+   "path": "water/water_wave.svg",
+   "name": "Water wave",
+   "categories": [
+    "water"
+   ],
+   "synonyms": [
+    "wave",
+    "waves",
+    "ocean",
+    "sea",
+    "surf",
+    "tide",
+    "lake",
+    "lakes",
+    "pond",
+    "river"
+   ],
+   "source_url": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Water%20wave/Flat",
+   "download_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Water%20wave/Flat/water_wave_flat.svg",
+   "license": "MIT",
+   "attribution": "Fluent Emoji by Microsoft Corporation, MIT License (Copyright (c) Microsoft Corporation)",
+   "dimensions": {
+    "width": 32.0,
+    "height": 32.0
+   },
+   "anchor": "center",
+   "style": "fluent-flat",
+   "transformations": [
+    "none (byte-identical upstream file); flattened to polylines at load time"
+   ]
+  },
+  {
+   "id": "sun",
+   "path": "weather/sun.svg",
+   "name": "Sun",
+   "categories": [
+    "weather"
+   ],
+   "synonyms": [
+    "sunlight",
+    "sunshine",
+    "daylight",
+    "solar"
+   ],
+   "source_url": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Sun/Flat",
+   "download_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Sun/Flat/sun_flat.svg",
+   "license": "MIT",
+   "attribution": "Fluent Emoji by Microsoft Corporation, MIT License (Copyright (c) Microsoft Corporation)",
+   "dimensions": {
+    "width": 32.0,
+    "height": 32.0
+   },
+   "anchor": "center",
+   "style": "fluent-flat",
+   "transformations": [
+    "none (byte-identical upstream file); flattened to polylines at load time"
+   ]
+  },
+  {
+   "id": "cloud",
+   "path": "weather/cloud.svg",
+   "name": "Cloud",
+   "categories": [
+    "weather"
+   ],
+   "synonyms": [
+    "clouds",
+    "overcast",
+    "condensation",
+    "condense",
+    "condenses",
+    "condensing",
+    "vapor",
+    "vapour",
+    "water vapor",
+    "water vapour"
+   ],
+   "source_url": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Cloud/Flat",
+   "download_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Cloud/Flat/cloud_flat.svg",
+   "license": "MIT",
+   "attribution": "Fluent Emoji by Microsoft Corporation, MIT License (Copyright (c) Microsoft Corporation)",
+   "dimensions": {
+    "width": 32.0,
+    "height": 32.0
+   },
+   "anchor": "center",
+   "style": "fluent-flat",
+   "transformations": [
+    "none (byte-identical upstream file); flattened to polylines at load time"
+   ]
+  },
+  {
+   "id": "rain_cloud",
+   "path": "weather/rain_cloud.svg",
+   "name": "Cloud with rain",
+   "categories": [
+    "weather"
+   ],
+   "synonyms": [
+    "rain",
+    "rains",
+    "rainfall",
+    "raining",
+    "precipitation",
+    "shower",
+    "rain falls"
+   ],
+   "source_url": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Cloud%20with%20rain/Flat",
+   "download_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Cloud%20with%20rain/Flat/cloud_with_rain_flat.svg",
+   "license": "MIT",
+   "attribution": "Fluent Emoji by Microsoft Corporation, MIT License (Copyright (c) Microsoft Corporation)",
+   "dimensions": {
+    "width": 32.0,
+    "height": 32.0
+   },
+   "anchor": "center",
+   "style": "fluent-flat",
+   "transformations": [
+    "none (byte-identical upstream file); flattened to polylines at load time"
+   ]
+  },
+  {
+   "id": "snow_cloud",
+   "path": "weather/snow_cloud.svg",
+   "name": "Cloud with snow",
+   "categories": [
+    "weather"
+   ],
+   "synonyms": [
+    "snowfall",
+    "snowing"
+   ],
+   "source_url": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Cloud%20with%20snow/Flat",
+   "download_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Cloud%20with%20snow/Flat/cloud_with_snow_flat.svg",
+   "license": "MIT",
+   "attribution": "Fluent Emoji by Microsoft Corporation, MIT License (Copyright (c) Microsoft Corporation)",
+   "dimensions": {
+    "width": 32.0,
+    "height": 32.0
+   },
+   "anchor": "center",
+   "style": "fluent-flat",
+   "transformations": [
+    "none (byte-identical upstream file); flattened to polylines at load time"
+   ]
+  },
+  {
+   "id": "lightning_cloud",
+   "path": "weather/lightning_cloud.svg",
+   "name": "Cloud with lightning",
+   "categories": [
+    "weather"
+   ],
+   "synonyms": [
+    "thunderstorm",
+    "storm",
+    "thunder"
+   ],
+   "source_url": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Cloud%20with%20lightning/Flat",
+   "download_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Cloud%20with%20lightning/Flat/cloud_with_lightning_flat.svg",
+   "license": "MIT",
+   "attribution": "Fluent Emoji by Microsoft Corporation, MIT License (Copyright (c) Microsoft Corporation)",
+   "dimensions": {
+    "width": 32.0,
+    "height": 32.0
+   },
+   "anchor": "center",
+   "style": "fluent-flat",
+   "transformations": [
+    "none (byte-identical upstream file); flattened to polylines at load time"
+   ]
+  },
+  {
+   "id": "high_voltage",
+   "path": "weather/high_voltage.svg",
+   "name": "High voltage",
+   "categories": [
+    "weather"
+   ],
+   "synonyms": [
+    "lightning",
+    "electricity",
+    "lightning bolt",
+    "voltage"
+   ],
+   "source_url": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/High%20voltage/Flat",
+   "download_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/High%20voltage/Flat/high_voltage_flat.svg",
+   "license": "MIT",
+   "attribution": "Fluent Emoji by Microsoft Corporation, MIT License (Copyright (c) Microsoft Corporation)",
+   "dimensions": {
+    "width": 32.0,
+    "height": 32.0
+   },
+   "anchor": "center",
+   "style": "fluent-flat",
+   "transformations": [
+    "none (byte-identical upstream file); flattened to polylines at load time"
+   ]
+  },
+  {
+   "id": "snowflake",
+   "path": "weather/snowflake.svg",
+   "name": "Snowflake",
+   "categories": [
+    "weather"
+   ],
+   "synonyms": [
+    "snow",
+    "ice crystal",
+    "frost"
+   ],
+   "source_url": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Snowflake/Flat",
+   "download_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Snowflake/Flat/snowflake_flat.svg",
+   "license": "MIT",
+   "attribution": "Fluent Emoji by Microsoft Corporation, MIT License (Copyright (c) Microsoft Corporation)",
+   "dimensions": {
+    "width": 32.0,
+    "height": 32.0
+   },
+   "anchor": "center",
+   "style": "fluent-flat",
+   "transformations": [
+    "none (byte-identical upstream file); flattened to polylines at load time"
+   ]
+  },
+  {
+   "id": "tornado",
+   "path": "weather/tornado.svg",
+   "name": "Tornado",
+   "categories": [
+    "weather"
+   ],
+   "synonyms": [
+    "twister",
+    "cyclone"
+   ],
+   "source_url": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Tornado/Flat",
+   "download_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Tornado/Flat/tornado_flat.svg",
+   "license": "MIT",
+   "attribution": "Fluent Emoji by Microsoft Corporation, MIT License (Copyright (c) Microsoft Corporation)",
+   "dimensions": {
+    "width": 32.0,
+    "height": 32.0
+   },
+   "anchor": "center",
+   "style": "fluent-flat",
+   "transformations": [
+    "none (byte-identical upstream file); flattened to polylines at load time"
+   ]
+  },
+  {
+   "id": "rainbow",
+   "path": "weather/rainbow.svg",
+   "name": "Rainbow",
+   "categories": [
+    "weather"
+   ],
+   "synonyms": [
+    "rainbows"
+   ],
+   "source_url": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Rainbow/Flat",
+   "download_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Rainbow/Flat/rainbow_flat.svg",
+   "license": "MIT",
+   "attribution": "Fluent Emoji by Microsoft Corporation, MIT License (Copyright (c) Microsoft Corporation)",
+   "dimensions": {
+    "width": 32.0,
+    "height": 32.0
+   },
+   "anchor": "center",
+   "style": "fluent-flat",
+   "transformations": [
+    "none (byte-identical upstream file); flattened to polylines at load time"
+   ]
+  },
+  {
+   "id": "umbrella",
+   "path": "weather/umbrella.svg",
+   "name": "Umbrella",
+   "categories": [
+    "weather"
+   ],
+   "synonyms": [
+    "parasol"
+   ],
+   "source_url": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Umbrella/Flat",
+   "download_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Umbrella/Flat/umbrella_flat.svg",
+   "license": "MIT",
+   "attribution": "Fluent Emoji by Microsoft Corporation, MIT License (Copyright (c) Microsoft Corporation)",
+   "dimensions": {
+    "width": 32.0,
+    "height": 32.0
+   },
+   "anchor": "center",
+   "style": "fluent-flat",
+   "transformations": [
+    "none (byte-identical upstream file); flattened to polylines at load time"
+   ]
+  },
+  {
+   "id": "fire",
+   "path": "weather/fire.svg",
+   "name": "Fire",
+   "categories": [
+    "weather"
+   ],
+   "synonyms": [
+    "flame",
+    "flames",
+    "blaze"
+   ],
+   "source_url": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Fire/Flat",
+   "download_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Fire/Flat/fire_flat.svg",
+   "license": "MIT",
+   "attribution": "Fluent Emoji by Microsoft Corporation, MIT License (Copyright (c) Microsoft Corporation)",
+   "dimensions": {
+    "width": 32.0,
+    "height": 32.0
+   },
+   "anchor": "bottom",
+   "style": "fluent-flat",
+   "transformations": [
+    "none (byte-identical upstream file); flattened to polylines at load time"
+   ]
+  },
+  {
+   "id": "thermometer",
+   "path": "science/thermometer.svg",
+   "name": "Thermometer",
+   "categories": [
+    "science"
+   ],
+   "synonyms": [
+    "temperature"
+   ],
+   "source_url": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Thermometer/Flat",
+   "download_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Thermometer/Flat/thermometer_flat.svg",
+   "license": "MIT",
+   "attribution": "Fluent Emoji by Microsoft Corporation, MIT License (Copyright (c) Microsoft Corporation)",
+   "dimensions": {
+    "width": 32.0,
+    "height": 32.0
+   },
+   "anchor": "center",
+   "style": "fluent-flat",
+   "transformations": [
+    "none (byte-identical upstream file); flattened to polylines at load time"
+   ]
+  },
+  {
+   "id": "house",
+   "path": "buildings/house.svg",
+   "name": "House",
+   "categories": [
+    "buildings"
+   ],
+   "synonyms": [
+    "home",
+    "dwelling",
+    "cottage"
+   ],
+   "source_url": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/House/Flat",
+   "download_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/House/Flat/house_flat.svg",
+   "license": "MIT",
+   "attribution": "Fluent Emoji by Microsoft Corporation, MIT License (Copyright (c) Microsoft Corporation)",
+   "dimensions": {
+    "width": 32.0,
+    "height": 32.0
+   },
+   "anchor": "bottom",
+   "style": "fluent-flat",
+   "transformations": [
+    "none (byte-identical upstream file); flattened to polylines at load time"
+   ]
+  },
+  {
+   "id": "office_building",
+   "path": "buildings/office_building.svg",
+   "name": "Office building",
+   "categories": [
+    "buildings"
+   ],
+   "synonyms": [
+    "office",
+    "skyscraper",
+    "tower block"
+   ],
+   "source_url": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Office%20building/Flat",
+   "download_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Office%20building/Flat/office_building_flat.svg",
+   "license": "MIT",
+   "attribution": "Fluent Emoji by Microsoft Corporation, MIT License (Copyright (c) Microsoft Corporation)",
+   "dimensions": {
+    "width": 32.0,
+    "height": 32.0
+   },
+   "anchor": "bottom",
+   "style": "fluent-flat",
+   "transformations": [
+    "none (byte-identical upstream file); flattened to polylines at load time"
+   ]
+  },
+  {
+   "id": "factory",
+   "path": "buildings/factory.svg",
+   "name": "Factory",
+   "categories": [
+    "buildings"
+   ],
+   "synonyms": [
+    "plant building",
+    "industry",
+    "manufacturing"
+   ],
+   "source_url": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Factory/Flat",
+   "download_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Factory/Flat/factory_flat.svg",
+   "license": "MIT",
+   "attribution": "Fluent Emoji by Microsoft Corporation, MIT License (Copyright (c) Microsoft Corporation)",
+   "dimensions": {
+    "width": 32.0,
+    "height": 32.0
+   },
+   "anchor": "bottom",
+   "style": "fluent-flat",
+   "transformations": [
+    "none (byte-identical upstream file); flattened to polylines at load time"
+   ]
+  },
+  {
+   "id": "school",
+   "path": "buildings/school.svg",
+   "name": "School",
+   "categories": [
+    "buildings"
+   ],
+   "synonyms": [
+    "schoolhouse"
+   ],
+   "source_url": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/School/Flat",
+   "download_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/School/Flat/school_flat.svg",
+   "license": "MIT",
+   "attribution": "Fluent Emoji by Microsoft Corporation, MIT License (Copyright (c) Microsoft Corporation)",
+   "dimensions": {
+    "width": 32.0,
+    "height": 32.0
+   },
+   "anchor": "bottom",
+   "style": "fluent-flat",
+   "transformations": [
+    "none (byte-identical upstream file); flattened to polylines at load time"
+   ]
+  },
+  {
+   "id": "hospital",
+   "path": "buildings/hospital.svg",
+   "name": "Hospital",
+   "categories": [
+    "buildings"
+   ],
+   "synonyms": [
+    "clinic"
+   ],
+   "source_url": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Hospital/Flat",
+   "download_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Hospital/Flat/hospital_flat.svg",
+   "license": "MIT",
+   "attribution": "Fluent Emoji by Microsoft Corporation, MIT License (Copyright (c) Microsoft Corporation)",
+   "dimensions": {
+    "width": 32.0,
+    "height": 32.0
+   },
+   "anchor": "bottom",
+   "style": "fluent-flat",
+   "transformations": [
+    "none (byte-identical upstream file); flattened to polylines at load time"
+   ]
+  },
+  {
+   "id": "classical_building",
+   "path": "buildings/classical_building.svg",
+   "name": "Classical building",
+   "categories": [
+    "buildings"
+   ],
+   "synonyms": [
+    "museum",
+    "bank",
+    "government building"
+   ],
+   "source_url": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Classical%20building/Flat",
+   "download_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Classical%20building/Flat/classical_building_flat.svg",
+   "license": "MIT",
+   "attribution": "Fluent Emoji by Microsoft Corporation, MIT License (Copyright (c) Microsoft Corporation)",
+   "dimensions": {
+    "width": 32.0,
+    "height": 32.0
+   },
+   "anchor": "bottom",
+   "style": "fluent-flat",
+   "transformations": [
+    "none (byte-identical upstream file); flattened to polylines at load time"
+   ]
+  },
+  {
+   "id": "castle",
+   "path": "buildings/castle.svg",
+   "name": "Castle",
+   "categories": [
+    "buildings"
+   ],
+   "synonyms": [
+    "fortress"
+   ],
+   "source_url": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Castle/Flat",
+   "download_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Castle/Flat/castle_flat.svg",
+   "license": "MIT",
+   "attribution": "Fluent Emoji by Microsoft Corporation, MIT License (Copyright (c) Microsoft Corporation)",
+   "dimensions": {
+    "width": 32.0,
+    "height": 32.0
+   },
+   "anchor": "bottom",
+   "style": "fluent-flat",
+   "transformations": [
+    "none (byte-identical upstream file); flattened to polylines at load time"
+   ]
+  },
+  {
+   "id": "tent",
+   "path": "buildings/tent.svg",
+   "name": "Tent",
+   "categories": [
+    "buildings"
+   ],
+   "synonyms": [
+    "camping"
+   ],
+   "source_url": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Tent/Flat",
+   "download_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Tent/Flat/tent_flat.svg",
+   "license": "MIT",
+   "attribution": "Fluent Emoji by Microsoft Corporation, MIT License (Copyright (c) Microsoft Corporation)",
+   "dimensions": {
+    "width": 32.0,
+    "height": 32.0
+   },
+   "anchor": "bottom",
+   "style": "fluent-flat",
+   "transformations": [
+    "none (byte-identical upstream file); flattened to polylines at load time"
+   ]
+  },
+  {
+   "id": "chair",
+   "path": "furniture/chair.svg",
+   "name": "Chair",
+   "categories": [
+    "furniture"
+   ],
+   "synonyms": [
+    "seat",
+    "stool"
+   ],
+   "source_url": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Chair/Flat",
+   "download_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Chair/Flat/chair_flat.svg",
+   "license": "MIT",
+   "attribution": "Fluent Emoji by Microsoft Corporation, MIT License (Copyright (c) Microsoft Corporation)",
+   "dimensions": {
+    "width": 32.0,
+    "height": 32.0
+   },
+   "anchor": "bottom",
+   "style": "fluent-flat",
+   "transformations": [
+    "none (byte-identical upstream file); flattened to polylines at load time"
+   ]
+  },
+  {
+   "id": "bed",
+   "path": "furniture/bed.svg",
+   "name": "Bed",
+   "categories": [
+    "furniture"
+   ],
+   "synonyms": [
+    "beds"
+   ],
+   "source_url": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Bed/Flat",
+   "download_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Bed/Flat/bed_flat.svg",
+   "license": "MIT",
+   "attribution": "Fluent Emoji by Microsoft Corporation, MIT License (Copyright (c) Microsoft Corporation)",
+   "dimensions": {
+    "width": 32.0,
+    "height": 32.0
+   },
+   "anchor": "bottom",
+   "style": "fluent-flat",
+   "transformations": [
+    "none (byte-identical upstream file); flattened to polylines at load time"
+   ]
+  },
+  {
+   "id": "couch",
+   "path": "furniture/couch.svg",
+   "name": "Couch and lamp",
+   "categories": [
+    "furniture"
+   ],
+   "synonyms": [
+    "sofa",
+    "couch",
+    "lamp"
+   ],
+   "source_url": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Couch%20and%20lamp/Flat",
+   "download_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Couch%20and%20lamp/Flat/couch_and_lamp_flat.svg",
+   "license": "MIT",
+   "attribution": "Fluent Emoji by Microsoft Corporation, MIT License (Copyright (c) Microsoft Corporation)",
+   "dimensions": {
+    "width": 32.0,
+    "height": 32.0
+   },
+   "anchor": "bottom",
+   "style": "fluent-flat",
+   "transformations": [
+    "none (byte-identical upstream file); flattened to polylines at load time"
+   ]
+  },
+  {
+   "id": "door",
+   "path": "furniture/door.svg",
+   "name": "Door",
+   "categories": [
+    "furniture"
+   ],
+   "synonyms": [
+    "doorway"
+   ],
+   "source_url": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Door/Flat",
+   "download_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Door/Flat/door_flat.svg",
+   "license": "MIT",
+   "attribution": "Fluent Emoji by Microsoft Corporation, MIT License (Copyright (c) Microsoft Corporation)",
+   "dimensions": {
+    "width": 32.0,
+    "height": 32.0
+   },
+   "anchor": "bottom",
+   "style": "fluent-flat",
+   "transformations": [
+    "none (byte-identical upstream file); flattened to polylines at load time"
+   ]
+  },
+  {
+   "id": "window",
+   "path": "furniture/window.svg",
+   "name": "Window",
+   "categories": [
+    "furniture"
+   ],
+   "synonyms": [
+    "windows"
+   ],
+   "source_url": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Window/Flat",
+   "download_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Window/Flat/window_flat.svg",
+   "license": "MIT",
+   "attribution": "Fluent Emoji by Microsoft Corporation, MIT License (Copyright (c) Microsoft Corporation)",
+   "dimensions": {
+    "width": 32.0,
+    "height": 32.0
+   },
+   "anchor": "center",
+   "style": "fluent-flat",
+   "transformations": [
+    "none (byte-identical upstream file); flattened to polylines at load time"
+   ]
+  },
+  {
+   "id": "car",
+   "path": "vehicles/car.svg",
+   "name": "Automobile",
+   "categories": [
+    "vehicles"
+   ],
+   "synonyms": [
+    "automobile",
+    "cars",
+    "vehicle"
+   ],
+   "source_url": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Automobile/Flat",
+   "download_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Automobile/Flat/automobile_flat.svg",
+   "license": "MIT",
+   "attribution": "Fluent Emoji by Microsoft Corporation, MIT License (Copyright (c) Microsoft Corporation)",
+   "dimensions": {
+    "width": 32.0,
+    "height": 32.0
+   },
+   "anchor": "bottom",
+   "style": "fluent-flat",
+   "transformations": [
+    "none (byte-identical upstream file); flattened to polylines at load time"
+   ]
+  },
+  {
+   "id": "bus",
+   "path": "vehicles/bus.svg",
+   "name": "Bus",
+   "categories": [
+    "vehicles"
+   ],
+   "synonyms": [
+    "coach"
+   ],
+   "source_url": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Bus/Flat",
+   "download_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Bus/Flat/bus_flat.svg",
+   "license": "MIT",
+   "attribution": "Fluent Emoji by Microsoft Corporation, MIT License (Copyright (c) Microsoft Corporation)",
+   "dimensions": {
+    "width": 32.0,
+    "height": 32.0
+   },
+   "anchor": "bottom",
+   "style": "fluent-flat",
+   "transformations": [
+    "none (byte-identical upstream file); flattened to polylines at load time"
+   ]
+  },
+  {
+   "id": "bicycle",
+   "path": "vehicles/bicycle.svg",
+   "name": "Bicycle",
+   "categories": [
+    "vehicles"
+   ],
+   "synonyms": [
+    "bike",
+    "push bike"
+   ],
+   "source_url": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Bicycle/Flat",
+   "download_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Bicycle/Flat/bicycle_flat.svg",
+   "license": "MIT",
+   "attribution": "Fluent Emoji by Microsoft Corporation, MIT License (Copyright (c) Microsoft Corporation)",
+   "dimensions": {
+    "width": 32.0,
+    "height": 32.0
+   },
+   "anchor": "bottom",
+   "style": "fluent-flat",
+   "transformations": [
+    "none (byte-identical upstream file); flattened to polylines at load time"
+   ]
+  },
+  {
+   "id": "airplane",
+   "path": "vehicles/airplane.svg",
+   "name": "Airplane",
+   "categories": [
+    "vehicles"
+   ],
+   "synonyms": [
+    "plane",
+    "aircraft",
+    "jet"
+   ],
+   "source_url": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Airplane/Flat",
+   "download_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Airplane/Flat/airplane_flat.svg",
+   "license": "MIT",
+   "attribution": "Fluent Emoji by Microsoft Corporation, MIT License (Copyright (c) Microsoft Corporation)",
+   "dimensions": {
+    "width": 32.0,
+    "height": 32.0
+   },
+   "anchor": "center",
+   "style": "fluent-flat",
+   "transformations": [
+    "none (byte-identical upstream file); flattened to polylines at load time"
+   ]
+  },
+  {
+   "id": "rocket",
+   "path": "space/rocket.svg",
+   "name": "Rocket",
+   "categories": [
+    "space"
+   ],
+   "synonyms": [
+    "spaceship",
+    "spacecraft",
+    "launch"
+   ],
+   "source_url": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Rocket/Flat",
+   "download_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Rocket/Flat/rocket_flat.svg",
+   "license": "MIT",
+   "attribution": "Fluent Emoji by Microsoft Corporation, MIT License (Copyright (c) Microsoft Corporation)",
+   "dimensions": {
+    "width": 32.0,
+    "height": 32.0
+   },
+   "anchor": "center",
+   "style": "fluent-flat",
+   "transformations": [
+    "none (byte-identical upstream file); flattened to polylines at load time"
+   ]
+  },
+  {
+   "id": "train",
+   "path": "vehicles/train.svg",
+   "name": "Locomotive",
+   "categories": [
+    "vehicles"
+   ],
+   "synonyms": [
+    "locomotive",
+    "railway",
+    "steam train"
+   ],
+   "source_url": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Locomotive/Flat",
+   "download_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Locomotive/Flat/locomotive_flat.svg",
+   "license": "MIT",
+   "attribution": "Fluent Emoji by Microsoft Corporation, MIT License (Copyright (c) Microsoft Corporation)",
+   "dimensions": {
+    "width": 32.0,
+    "height": 32.0
+   },
+   "anchor": "bottom",
+   "style": "fluent-flat",
+   "transformations": [
+    "none (byte-identical upstream file); flattened to polylines at load time"
+   ]
+  },
+  {
+   "id": "sailboat",
+   "path": "vehicles/sailboat.svg",
+   "name": "Sailboat",
+   "categories": [
+    "vehicles"
+   ],
+   "synonyms": [
+    "boat",
+    "ship",
+    "yacht"
+   ],
+   "source_url": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Sailboat/Flat",
+   "download_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Sailboat/Flat/sailboat_flat.svg",
+   "license": "MIT",
+   "attribution": "Fluent Emoji by Microsoft Corporation, MIT License (Copyright (c) Microsoft Corporation)",
+   "dimensions": {
+    "width": 32.0,
+    "height": 32.0
+   },
+   "anchor": "bottom",
+   "style": "fluent-flat",
+   "transformations": [
+    "none (byte-identical upstream file); flattened to polylines at load time"
+   ]
+  },
+  {
+   "id": "tractor",
+   "path": "vehicles/tractor.svg",
+   "name": "Tractor",
+   "categories": [
+    "vehicles"
+   ],
+   "synonyms": [
+    "farm vehicle"
+   ],
+   "source_url": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Tractor/Flat",
+   "download_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Tractor/Flat/tractor_flat.svg",
+   "license": "MIT",
+   "attribution": "Fluent Emoji by Microsoft Corporation, MIT License (Copyright (c) Microsoft Corporation)",
+   "dimensions": {
+    "width": 32.0,
+    "height": 32.0
+   },
+   "anchor": "bottom",
+   "style": "fluent-flat",
+   "transformations": [
+    "none (byte-identical upstream file); flattened to polylines at load time"
+   ]
+  },
+  {
+   "id": "microscope",
+   "path": "science/microscope.svg",
+   "name": "Microscope",
+   "categories": [
+    "science"
+   ],
+   "synonyms": [
+    "magnifier"
+   ],
+   "source_url": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Microscope/Flat",
+   "download_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Microscope/Flat/microscope_flat.svg",
+   "license": "MIT",
+   "attribution": "Fluent Emoji by Microsoft Corporation, MIT License (Copyright (c) Microsoft Corporation)",
+   "dimensions": {
+    "width": 32.0,
+    "height": 32.0
+   },
+   "anchor": "bottom",
+   "style": "fluent-flat",
+   "transformations": [
+    "none (byte-identical upstream file); flattened to polylines at load time"
+   ]
+  },
+  {
+   "id": "telescope",
+   "path": "science/telescope.svg",
+   "name": "Telescope",
+   "categories": [
+    "science"
+   ],
+   "synonyms": [
+    "observatory"
+   ],
+   "source_url": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Telescope/Flat",
+   "download_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Telescope/Flat/telescope_flat.svg",
+   "license": "MIT",
+   "attribution": "Fluent Emoji by Microsoft Corporation, MIT License (Copyright (c) Microsoft Corporation)",
+   "dimensions": {
+    "width": 32.0,
+    "height": 32.0
+   },
+   "anchor": "bottom",
+   "style": "fluent-flat",
+   "transformations": [
+    "none (byte-identical upstream file); flattened to polylines at load time"
+   ]
+  },
+  {
+   "id": "test_tube",
+   "path": "science/test_tube.svg",
+   "name": "Test tube",
+   "categories": [
+    "science"
+   ],
+   "synonyms": [
+    "vial",
+    "sample"
+   ],
+   "source_url": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Test%20tube/Flat",
+   "download_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Test%20tube/Flat/test_tube_flat.svg",
+   "license": "MIT",
+   "attribution": "Fluent Emoji by Microsoft Corporation, MIT License (Copyright (c) Microsoft Corporation)",
+   "dimensions": {
+    "width": 32.0,
+    "height": 32.0
+   },
+   "anchor": "center",
+   "style": "fluent-flat",
+   "transformations": [
+    "none (byte-identical upstream file); flattened to polylines at load time"
+   ]
+  },
+  {
+   "id": "petri_dish",
+   "path": "science/petri_dish.svg",
+   "name": "Petri dish",
+   "categories": [
+    "science"
+   ],
+   "synonyms": [
+    "culture dish"
+   ],
+   "source_url": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Petri%20dish/Flat",
+   "download_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Petri%20dish/Flat/petri_dish_flat.svg",
+   "license": "MIT",
+   "attribution": "Fluent Emoji by Microsoft Corporation, MIT License (Copyright (c) Microsoft Corporation)",
+   "dimensions": {
+    "width": 32.0,
+    "height": 32.0
+   },
+   "anchor": "center",
+   "style": "fluent-flat",
+   "transformations": [
+    "none (byte-identical upstream file); flattened to polylines at load time"
+   ]
+  },
+  {
+   "id": "dna",
+   "path": "science/dna.svg",
+   "name": "Dna",
+   "categories": [
+    "science"
+   ],
+   "synonyms": [
+    "gene",
+    "genes",
+    "genetics",
+    "double helix",
+    "chromosome"
+   ],
+   "source_url": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Dna/Flat",
+   "download_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Dna/Flat/dna_flat.svg",
+   "license": "MIT",
+   "attribution": "Fluent Emoji by Microsoft Corporation, MIT License (Copyright (c) Microsoft Corporation)",
+   "dimensions": {
+    "width": 32.0,
+    "height": 32.0
+   },
+   "anchor": "center",
+   "style": "fluent-flat",
+   "transformations": [
+    "none (byte-identical upstream file); flattened to polylines at load time"
+   ]
+  },
+  {
+   "id": "magnet",
+   "path": "science/magnet.svg",
+   "name": "Magnet",
+   "categories": [
+    "science"
+   ],
+   "synonyms": [
+    "magnetism",
+    "magnetic"
+   ],
+   "source_url": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Magnet/Flat",
+   "download_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Magnet/Flat/magnet_flat.svg",
+   "license": "MIT",
+   "attribution": "Fluent Emoji by Microsoft Corporation, MIT License (Copyright (c) Microsoft Corporation)",
+   "dimensions": {
+    "width": 32.0,
+    "height": 32.0
+   },
+   "anchor": "center",
+   "style": "fluent-flat",
+   "transformations": [
+    "none (byte-identical upstream file); flattened to polylines at load time"
+   ]
+  },
+  {
+   "id": "alembic",
+   "path": "science/alembic.svg",
+   "name": "Alembic",
+   "categories": [
+    "science"
+   ],
+   "synonyms": [
+    "flask",
+    "beaker",
+    "chemistry",
+    "distillation"
+   ],
+   "source_url": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Alembic/Flat",
+   "download_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Alembic/Flat/alembic_flat.svg",
+   "license": "MIT",
+   "attribution": "Fluent Emoji by Microsoft Corporation, MIT License (Copyright (c) Microsoft Corporation)",
+   "dimensions": {
+    "width": 32.0,
+    "height": 32.0
+   },
+   "anchor": "center",
+   "style": "fluent-flat",
+   "transformations": [
+    "none (byte-identical upstream file); flattened to polylines at load time"
+   ]
+  },
+  {
+   "id": "atom",
+   "path": "science/atom.svg",
+   "name": "Atom symbol",
+   "categories": [
+    "science"
+   ],
+   "synonyms": [
+    "atoms",
+    "nucleus",
+    "electron",
+    "physics"
+   ],
+   "source_url": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Atom%20symbol/Flat",
+   "download_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Atom%20symbol/Flat/atom_symbol_flat.svg",
+   "license": "MIT",
+   "attribution": "Fluent Emoji by Microsoft Corporation, MIT License (Copyright (c) Microsoft Corporation)",
+   "dimensions": {
+    "width": 32.0,
+    "height": 32.0
+   },
+   "anchor": "center",
+   "style": "fluent-flat",
+   "transformations": [
+    "none (byte-identical upstream file); flattened to polylines at load time"
+   ]
+  },
+  {
+   "id": "balance_scale",
+   "path": "science/balance_scale.svg",
+   "name": "Balance scale",
+   "categories": [
+    "science"
+   ],
+   "synonyms": [
+    "scale",
+    "scales",
+    "weighing"
+   ],
+   "source_url": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Balance%20scale/Flat",
+   "download_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Balance%20scale/Flat/balance_scale_flat.svg",
+   "license": "MIT",
+   "attribution": "Fluent Emoji by Microsoft Corporation, MIT License (Copyright (c) Microsoft Corporation)",
+   "dimensions": {
+    "width": 32.0,
+    "height": 32.0
+   },
+   "anchor": "center",
+   "style": "fluent-flat",
+   "transformations": [
+    "none (byte-identical upstream file); flattened to polylines at load time"
+   ]
+  },
+  {
+   "id": "laptop",
+   "path": "tech/laptop.svg",
+   "name": "Laptop",
+   "categories": [
+    "tech"
+   ],
+   "synonyms": [
+    "notebook computer",
+    "computer",
+    "computers"
+   ],
+   "source_url": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Laptop/Flat",
+   "download_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Laptop/Flat/laptop_flat.svg",
+   "license": "MIT",
+   "attribution": "Fluent Emoji by Microsoft Corporation, MIT License (Copyright (c) Microsoft Corporation)",
+   "dimensions": {
+    "width": 32.0,
+    "height": 32.0
+   },
+   "anchor": "bottom",
+   "style": "fluent-flat",
+   "transformations": [
+    "none (byte-identical upstream file); flattened to polylines at load time"
+   ]
+  },
+  {
+   "id": "desktop_computer",
+   "path": "tech/desktop_computer.svg",
+   "name": "Desktop computer",
+   "categories": [
+    "tech"
+   ],
+   "synonyms": [
+    "pc",
+    "monitor",
+    "workstation"
+   ],
+   "source_url": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Desktop%20computer/Flat",
+   "download_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Desktop%20computer/Flat/desktop_computer_flat.svg",
+   "license": "MIT",
+   "attribution": "Fluent Emoji by Microsoft Corporation, MIT License (Copyright (c) Microsoft Corporation)",
+   "dimensions": {
+    "width": 32.0,
+    "height": 32.0
+   },
+   "anchor": "bottom",
+   "style": "fluent-flat",
+   "transformations": [
+    "none (byte-identical upstream file); flattened to polylines at load time"
+   ]
+  },
+  {
+   "id": "mobile_phone",
+   "path": "tech/mobile_phone.svg",
+   "name": "Mobile phone",
+   "categories": [
+    "tech"
+   ],
+   "synonyms": [
+    "phone",
+    "smartphone",
+    "cellphone"
+   ],
+   "source_url": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Mobile%20phone/Flat",
+   "download_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Mobile%20phone/Flat/mobile_phone_flat.svg",
+   "license": "MIT",
+   "attribution": "Fluent Emoji by Microsoft Corporation, MIT License (Copyright (c) Microsoft Corporation)",
+   "dimensions": {
+    "width": 32.0,
+    "height": 32.0
+   },
+   "anchor": "center",
+   "style": "fluent-flat",
+   "transformations": [
+    "none (byte-identical upstream file); flattened to polylines at load time"
+   ]
+  },
+  {
+   "id": "robot",
+   "path": "tech/robot.svg",
+   "name": "Robot",
+   "categories": [
+    "tech"
+   ],
+   "synonyms": [
+    "robots",
+    "android",
+    "ai"
+   ],
+   "source_url": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Robot/Flat",
+   "download_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Robot/Flat/robot_flat.svg",
+   "license": "MIT",
+   "attribution": "Fluent Emoji by Microsoft Corporation, MIT License (Copyright (c) Microsoft Corporation)",
+   "dimensions": {
+    "width": 32.0,
+    "height": 32.0
+   },
+   "anchor": "center",
+   "style": "fluent-flat",
+   "transformations": [
+    "none (byte-identical upstream file); flattened to polylines at load time"
+   ]
+  },
+  {
+   "id": "battery",
+   "path": "tech/battery.svg",
+   "name": "Battery",
+   "categories": [
+    "tech"
+   ],
+   "synonyms": [
+    "batteries",
+    "power cell"
+   ],
+   "source_url": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Battery/Flat",
+   "download_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Battery/Flat/battery_flat.svg",
+   "license": "MIT",
+   "attribution": "Fluent Emoji by Microsoft Corporation, MIT License (Copyright (c) Microsoft Corporation)",
+   "dimensions": {
+    "width": 32.0,
+    "height": 32.0
+   },
+   "anchor": "center",
+   "style": "fluent-flat",
+   "transformations": [
+    "none (byte-identical upstream file); flattened to polylines at load time"
+   ]
+  },
+  {
+   "id": "light_bulb",
+   "path": "tech/light_bulb.svg",
+   "name": "Light bulb",
+   "categories": [
+    "tech"
+   ],
+   "synonyms": [
+    "bulb",
+    "lamp bulb",
+    "idea"
+   ],
+   "source_url": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Light%20bulb/Flat",
+   "download_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Light%20bulb/Flat/light_bulb_flat.svg",
+   "license": "MIT",
+   "attribution": "Fluent Emoji by Microsoft Corporation, MIT License (Copyright (c) Microsoft Corporation)",
+   "dimensions": {
+    "width": 32.0,
+    "height": 32.0
+   },
+   "anchor": "center",
+   "style": "fluent-flat",
+   "transformations": [
+    "none (byte-identical upstream file); flattened to polylines at load time"
+   ]
+  },
+  {
+   "id": "satellite_antenna",
+   "path": "tech/satellite_antenna.svg",
+   "name": "Satellite antenna",
+   "categories": [
+    "tech"
+   ],
+   "synonyms": [
+    "antenna",
+    "dish",
+    "radio"
+   ],
+   "source_url": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Satellite%20antenna/Flat",
+   "download_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Satellite%20antenna/Flat/satellite_antenna_flat.svg",
+   "license": "MIT",
+   "attribution": "Fluent Emoji by Microsoft Corporation, MIT License (Copyright (c) Microsoft Corporation)",
+   "dimensions": {
+    "width": 32.0,
+    "height": 32.0
+   },
+   "anchor": "bottom",
+   "style": "fluent-flat",
+   "transformations": [
+    "none (byte-identical upstream file); flattened to polylines at load time"
+   ]
+  },
+  {
+   "id": "gear",
+   "path": "tech/gear.svg",
+   "name": "Gear",
+   "categories": [
+    "tech"
+   ],
+   "synonyms": [
+    "gears",
+    "cog",
+    "machine",
+    "mechanism"
+   ],
+   "source_url": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Gear/Flat",
+   "download_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Gear/Flat/gear_flat.svg",
+   "license": "MIT",
+   "attribution": "Fluent Emoji by Microsoft Corporation, MIT License (Copyright (c) Microsoft Corporation)",
+   "dimensions": {
+    "width": 32.0,
+    "height": 32.0
+   },
+   "anchor": "center",
+   "style": "fluent-flat",
+   "transformations": [
+    "none (byte-identical upstream file); flattened to polylines at load time"
+   ]
+  },
+  {
+   "id": "ringed_planet",
+   "path": "space/ringed_planet.svg",
+   "name": "Ringed planet",
+   "categories": [
+    "space"
+   ],
+   "synonyms": [
+    "planet",
+    "planets",
+    "saturn"
+   ],
+   "source_url": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Ringed%20planet/Flat",
+   "download_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Ringed%20planet/Flat/ringed_planet_flat.svg",
+   "license": "MIT",
+   "attribution": "Fluent Emoji by Microsoft Corporation, MIT License (Copyright (c) Microsoft Corporation)",
+   "dimensions": {
+    "width": 32.0,
+    "height": 32.0
+   },
+   "anchor": "center",
+   "style": "fluent-flat",
+   "transformations": [
+    "none (byte-identical upstream file); flattened to polylines at load time"
+   ]
+  },
+  {
+   "id": "satellite",
+   "path": "space/satellite.svg",
+   "name": "Satellite",
+   "categories": [
+    "space"
+   ],
+   "synonyms": [
+    "spacecraft satellite",
+    "orbiter"
+   ],
+   "source_url": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Satellite/Flat",
+   "download_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Satellite/Flat/satellite_flat.svg",
+   "license": "MIT",
+   "attribution": "Fluent Emoji by Microsoft Corporation, MIT License (Copyright (c) Microsoft Corporation)",
+   "dimensions": {
+    "width": 32.0,
+    "height": 32.0
+   },
+   "anchor": "center",
+   "style": "fluent-flat",
+   "transformations": [
+    "none (byte-identical upstream file); flattened to polylines at load time"
+   ]
+  },
+  {
+   "id": "full_moon",
+   "path": "space/full_moon.svg",
+   "name": "Full moon",
+   "categories": [
+    "space"
+   ],
+   "synonyms": [
+    "moon",
+    "lunar"
+   ],
+   "source_url": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Full%20moon/Flat",
+   "download_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Full%20moon/Flat/full_moon_flat.svg",
+   "license": "MIT",
+   "attribution": "Fluent Emoji by Microsoft Corporation, MIT License (Copyright (c) Microsoft Corporation)",
+   "dimensions": {
+    "width": 32.0,
+    "height": 32.0
+   },
+   "anchor": "center",
+   "style": "fluent-flat",
+   "transformations": [
+    "none (byte-identical upstream file); flattened to polylines at load time"
+   ]
+  },
+  {
+   "id": "crescent_moon",
+   "path": "space/crescent_moon.svg",
+   "name": "Crescent moon",
+   "categories": [
+    "space"
+   ],
+   "synonyms": [
+    "crescent",
+    "night"
+   ],
+   "source_url": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Crescent%20moon/Flat",
+   "download_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Crescent%20moon/Flat/crescent_moon_flat.svg",
+   "license": "MIT",
+   "attribution": "Fluent Emoji by Microsoft Corporation, MIT License (Copyright (c) Microsoft Corporation)",
+   "dimensions": {
+    "width": 32.0,
+    "height": 32.0
+   },
+   "anchor": "center",
+   "style": "fluent-flat",
+   "transformations": [
+    "none (byte-identical upstream file); flattened to polylines at load time"
+   ]
+  },
+  {
+   "id": "star",
+   "path": "space/star.svg",
+   "name": "Star",
+   "categories": [
+    "space"
+   ],
+   "synonyms": [
+    "stars"
+   ],
+   "source_url": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Star/Flat",
+   "download_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Star/Flat/star_flat.svg",
+   "license": "MIT",
+   "attribution": "Fluent Emoji by Microsoft Corporation, MIT License (Copyright (c) Microsoft Corporation)",
+   "dimensions": {
+    "width": 32.0,
+    "height": 32.0
+   },
+   "anchor": "center",
+   "style": "fluent-flat",
+   "transformations": [
+    "none (byte-identical upstream file); flattened to polylines at load time"
+   ]
+  },
+  {
+   "id": "comet",
+   "path": "space/comet.svg",
+   "name": "Comet",
+   "categories": [
+    "space"
+   ],
+   "synonyms": [
+    "meteor",
+    "asteroid"
+   ],
+   "source_url": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Comet/Flat",
+   "download_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Comet/Flat/comet_flat.svg",
+   "license": "MIT",
+   "attribution": "Fluent Emoji by Microsoft Corporation, MIT License (Copyright (c) Microsoft Corporation)",
+   "dimensions": {
+    "width": 32.0,
+    "height": 32.0
+   },
+   "anchor": "center",
+   "style": "fluent-flat",
+   "transformations": [
+    "none (byte-identical upstream file); flattened to polylines at load time"
+   ]
+  },
+  {
+   "id": "milky_way",
+   "path": "space/milky_way.svg",
+   "name": "Milky way",
+   "categories": [
+    "space"
+   ],
+   "synonyms": [
+    "galaxy",
+    "night sky"
+   ],
+   "source_url": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Milky%20way/Flat",
+   "download_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Milky%20way/Flat/milky_way_flat.svg",
+   "license": "MIT",
+   "attribution": "Fluent Emoji by Microsoft Corporation, MIT License (Copyright (c) Microsoft Corporation)",
+   "dimensions": {
+    "width": 32.0,
+    "height": 32.0
+   },
+   "anchor": "center",
+   "style": "fluent-flat",
+   "transformations": [
+    "none (byte-identical upstream file); flattened to polylines at load time"
+   ]
+  },
+  {
+   "id": "book",
+   "path": "objects/book.svg",
+   "name": "Green book",
+   "categories": [
+    "objects"
+   ],
+   "synonyms": [
+    "books",
+    "textbook"
+   ],
+   "source_url": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Green%20book/Flat",
+   "download_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Green%20book/Flat/green_book_flat.svg",
+   "license": "MIT",
+   "attribution": "Fluent Emoji by Microsoft Corporation, MIT License (Copyright (c) Microsoft Corporation)",
+   "dimensions": {
+    "width": 32.0,
+    "height": 32.0
+   },
+   "anchor": "center",
+   "style": "fluent-flat",
+   "transformations": [
+    "none (byte-identical upstream file); flattened to polylines at load time"
+   ]
+  },
+  {
+   "id": "pencil",
+   "path": "objects/pencil.svg",
+   "name": "Pencil",
+   "categories": [
+    "objects"
+   ],
+   "synonyms": [
+    "pencils"
+   ],
+   "source_url": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Pencil/Flat",
+   "download_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Pencil/Flat/pencil_flat.svg",
+   "license": "MIT",
+   "attribution": "Fluent Emoji by Microsoft Corporation, MIT License (Copyright (c) Microsoft Corporation)",
+   "dimensions": {
+    "width": 32.0,
+    "height": 32.0
+   },
+   "anchor": "center",
+   "style": "fluent-flat",
+   "transformations": [
+    "none (byte-identical upstream file); flattened to polylines at load time"
+   ]
+  },
+  {
+   "id": "clock",
+   "path": "objects/clock.svg",
+   "name": "Alarm clock",
+   "categories": [
+    "objects"
+   ],
+   "synonyms": [
+    "clock",
+    "time",
+    "alarm"
+   ],
+   "source_url": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Alarm%20clock/Flat",
+   "download_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Alarm%20clock/Flat/alarm_clock_flat.svg",
+   "license": "MIT",
+   "attribution": "Fluent Emoji by Microsoft Corporation, MIT License (Copyright (c) Microsoft Corporation)",
+   "dimensions": {
+    "width": 32.0,
+    "height": 32.0
+   },
+   "anchor": "center",
+   "style": "fluent-flat",
+   "transformations": [
+    "none (byte-identical upstream file); flattened to polylines at load time"
+   ]
+  },
+  {
+   "id": "key",
+   "path": "objects/key.svg",
+   "name": "Key",
+   "categories": [
+    "objects"
+   ],
+   "synonyms": [
+    "keys"
+   ],
+   "source_url": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Key/Flat",
+   "download_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Key/Flat/key_flat.svg",
+   "license": "MIT",
+   "attribution": "Fluent Emoji by Microsoft Corporation, MIT License (Copyright (c) Microsoft Corporation)",
+   "dimensions": {
+    "width": 32.0,
+    "height": 32.0
+   },
+   "anchor": "center",
+   "style": "fluent-flat",
+   "transformations": [
+    "none (byte-identical upstream file); flattened to polylines at load time"
+   ]
+  },
+  {
+   "id": "backpack",
+   "path": "objects/backpack.svg",
+   "name": "Backpack",
+   "categories": [
+    "objects"
+   ],
+   "synonyms": [
+    "bag",
+    "rucksack",
+    "schoolbag"
+   ],
+   "source_url": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Backpack/Flat",
+   "download_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Backpack/Flat/backpack_flat.svg",
+   "license": "MIT",
+   "attribution": "Fluent Emoji by Microsoft Corporation, MIT License (Copyright (c) Microsoft Corporation)",
+   "dimensions": {
+    "width": 32.0,
+    "height": 32.0
+   },
+   "anchor": "bottom",
+   "style": "fluent-flat",
+   "transformations": [
+    "none (byte-identical upstream file); flattened to polylines at load time"
+   ]
+  },
+  {
+   "id": "package",
+   "path": "objects/package.svg",
+   "name": "Package",
+   "categories": [
+    "objects"
+   ],
+   "synonyms": [
+    "box",
+    "parcel",
+    "container"
+   ],
+   "source_url": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Package/Flat",
+   "download_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Package/Flat/package_flat.svg",
+   "license": "MIT",
+   "attribution": "Fluent Emoji by Microsoft Corporation, MIT License (Copyright (c) Microsoft Corporation)",
+   "dimensions": {
+    "width": 32.0,
+    "height": 32.0
+   },
+   "anchor": "center",
+   "style": "fluent-flat",
+   "transformations": [
+    "none (byte-identical upstream file); flattened to polylines at load time"
+   ]
+  },
+  {
+   "id": "apple",
+   "path": "objects/apple.svg",
+   "name": "Red apple",
+   "categories": [
+    "objects"
+   ],
+   "synonyms": [
+    "apple",
+    "fruit"
+   ],
+   "source_url": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Red%20apple/Flat",
+   "download_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Red%20apple/Flat/red_apple_flat.svg",
+   "license": "MIT",
+   "attribution": "Fluent Emoji by Microsoft Corporation, MIT License (Copyright (c) Microsoft Corporation)",
+   "dimensions": {
+    "width": 32.0,
+    "height": 32.0
+   },
+   "anchor": "center",
+   "style": "fluent-flat",
+   "transformations": [
+    "none (byte-identical upstream file); flattened to polylines at load time"
+   ]
+  },
+  {
+   "id": "bread",
+   "path": "objects/bread.svg",
+   "name": "Bread",
+   "categories": [
+    "objects"
+   ],
+   "synonyms": [
+    "loaf"
+   ],
+   "source_url": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Bread/Flat",
+   "download_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Bread/Flat/bread_flat.svg",
+   "license": "MIT",
+   "attribution": "Fluent Emoji by Microsoft Corporation, MIT License (Copyright (c) Microsoft Corporation)",
+   "dimensions": {
+    "width": 32.0,
+    "height": 32.0
+   },
+   "anchor": "center",
+   "style": "fluent-flat",
+   "transformations": [
+    "none (byte-identical upstream file); flattened to polylines at load time"
+   ]
+  },
+  {
+   "id": "cup",
+   "path": "objects/cup.svg",
+   "name": "Hot beverage",
+   "categories": [
+    "objects"
+   ],
+   "synonyms": [
+    "coffee",
+    "tea",
+    "mug",
+    "cup"
+   ],
+   "source_url": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Hot%20beverage/Flat",
+   "download_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Hot%20beverage/Flat/hot_beverage_flat.svg",
+   "license": "MIT",
+   "attribution": "Fluent Emoji by Microsoft Corporation, MIT License (Copyright (c) Microsoft Corporation)",
+   "dimensions": {
+    "width": 32.0,
+    "height": 32.0
+   },
+   "anchor": "center",
+   "style": "fluent-flat",
+   "transformations": [
+    "none (byte-identical upstream file); flattened to polylines at load time"
+   ]
+  },
+  {
+   "id": "money_bag",
+   "path": "objects/money_bag.svg",
+   "name": "Money bag",
+   "categories": [
+    "objects"
+   ],
+   "synonyms": [
+    "money",
+    "cash",
+    "coins"
+   ],
+   "source_url": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Money%20bag/Flat",
+   "download_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Money%20bag/Flat/money_bag_flat.svg",
+   "license": "MIT",
+   "attribution": "Fluent Emoji by Microsoft Corporation, MIT License (Copyright (c) Microsoft Corporation)",
+   "dimensions": {
+    "width": 32.0,
+    "height": 32.0
+   },
+   "anchor": "center",
+   "style": "fluent-flat",
+   "transformations": [
+    "none (byte-identical upstream file); flattened to polylines at load time"
+   ]
+  },
+  {
+   "id": "hammer",
+   "path": "objects/hammer.svg",
+   "name": "Hammer",
+   "categories": [
+    "objects"
+   ],
+   "synonyms": [
+    "tool",
+    "tools"
+   ],
+   "source_url": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Hammer/Flat",
+   "download_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Hammer/Flat/hammer_flat.svg",
+   "license": "MIT",
+   "attribution": "Fluent Emoji by Microsoft Corporation, MIT License (Copyright (c) Microsoft Corporation)",
+   "dimensions": {
+    "width": 32.0,
+    "height": 32.0
+   },
+   "anchor": "center",
+   "style": "fluent-flat",
+   "transformations": [
+    "none (byte-identical upstream file); flattened to polylines at load time"
+   ]
+  },
+  {
+   "id": "scissors",
+   "path": "objects/scissors.svg",
+   "name": "Scissors",
+   "categories": [
+    "objects"
+   ],
+   "synonyms": [
+    "shears"
+   ],
+   "source_url": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Scissors/Flat",
+   "download_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Scissors/Flat/scissors_flat.svg",
+   "license": "MIT",
+   "attribution": "Fluent Emoji by Microsoft Corporation, MIT License (Copyright (c) Microsoft Corporation)",
+   "dimensions": {
+    "width": 32.0,
+    "height": 32.0
+   },
+   "anchor": "center",
+   "style": "fluent-flat",
+   "transformations": [
+    "none (byte-identical upstream file); flattened to polylines at load time"
+   ]
+  },
+  {
+   "id": "magnifying_glass",
+   "path": "objects/magnifying_glass.svg",
+   "name": "Magnifying glass tilted left",
+   "categories": [
+    "objects"
+   ],
+   "synonyms": [
+    "magnifying glass",
+    "search",
+    "lens"
+   ],
+   "source_url": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Magnifying%20glass%20tilted%20left/Flat",
+   "download_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Magnifying%20glass%20tilted%20left/Flat/magnifying_glass_tilted_left_flat.svg",
+   "license": "MIT",
+   "attribution": "Fluent Emoji by Microsoft Corporation, MIT License (Copyright (c) Microsoft Corporation)",
+   "dimensions": {
+    "width": 32.0,
+    "height": 32.0
+   },
+   "anchor": "center",
+   "style": "fluent-flat",
+   "transformations": [
+    "none (byte-identical upstream file); flattened to polylines at load time"
+   ]
+  },
+  {
+   "id": "map",
+   "path": "objects/map.svg",
+   "name": "World map",
+   "categories": [
+    "objects"
+   ],
+   "synonyms": [
+    "map",
+    "atlas"
+   ],
+   "source_url": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/World%20map/Flat",
+   "download_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/World%20map/Flat/world_map_flat.svg",
+   "license": "MIT",
+   "attribution": "Fluent Emoji by Microsoft Corporation, MIT License (Copyright (c) Microsoft Corporation)",
+   "dimensions": {
+    "width": 32.0,
+    "height": 32.0
+   },
+   "anchor": "center",
+   "style": "fluent-flat",
+   "transformations": [
+    "none (byte-identical upstream file); flattened to polylines at load time"
+   ]
+  },
+  {
+   "id": "compass",
+   "path": "objects/compass.svg",
+   "name": "Compass",
+   "categories": [
+    "objects"
+   ],
+   "synonyms": [
+    "navigation"
+   ],
+   "source_url": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Compass/Flat",
+   "download_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Compass/Flat/compass_flat.svg",
+   "license": "MIT",
+   "attribution": "Fluent Emoji by Microsoft Corporation, MIT License (Copyright (c) Microsoft Corporation)",
+   "dimensions": {
+    "width": 32.0,
+    "height": 32.0
+   },
+   "anchor": "center",
+   "style": "fluent-flat",
+   "transformations": [
+    "none (byte-identical upstream file); flattened to polylines at load time"
+   ]
+  },
+  {
+   "id": "lantern",
+   "path": "objects/lantern.svg",
+   "name": "Diya lamp",
+   "categories": [
+    "objects"
+   ],
+   "synonyms": [
+    "oil lamp",
+    "lantern"
+   ],
+   "source_url": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Diya%20lamp/Flat",
+   "download_url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Diya%20lamp/Flat/diya_lamp_flat.svg",
+   "license": "MIT",
+   "attribution": "Fluent Emoji by Microsoft Corporation, MIT License (Copyright (c) Microsoft Corporation)",
+   "dimensions": {
+    "width": 32.0,
+    "height": 32.0
+   },
+   "anchor": "center",
+   "style": "fluent-flat",
+   "transformations": [
+    "none (byte-identical upstream file); flattened to polylines at load time"
+   ]
+  }
+ ]
+}

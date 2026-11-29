@@ -1,0 +1,1509 @@
+{
+ "source": "Tabler Icons",
+ "package": "@tabler/icons",
+ "version": "3.24.0",
+ "upstream": "https://github.com/tabler/tabler-icons",
+ "artifact": "https://registry.npmjs.org/@tabler/icons/-/icons-3.24.0.tgz",
+ "artifact_sha256": "3124d357391c3d3ccf2127a5d872957fe8e48a367d74942226db325f0b930f52",
+ "license": "MIT",
+ "attribution": "Copyright (c) 2020-2024 Pawel Kuna. See assets/svg_library/tabler/LICENSE.",
+ "style": "outline, 24x24 viewBox, stroke=currentColor",
+ "assets": [
+  {
+   "id": "tabler:leaf",
+   "path": "assets/svg_library/tabler/leaf.svg",
+   "category": "Nature",
+   "tags": [
+    "autumn",
+    "chlorophyll",
+    "fall",
+    "flower",
+    "forest",
+    "garden",
+    "greenery",
+    "leaf",
+    "nature",
+    "photosynthesis",
+    "plant",
+    "tree"
+   ],
+   "sha256": "27eba838cb24117f029ff69cdf7a282e14108d556012604209204d96d0bef246"
+  },
+  {
+   "id": "tabler:plant",
+   "path": "assets/svg_library/tabler/plant.svg",
+   "category": "Nature",
+   "tags": [
+    "flower",
+    "green",
+    "greenery",
+    "leaf",
+    "nature",
+    "plant",
+    "pot",
+    "root",
+    "seed",
+    "stem",
+    "tree"
+   ],
+   "sha256": "a65a442a1edebe4acb6b476295f9f470b0b46f4be9b9e0cfb4c95422f5837918"
+  },
+  {
+   "id": "tabler:plant-2",
+   "path": "assets/svg_library/tabler/plant-2.svg",
+   "category": "Nature",
+   "tags": [
+    "2",
+    "flower",
+    "green",
+    "greenery",
+    "leaf",
+    "nature",
+    "plant",
+    "pot",
+    "root",
+    "seed",
+    "stem",
+    "tree"
+   ],
+   "sha256": "cb164c323f2a00bcf5778681af67ae4670c99570e9edac75a0f29dca7af0f1a4"
+  },
+  {
+   "id": "tabler:tree",
+   "path": "assets/svg_library/tabler/tree.svg",
+   "category": "Map",
+   "tags": [
+    "forest",
+    "garden",
+    "greenery",
+    "leaf",
+    "nature",
+    "park",
+    "root",
+    "stem",
+    "tree",
+    "trunk",
+    "wood"
+   ],
+   "sha256": "8a59e184aed536595512f71bac304920ad974c66416e3e8c295c6b5f1e154f2e"
+  },
+  {
+   "id": "tabler:trees",
+   "path": "assets/svg_library/tabler/trees.svg",
+   "category": "Map",
+   "tags": [
+    "forest",
+    "garden",
+    "greenery",
+    "leaf",
+    "nature",
+    "park",
+    "root",
+    "stem",
+    "trees",
+    "trunk",
+    "woods"
+   ],
+   "sha256": "68e80f0b405eafcb58970997077c0a422a18527728c685c1b33ff0f4814e35d8"
+  },
+  {
+   "id": "tabler:seeding",
+   "path": "assets/svg_library/tabler/seeding.svg",
+   "category": "Nature",
+   "tags": [
+    "flower",
+    "greenery",
+    "grow",
+    "harvest",
+    "leaf",
+    "nature",
+    "plant",
+    "seeding",
+    "soil",
+    "tree"
+   ],
+   "sha256": "2ed0bf9af9df4077a5ea56cca122f0b5be14832ede5802035e6f5c6773511907"
+  },
+  {
+   "id": "tabler:flower",
+   "path": "assets/svg_library/tabler/flower.svg",
+   "category": "Nature",
+   "tags": [
+    "flower",
+    "garden",
+    "lotus",
+    "plant",
+    "rose"
+   ],
+   "sha256": "e375c9c7dc6b8d68689d3acbfe1c27606f85c2aa88e2fc7991c8cc0f4a070607"
+  },
+  {
+   "id": "tabler:cactus",
+   "path": "assets/svg_library/tabler/cactus.svg",
+   "category": "Nature",
+   "tags": [
+    "cactus",
+    "desert",
+    "garden",
+    "nature",
+    "plant",
+    "spikes"
+   ],
+   "sha256": "07fdff4ddc0944ef6e294a9cd10121c3a67d5c6ed2346806df730dbf736be369"
+  },
+  {
+   "id": "tabler:mushroom",
+   "path": "assets/svg_library/tabler/mushroom.svg",
+   "category": "Food",
+   "tags": [
+    "cooking",
+    "food",
+    "fungus",
+    "mushroom",
+    "mushrooming",
+    "vegetable"
+   ],
+   "sha256": "f01ef8f57dad889c75abaebb4173628ce1529e4ec82873a0309705511e8738ff"
+  },
+  {
+   "id": "tabler:apple",
+   "path": "assets/svg_library/tabler/apple.svg",
+   "category": "Food",
+   "tags": [
+    "apple",
+    "diet",
+    "fitness",
+    "fruit",
+    "healthy"
+   ],
+   "sha256": "021734c29a187554f3244b081b2741aa82d8aaf73719a3f8beedd21b76261a2f"
+  },
+  {
+   "id": "tabler:sun",
+   "path": "assets/svg_library/tabler/sun.svg",
+   "category": "Weather",
+   "tags": [
+    "brightness",
+    "day",
+    "energy",
+    "light",
+    "mode",
+    "solar",
+    "sun",
+    "weather"
+   ],
+   "sha256": "142a67bb7961f0e7bf545a52bead547d13bae58360746739a8dfa3efb6a032b0"
+  },
+  {
+   "id": "tabler:moon",
+   "path": "assets/svg_library/tabler/moon.svg",
+   "category": "Weather",
+   "tags": [
+    "dark mode",
+    "moon",
+    "night"
+   ],
+   "sha256": "d9f45c62c57a099274b1f47a6a39d50b5351829f533031ac0b9959281eebe2fa"
+  },
+  {
+   "id": "tabler:cloud",
+   "path": "assets/svg_library/tabler/cloud.svg",
+   "category": "Weather",
+   "tags": [
+    "cloud",
+    "online",
+    "weather"
+   ],
+   "sha256": "86fc1070c015e50090ee3f79b2eb205d827c854bf668c6241903d2bce58f3158"
+  },
+  {
+   "id": "tabler:cloud-rain",
+   "path": "assets/svg_library/tabler/cloud-rain.svg",
+   "category": "Weather",
+   "tags": [
+    "cloud",
+    "dry",
+    "precipitation",
+    "rain",
+    "weather"
+   ],
+   "sha256": "3537c1881c44b22eaaf9c91ea183fac52f2fdc6801f9a737bf6560f517affa1e"
+  },
+  {
+   "id": "tabler:cloud-storm",
+   "path": "assets/svg_library/tabler/cloud-storm.svg",
+   "category": "Weather",
+   "tags": [
+    "cloud",
+    "lightning",
+    "storm",
+    "weather"
+   ],
+   "sha256": "32a568f7dd6c0dff3ba3a98ca0dec80e6e2d96e39ccc47b1005588fbf42c8a4d"
+  },
+  {
+   "id": "tabler:snowflake",
+   "path": "assets/svg_library/tabler/snowflake.svg",
+   "category": "Weather",
+   "tags": [
+    "cold",
+    "frost",
+    "snowflake",
+    "weather",
+    "winter"
+   ],
+   "sha256": "d8018e3db07bea282b019c333ceb605168c5d4a99b5e5f44d706181258024920"
+  },
+  {
+   "id": "tabler:wind",
+   "path": "assets/svg_library/tabler/wind.svg",
+   "category": "Weather",
+   "tags": [
+    "breeze",
+    "cyclone",
+    "hurricane",
+    "tornado",
+    "typhoon",
+    "weather",
+    "wind"
+   ],
+   "sha256": "e32a8519cab06c15301f48e40903305dc98267cb0e61ac1eae472cb9d3fc0d05"
+  },
+  {
+   "id": "tabler:droplet",
+   "path": "assets/svg_library/tabler/droplet.svg",
+   "category": "Design",
+   "tags": [
+    "droplet",
+    "liquid",
+    "rain",
+    "water"
+   ],
+   "sha256": "12e1dd616ea2ebbea2474c62d467557f60cd372b61533665a4a2d2a72d44c17a"
+  },
+  {
+   "id": "tabler:flame",
+   "path": "assets/svg_library/tabler/flame.svg",
+   "category": "",
+   "tags": [
+    "barbecue",
+    "bonfire",
+    "burn",
+    "combustion",
+    "fire",
+    "fireplace",
+    "flame",
+    "heat",
+    "light",
+    "smoke"
+   ],
+   "sha256": "a85d3b070d88c3e0fc6b93b7b1f60b484359c5e03d8dc5f7e970ae174ed1fdfc"
+  },
+  {
+   "id": "tabler:temperature",
+   "path": "assets/svg_library/tabler/temperature.svg",
+   "category": "Weather",
+   "tags": [
+    "celcius",
+    "cold",
+    "fahrenheit",
+    "hot",
+    "temperature",
+    "weather"
+   ],
+   "sha256": "e84ebfd99cd1a18f50990f5920bb45cab061e9faf474796715e4105e8289067e"
+  },
+  {
+   "id": "tabler:mountain",
+   "path": "assets/svg_library/tabler/mountain.svg",
+   "category": "Nature",
+   "tags": [
+    "alps",
+    "camping",
+    "hill",
+    "landscape",
+    "mount everest",
+    "mountain",
+    "peak",
+    "trekking"
+   ],
+   "sha256": "1452e89dc5be952f5b7a8e456293ef0051ef22ca25cd6cf78e05748a3aa4b944"
+  },
+  {
+   "id": "tabler:wave-sine",
+   "path": "assets/svg_library/tabler/wave-sine.svg",
+   "category": "",
+   "tags": [
+    "frequency",
+    "oscillation",
+    "pulse",
+    "rate",
+    "ratio",
+    "signal",
+    "sine",
+    "sound",
+    "volume",
+    "wave"
+   ],
+   "sha256": "7745ef423d3872ad7a87040d131d244a9ec8135bb469ec5f8bbab8e2eeeda17d"
+  },
+  {
+   "id": "tabler:ripple",
+   "path": "assets/svg_library/tabler/ripple.svg",
+   "category": "Nature",
+   "tags": [
+    "breeze",
+    "lake",
+    "ocean",
+    "ripple",
+    "sea",
+    "water",
+    "wave"
+   ],
+   "sha256": "87cd3883ebb18b893f85fd93b6c4dfdc3c87507d43c52ef29ec4168521468e0e"
+  },
+  {
+   "id": "tabler:planet",
+   "path": "assets/svg_library/tabler/planet.svg",
+   "category": "Map",
+   "tags": [
+    "astronomy",
+    "atmosphere",
+    "earth",
+    "galaxy",
+    "orbit",
+    "planet",
+    "space",
+    "universe",
+    "uranus"
+   ],
+   "sha256": "47ae052fc407e68cc49f4712f188c158c2201cfb3163e932c673dda0c941a2c9"
+  },
+  {
+   "id": "tabler:world",
+   "path": "assets/svg_library/tabler/world.svg",
+   "category": "Map",
+   "tags": [
+    "earth",
+    "global",
+    "globe",
+    "language",
+    "planet",
+    "union",
+    "world"
+   ],
+   "sha256": "254cf68112db142d3bd2897b940f70ebbd303671849db0c5e92aec686d205ba2"
+  },
+  {
+   "id": "tabler:globe",
+   "path": "assets/svg_library/tabler/globe.svg",
+   "category": "Map",
+   "tags": [
+    "earth",
+    "geography",
+    "globe",
+    "journey",
+    "planet",
+    "travel",
+    "trip",
+    "world"
+   ],
+   "sha256": "4e48d6bde9186265565d17523dd29d3d2c980af3ac1741ecbf00b40201d5bac7"
+  },
+  {
+   "id": "tabler:rocket",
+   "path": "assets/svg_library/tabler/rocket.svg",
+   "category": "Map",
+   "tags": [
+    "discover",
+    "extraterrestrial",
+    "galaxy",
+    "journey",
+    "rocket",
+    "space",
+    "spaceship",
+    "universe"
+   ],
+   "sha256": "f713a2a7f6438a2a83490634898cfb8a28b63f9527fcaee5b85541cba1202d4c"
+  },
+  {
+   "id": "tabler:satellite",
+   "path": "assets/svg_library/tabler/satellite.svg",
+   "category": "Map",
+   "tags": [
+    "celestial",
+    "communication",
+    "earth",
+    "information",
+    "moon",
+    "orbit",
+    "planet",
+    "satellite",
+    "space"
+   ],
+   "sha256": "b46e19714f4fb72e006259366b59aa49ec9efd971abd6a3e44d49d3e8ee61047"
+  },
+  {
+   "id": "tabler:telescope",
+   "path": "assets/svg_library/tabler/telescope.svg",
+   "category": "",
+   "tags": [
+    "astrology",
+    "astronomy",
+    "moon",
+    "observation",
+    "space",
+    "telescope",
+    "vision"
+   ],
+   "sha256": "9d37a2fa380386348c89120f23d7585ad295d767c396d9553e9cfac4beeaebd0"
+  },
+  {
+   "id": "tabler:comet",
+   "path": "assets/svg_library/tabler/comet.svg",
+   "category": "Weather",
+   "tags": [
+    "comet",
+    "glow",
+    "night",
+    "orb",
+    "space",
+    "star",
+    "universe"
+   ],
+   "sha256": "dacd8a2a28ffd079ee952d68d51751882403dfb753d725d889ed40951a9d13ff"
+  },
+  {
+   "id": "tabler:atom",
+   "path": "assets/svg_library/tabler/atom.svg",
+   "category": "",
+   "tags": [
+    "atom",
+    "chemistry",
+    "electron",
+    "electrons",
+    "element",
+    "part",
+    "particle",
+    "physics",
+    "unit"
+   ],
+   "sha256": "b13b839a2737b63a8d5303dfbcbca6af055671dcab0dcc92d83a1791f7ffeb91"
+  },
+  {
+   "id": "tabler:dna",
+   "path": "assets/svg_library/tabler/dna.svg",
+   "category": "Health",
+   "tags": [
+    "biology",
+    "chain",
+    "code",
+    "dna",
+    "genetic",
+    "genetics",
+    "organism",
+    "virus"
+   ],
+   "sha256": "8145a592b6eb3f98020fd437dd922a95586f183f81b9c915caadf448d0df707b"
+  },
+  {
+   "id": "tabler:microscope",
+   "path": "assets/svg_library/tabler/microscope.svg",
+   "category": "Health",
+   "tags": [
+    "bacteria",
+    "biology",
+    "chemistry",
+    "education",
+    "experimental",
+    "laboratory",
+    "learning",
+    "medical",
+    "microscope",
+    "school",
+    "technology",
+    "test"
+   ],
+   "sha256": "4d8ee74263c7de339da7c622039f5a615bb815d9d607434df4906293a9b2b37d"
+  },
+  {
+   "id": "tabler:flask",
+   "path": "assets/svg_library/tabler/flask.svg",
+   "category": "Health",
+   "tags": [
+    "beta",
+    "chemistry",
+    "container",
+    "experiment",
+    "experimental",
+    "flask",
+    "glass",
+    "lab",
+    "laboratory",
+    "liquid",
+    "test"
+   ],
+   "sha256": "9f436afc7d14dc3e24e8b0a761a596ff56102b557135b79bd0efa61cf2fdc384"
+  },
+  {
+   "id": "tabler:test-pipe",
+   "path": "assets/svg_library/tabler/test-pipe.svg",
+   "category": "",
+   "tags": [
+    "beta",
+    "chemistry",
+    "color",
+    "container",
+    "experimental",
+    "flask",
+    "glass",
+    "laboratory",
+    "liquid",
+    "pipe",
+    "sample",
+    "test"
+   ],
+   "sha256": "a9fa508c35f07bc45133aef5e8745bb6e0faae531fbe6ea5d04c7a5924aa99a9"
+  },
+  {
+   "id": "tabler:virus",
+   "path": "assets/svg_library/tabler/virus.svg",
+   "category": "Health",
+   "tags": [
+    "cell",
+    "health",
+    "illness",
+    "infection",
+    "infectious",
+    "virus"
+   ],
+   "sha256": "ce1d57200fcc1d3b673fb70524ea870040c907fb2ce831713fc8404c0d746b00"
+  },
+  {
+   "id": "tabler:heart",
+   "path": "assets/svg_library/tabler/heart.svg",
+   "category": "Shapes",
+   "tags": [
+    "blood",
+    "cardio",
+    "emotion",
+    "favorite",
+    "heart",
+    "like",
+    "love",
+    "relationship"
+   ],
+   "sha256": "bb9a3cee324f2caed9f62ed282605cca71c1d09c2d5acd2de005876ec2cb1a80"
+  },
+  {
+   "id": "tabler:brain",
+   "path": "assets/svg_library/tabler/brain.svg",
+   "category": "",
+   "tags": [
+    "brain",
+    "human",
+    "inteligence",
+    "iq",
+    "mind",
+    "neuroscience",
+    "organ",
+    "think"
+   ],
+   "sha256": "46cf41277d643096249899df811ef823ff64d117426ce4bc4456d793c560bc1a"
+  },
+  {
+   "id": "tabler:lungs",
+   "path": "assets/svg_library/tabler/lungs.svg",
+   "category": "Health",
+   "tags": [
+    "anatomy",
+    "breathe",
+    "human",
+    "lungs",
+    "medical",
+    "organ",
+    "respiratory"
+   ],
+   "sha256": "c84d4941266fa8b8fd3fd2b6a6745ac314943ef438e8586bb4c34c2e55d6698a"
+  },
+  {
+   "id": "tabler:bone",
+   "path": "assets/svg_library/tabler/bone.svg",
+   "category": "Food",
+   "tags": [
+    "body",
+    "bone",
+    "dog",
+    "human",
+    "skeleton"
+   ],
+   "sha256": "bcb50b3f4619dc8cbfea052268da1274a23627dcc1e19d1838fad6b80863075d"
+  },
+  {
+   "id": "tabler:eye",
+   "path": "assets/svg_library/tabler/eye.svg",
+   "category": "System",
+   "tags": [
+    "eye",
+    "view",
+    "watch"
+   ],
+   "sha256": "4a99b60c52f23f25444b0c6dea6094b04703857a36cc3e099a85fda00b77a91a"
+  },
+  {
+   "id": "tabler:ear",
+   "path": "assets/svg_library/tabler/ear.svg",
+   "category": "Health",
+   "tags": [
+    "ear",
+    "hear",
+    "listen",
+    "loud",
+    "music",
+    "sound",
+    "speakers"
+   ],
+   "sha256": "0e3c26785764a649b23ee1e88447ec169eb72fc20dfcee46a740adca988dc50a"
+  },
+  {
+   "id": "tabler:hand-stop",
+   "path": "assets/svg_library/tabler/hand-stop.svg",
+   "category": "Gestures",
+   "tags": [
+    "ban",
+    "forbiddance",
+    "hand",
+    "interdicting",
+    "nixing",
+    "stop"
+   ],
+   "sha256": "05501abb1d2a061e2631af5cc7dd6b49bd734a4be846dca4e1fba2b8f7234dc4"
+  },
+  {
+   "id": "tabler:user",
+   "path": "assets/svg_library/tabler/user.svg",
+   "category": "System",
+   "tags": [
+    "account",
+    "person",
+    "user"
+   ],
+   "sha256": "c429637bd26b5be9949e6ee0306b317994a22b3ee65cf297f6ef7ada642f173e"
+  },
+  {
+   "id": "tabler:users",
+   "path": "assets/svg_library/tabler/users.svg",
+   "category": "System",
+   "tags": [
+    "accounts",
+    "people",
+    "persons",
+    "users"
+   ],
+   "sha256": "e3b3f9a797451260ab75f7a46ff02832f582167ad0bd1cb2d08ae7dfcfdbafae"
+  },
+  {
+   "id": "tabler:man",
+   "path": "assets/svg_library/tabler/man.svg",
+   "category": "",
+   "tags": [
+    "boy",
+    "gender",
+    "guy",
+    "male",
+    "man"
+   ],
+   "sha256": "92107c040a9e0224c343bf95246df196a7173a1130d92e4699cd79dcd12afe86"
+  },
+  {
+   "id": "tabler:woman",
+   "path": "assets/svg_library/tabler/woman.svg",
+   "category": "",
+   "tags": [
+    "female",
+    "gender",
+    "girl",
+    "woman"
+   ],
+   "sha256": "b12c9e0edf170c11b7b031b51885e828f53670068f9be3acddc09dbb129de859"
+  },
+  {
+   "id": "tabler:baby-carriage",
+   "path": "assets/svg_library/tabler/baby-carriage.svg",
+   "category": "Health",
+   "tags": [
+    "baby",
+    "carriage",
+    "child",
+    "cradle",
+    "infant",
+    "pram"
+   ],
+   "sha256": "60e98b7ae944c5caa4dcd327b40ca16ef01a38ff92d361c9921e88149f10b70a"
+  },
+  {
+   "id": "tabler:school",
+   "path": "assets/svg_library/tabler/school.svg",
+   "category": "Map",
+   "tags": [
+    "break",
+    "class",
+    "classroom",
+    "doctors",
+    "education",
+    "hall",
+    "learning",
+    "lesson",
+    "professors",
+    "school",
+    "science",
+    "student",
+    "students",
+    "subject",
+    "teachers"
+   ],
+   "sha256": "d349d11402886eaf3e9b33c74f8e86749705cbba4a12601e4fc5e1690f4b7e63"
+  },
+  {
+   "id": "tabler:book",
+   "path": "assets/svg_library/tabler/book.svg",
+   "category": "Document",
+   "tags": [
+    "book",
+    "booklet",
+    "dictionary",
+    "library",
+    "magazine",
+    "novel",
+    "read"
+   ],
+   "sha256": "73ab02c7b3b227458691b2fd71e6fee2521a6699071314b1e3fbd7b63c5ae1bc"
+  },
+  {
+   "id": "tabler:pencil",
+   "path": "assets/svg_library/tabler/pencil.svg",
+   "category": "Design",
+   "tags": [
+    "draft",
+    "edit",
+    "note",
+    "pencil",
+    "write"
+   ],
+   "sha256": "4e34b0d618a5f3d1fc90580a016627abdf71198891309a011187140c008aea2f"
+  },
+  {
+   "id": "tabler:calculator",
+   "path": "assets/svg_library/tabler/calculator.svg",
+   "category": "Devices",
+   "tags": [
+    "add",
+    "amount",
+    "calculator",
+    "count",
+    "divide",
+    "math",
+    "multiply",
+    "subtract"
+   ],
+   "sha256": "142d682795992cfbd30ebc7e1309c788b389c61271d2f9c108db97706a6fa5a4"
+  },
+  {
+   "id": "tabler:math",
+   "path": "assets/svg_library/tabler/math.svg",
+   "category": "Math",
+   "tags": [
+    "count",
+    "math",
+    "minus",
+    "plus",
+    "subject",
+    "times"
+   ],
+   "sha256": "c3b92c1f60a16764ac009b3bb2982c71a42bd377287066a83ee266d15e5d0c03"
+  },
+  {
+   "id": "tabler:chart-bar",
+   "path": "assets/svg_library/tabler/chart-bar.svg",
+   "category": "Charts",
+   "tags": [
+    "analysis",
+    "bar",
+    "chart",
+    "data",
+    "diagram",
+    "graph",
+    "rhythm",
+    "statistics"
+   ],
+   "sha256": "1e1c0928a0bb0881f595078eff60892c0c0e102a5a0a671623f601d129b5655f"
+  },
+  {
+   "id": "tabler:chart-line",
+   "path": "assets/svg_library/tabler/chart-line.svg",
+   "category": "Charts",
+   "tags": [
+    "analysis",
+    "chart",
+    "data",
+    "diagram",
+    "graph",
+    "line",
+    "rhythm",
+    "statistics"
+   ],
+   "sha256": "d1e023074d60edd5ceac333bd0a7fca74168db18b3cc3179076e8b23de8f265a"
+  },
+  {
+   "id": "tabler:chart-pie",
+   "path": "assets/svg_library/tabler/chart-pie.svg",
+   "category": "Charts",
+   "tags": [
+    "analysis",
+    "chart",
+    "data",
+    "diagram",
+    "graph",
+    "pie",
+    "rhythm",
+    "statistics"
+   ],
+   "sha256": "912504cb5735e085b7bad9b35c21738cf6397b975d21a499579274e771dc625c"
+  },
+  {
+   "id": "tabler:clock",
+   "path": "assets/svg_library/tabler/clock.svg",
+   "category": "System",
+   "tags": [
+    "alarm",
+    "clock",
+    "time",
+    "watch"
+   ],
+   "sha256": "eaa12052f6cdc839b8b27f23558f202866c8751dd04a1481fd30430acc2e6526"
+  },
+  {
+   "id": "tabler:calendar",
+   "path": "assets/svg_library/tabler/calendar.svg",
+   "category": "System",
+   "tags": [
+    "agenda",
+    "calendar",
+    "calender",
+    "date",
+    "day",
+    "plan",
+    "schedule"
+   ],
+   "sha256": "1ebf8228d9987af99ed78c2b1d3f4d529cf8d235d8b16d781e6b78fdc31c6ba1"
+  },
+  {
+   "id": "tabler:hourglass",
+   "path": "assets/svg_library/tabler/hourglass.svg",
+   "category": "System",
+   "tags": [
+    "clock",
+    "hourglass",
+    "sand",
+    "time",
+    "timer"
+   ],
+   "sha256": "55a5d8eb715ce6d585ecc1551f74ffdc98f8bd6dfb9d364c55fa0239f005aad2"
+  },
+  {
+   "id": "tabler:bulb",
+   "path": "assets/svg_library/tabler/bulb.svg",
+   "category": "",
+   "tags": [
+    "bulb",
+    "creativity",
+    "electricity",
+    "energy",
+    "idea",
+    "light",
+    "power"
+   ],
+   "sha256": "09e8e33fcc62b9cf9b5512f6ee14328a6c22a69f458e1e01cc9c5b425cc91991"
+  },
+  {
+   "id": "tabler:battery",
+   "path": "assets/svg_library/tabler/battery.svg",
+   "category": "Devices",
+   "tags": [
+    "battery",
+    "electricity",
+    "energy",
+    "power"
+   ],
+   "sha256": "395aea82bdfe1ab516c179599242e44f62bcbabacb0cbbf26ead38a158b1cffe"
+  },
+  {
+   "id": "tabler:bolt",
+   "path": "assets/svg_library/tabler/bolt.svg",
+   "category": "",
+   "tags": [
+    "bolt",
+    "electricity",
+    "energy",
+    "flash",
+    "lightning",
+    "power",
+    "storm"
+   ],
+   "sha256": "6a1d4f9acb691efd05aa721684adc014ca07cb124f51b0c7b8e0d058aeeb319f"
+  },
+  {
+   "id": "tabler:plug",
+   "path": "assets/svg_library/tabler/plug.svg",
+   "category": "Devices",
+   "tags": [
+    "charger",
+    "connection",
+    "electricity",
+    "plug",
+    "socket"
+   ],
+   "sha256": "d4b43b6e7f435015a205dac960da0337e08a611c0c82de642be50efc876da43c"
+  },
+  {
+   "id": "tabler:magnet",
+   "path": "assets/svg_library/tabler/magnet.svg",
+   "category": "",
+   "tags": [
+    "attract",
+    "iron",
+    "magnet",
+    "magnetic field",
+    "pole"
+   ],
+   "sha256": "045f42e9a94abbcc9dcd0dd343ac121ac11ea9d512ef7beaa585af81788a6877"
+  },
+  {
+   "id": "tabler:engine",
+   "path": "assets/svg_library/tabler/engine.svg",
+   "category": "Vehicles",
+   "tags": [
+    "automotive",
+    "car",
+    "dashboard",
+    "engine",
+    "motor"
+   ],
+   "sha256": "a902953ec28c89a8e713ff1f03bec716417a6e7abbe4dcd44340b1aca190e827"
+  },
+  {
+   "id": "tabler:settings",
+   "path": "assets/svg_library/tabler/settings.svg",
+   "category": "System",
+   "tags": [
+    "cog",
+    "edit",
+    "gear",
+    "preferences",
+    "settings",
+    "tools"
+   ],
+   "sha256": "3e1f110886f6c39b462fc8bca41af4a84b803add39751bb57825983c9660bd0f"
+  },
+  {
+   "id": "tabler:tool",
+   "path": "assets/svg_library/tabler/tool.svg",
+   "category": "System",
+   "tags": [
+    "edit",
+    "preferences",
+    "settings",
+    "tool"
+   ],
+   "sha256": "1dcaab0ce0f60891665e4eab8bc2501dd9e23eb361e891c9c4053a28158c8f6a"
+  },
+  {
+   "id": "tabler:hammer",
+   "path": "assets/svg_library/tabler/hammer.svg",
+   "category": "",
+   "tags": [
+    "building",
+    "construction",
+    "hammer",
+    "repair",
+    "tool"
+   ],
+   "sha256": "826ab4f32f60f2a3104884b759fd50ede4b1a48011ab04d7f4cad9a93b02ff8a"
+  },
+  {
+   "id": "tabler:car",
+   "path": "assets/svg_library/tabler/car.svg",
+   "category": "Vehicles",
+   "tags": [
+    "car",
+    "drive",
+    "driver",
+    "engine",
+    "journey",
+    "motor",
+    "trip",
+    "vehicle"
+   ],
+   "sha256": "e5f6a4e2a1cf3bf78985347f7e3df9570839bb7146544b8a65db8b3ba0fbfcb9"
+  },
+  {
+   "id": "tabler:bus",
+   "path": "assets/svg_library/tabler/bus.svg",
+   "category": "Vehicles",
+   "tags": [
+    "bus",
+    "drive",
+    "driver",
+    "engine",
+    "journey",
+    "motor",
+    "trip",
+    "vehicle"
+   ],
+   "sha256": "285b844170334ed572185ac4af2f4fd1ca987c4a08e259ddf820a67b849c6ec5"
+  },
+  {
+   "id": "tabler:plane",
+   "path": "assets/svg_library/tabler/plane.svg",
+   "category": "Vehicles",
+   "tags": [
+    "airport",
+    "baggage",
+    "journey",
+    "luggage",
+    "plane",
+    "travel",
+    "trip"
+   ],
+   "sha256": "cf920f7ddfcb7eed23ddfb259810086a47100740a8fa6377e9be226635cdd8ed"
+  },
+  {
+   "id": "tabler:ship",
+   "path": "assets/svg_library/tabler/ship.svg",
+   "category": "Vehicles",
+   "tags": [
+    "containers",
+    "journey",
+    "lake",
+    "manufactures",
+    "ocean",
+    "river",
+    "sail",
+    "sail across",
+    "sailor",
+    "sea",
+    "ship",
+    "transit"
+   ],
+   "sha256": "8d62dcb5f7637fc9c97ce4cc2492fb98202988d26c633f05a15e8935f34f0a8f"
+  },
+  {
+   "id": "tabler:bike",
+   "path": "assets/svg_library/tabler/bike.svg",
+   "category": "Vehicles",
+   "tags": [
+    "bicycle",
+    "bike",
+    "cycling",
+    "sport",
+    "wheel"
+   ],
+   "sha256": "a92d36b511cf6c05f2d637f121885cb6378bc00966d5537df550f6144ce4e279"
+  },
+  {
+   "id": "tabler:train",
+   "path": "assets/svg_library/tabler/train.svg",
+   "category": "Vehicles",
+   "tags": [
+    "journey",
+    "network",
+    "passenger",
+    "rails",
+    "railway",
+    "route",
+    "tgv",
+    "train",
+    "travel"
+   ],
+   "sha256": "d2c6cd75f0881b6617d4181f16886e13f0094f7f8046bb9266923ad3ad6a096f"
+  },
+  {
+   "id": "tabler:truck",
+   "path": "assets/svg_library/tabler/truck.svg",
+   "category": "Vehicles",
+   "tags": [
+    "cargo",
+    "delivery",
+    "lorry",
+    "transport",
+    "truck",
+    "vahicle",
+    "van"
+   ],
+   "sha256": "f74b89b7640a9bd374e191c9aaedb24485a393c576302211832d6b5b941c17ad"
+  },
+  {
+   "id": "tabler:home",
+   "path": "assets/svg_library/tabler/home.svg",
+   "category": "Buildings",
+   "tags": [
+    "building",
+    "dashboard",
+    "home",
+    "house",
+    "living"
+   ],
+   "sha256": "58adcd92d92dfc71f162e19983bc9d7cf05ed7cbcd81202a3374190157595a09"
+  },
+  {
+   "id": "tabler:building",
+   "path": "assets/svg_library/tabler/building.svg",
+   "category": "Buildings",
+   "tags": [
+    "architecture",
+    "building",
+    "city",
+    "construction",
+    "flat",
+    "office",
+    "scyscraper",
+    "urban"
+   ],
+   "sha256": "be3607d6fae69ab2a0d10ac6a4676d0155376f63eed5422c4ca002ce48232836"
+  },
+  {
+   "id": "tabler:building-factory",
+   "path": "assets/svg_library/tabler/building-factory.svg",
+   "category": "Buildings",
+   "tags": [
+    "building",
+    "factory",
+    "goods",
+    "industrial",
+    "industry",
+    "machine",
+    "manufature",
+    "produce",
+    "product",
+    "site",
+    "trade",
+    "worker"
+   ],
+   "sha256": "475084c19080e451282072d25b4c963f75aef9333d100049645c0f3547d56982"
+  },
+  {
+   "id": "tabler:road",
+   "path": "assets/svg_library/tabler/road.svg",
+   "category": "Map",
+   "tags": [
+    "car",
+    "highway",
+    "journey",
+    "racing",
+    "road",
+    "route",
+    "traffic",
+    "travel"
+   ],
+   "sha256": "8325f0f0b367ba4800f3e75c7a595a756d505311c6400de7007bb2e66c940d8d"
+  },
+  {
+   "id": "tabler:map",
+   "path": "assets/svg_library/tabler/map.svg",
+   "category": "Map",
+   "tags": [
+    "location",
+    "map",
+    "navigation",
+    "travel"
+   ],
+   "sha256": "5f87c563a70bf698720195e462f9835d2d2e5c8e00fa25cc0bc148a537bfa40b"
+  },
+  {
+   "id": "tabler:map-pin",
+   "path": "assets/svg_library/tabler/map-pin.svg",
+   "category": "Map",
+   "tags": [
+    "location",
+    "map",
+    "marker",
+    "navigation",
+    "pin",
+    "position",
+    "travel"
+   ],
+   "sha256": "e2e14a43d41235b036e5352b10d41f2aa444361c7cd654a07ab46115ba691362"
+  },
+  {
+   "id": "tabler:compass",
+   "path": "assets/svg_library/tabler/compass.svg",
+   "category": "Map",
+   "tags": [
+    "compass",
+    "direction",
+    "discover",
+    "navigation",
+    "safari",
+    "travel"
+   ],
+   "sha256": "984149e44622d237bed96067bfcfaefd900b1b27568bd960d32abc78c94c6965"
+  },
+  {
+   "id": "tabler:flag",
+   "path": "assets/svg_library/tabler/flag.svg",
+   "category": "Map",
+   "tags": [
+    "alert",
+    "banner",
+    "flag",
+    "map",
+    "pin",
+    "report",
+    "warning"
+   ],
+   "sha256": "059113ef02670254ada85fb1b61b4e1ff6514bdb6733d2b7da25ac7cd0787f8c"
+  },
+  {
+   "id": "tabler:key",
+   "path": "assets/svg_library/tabler/key.svg",
+   "category": "",
+   "tags": [
+    "authentication",
+    "key",
+    "login",
+    "password",
+    "secure"
+   ],
+   "sha256": "b360e08389ed6ac0aa504825e5699bc91f1489b8bd77d4634269051eecdde345"
+  },
+  {
+   "id": "tabler:lock",
+   "path": "assets/svg_library/tabler/lock.svg",
+   "category": "System",
+   "tags": [
+    "lock",
+    "password",
+    "secure",
+    "security"
+   ],
+   "sha256": "8b7f084d79ca1c2f7cf8ccacbecaf87013d65ed4abe16a5162b33704417a4d5e"
+  },
+  {
+   "id": "tabler:shield",
+   "path": "assets/svg_library/tabler/shield.svg",
+   "category": "System",
+   "tags": [
+    "protect",
+    "protection",
+    "safety",
+    "shield"
+   ],
+   "sha256": "1c87b94ec72992bb217ca6741f1f372058183c0158891df0b6b6dae00b92cb06"
+  },
+  {
+   "id": "tabler:coin",
+   "path": "assets/svg_library/tabler/coin.svg",
+   "category": "E-commerce",
+   "tags": [
+    "change",
+    "coin",
+    "currency",
+    "dollar",
+    "earn",
+    "economy",
+    "money",
+    "salary"
+   ],
+   "sha256": "74aeceb34b31f2b4eccfacf8d8e8d29ee6280b77ae23f27acdf365552cc64151"
+  },
+  {
+   "id": "tabler:cash",
+   "path": "assets/svg_library/tabler/cash.svg",
+   "category": "E-commerce",
+   "tags": [
+    "cash",
+    "currency",
+    "finance",
+    "money",
+    "pay",
+    "payment"
+   ],
+   "sha256": "ce3294d4cc175c3ee48717ea38e593cce23e3454c475e61b97da24310fcc4a00"
+  },
+  {
+   "id": "tabler:shopping-cart",
+   "path": "assets/svg_library/tabler/shopping-cart.svg",
+   "category": "E-commerce",
+   "tags": [
+    "bag",
+    "buy",
+    "cart",
+    "grocery",
+    "product",
+    "purchase",
+    "shop",
+    "shopping",
+    "store",
+    "supermarket",
+    "trolley"
+   ],
+   "sha256": "ab4f09ed7db3a85d850ed474930ed6df6377ffb9e11cce24a98e982e53a394a2"
+  },
+  {
+   "id": "tabler:gift",
+   "path": "assets/svg_library/tabler/gift.svg",
+   "category": "",
+   "tags": [
+    "birthday",
+    "bonus",
+    "celebration",
+    "gift",
+    "present",
+    "souvenire",
+    "surprise",
+    "wish"
+   ],
+   "sha256": "7ed451f897dc69692ffce244bbeffc04415d0930042ef03abeca06689b2010ce"
+  },
+  {
+   "id": "tabler:fish",
+   "path": "assets/svg_library/tabler/fish.svg",
+   "category": "Animals",
+   "tags": [
+    "animal",
+    "aquatic",
+    "fish",
+    "fishing",
+    "food",
+    "lake",
+    "ocean",
+    "sea",
+    "sushi"
+   ],
+   "sha256": "18eb0f97a19377f23c418e5b7bc5d2e93aec9e610d77210af687af819eb6e144"
+  },
+  {
+   "id": "tabler:bug",
+   "path": "assets/svg_library/tabler/bug.svg",
+   "category": "Development",
+   "tags": [
+    "bug",
+    "error",
+    "germ",
+    "insect",
+    "nature"
+   ],
+   "sha256": "21427f1d8052b11481e1b1d05ee626a7e8522b8a049ff626ade86bec8c547e72"
+  },
+  {
+   "id": "tabler:butterfly",
+   "path": "assets/svg_library/tabler/butterfly.svg",
+   "category": "Nature",
+   "tags": [
+    "animal",
+    "butterfly",
+    "fly",
+    "insect",
+    "nature",
+    "wings"
+   ],
+   "sha256": "c0d891fae3ee0fb54d20cc226ead77fc0897680ac9248ed0d5200e48bc830d6f"
+  },
+  {
+   "id": "tabler:paw",
+   "path": "assets/svg_library/tabler/paw.svg",
+   "category": "",
+   "tags": [
+    "animal",
+    "cat",
+    "dog",
+    "foot",
+    "paw",
+    "pets"
+   ],
+   "sha256": "e95c1c7df3d2771df6187865381ad9343d3dd65887579d4cc9eccca66508602c"
+  },
+  {
+   "id": "tabler:feather",
+   "path": "assets/svg_library/tabler/feather.svg",
+   "category": "Nature",
+   "tags": [
+    "animal",
+    "bird",
+    "feather",
+    "nature"
+   ],
+   "sha256": "6a9976467bd560c67a22b4f67baaa1bcbec861fb2b7b1b88e47a8215b8ff5d9d"
+  },
+  {
+   "id": "tabler:music",
+   "path": "assets/svg_library/tabler/music.svg",
+   "category": "Media",
+   "tags": [
+    "album",
+    "melody",
+    "mp3",
+    "music",
+    "sound",
+    "speakers"
+   ],
+   "sha256": "0dd9bc3bd484c495b48bbaf44e098ea0073d75cf0e7d41d745453add326ec24c"
+  },
+  {
+   "id": "tabler:camera",
+   "path": "assets/svg_library/tabler/camera.svg",
+   "category": "Media",
+   "tags": [
+    "aperture",
+    "camera",
+    "photo",
+    "video"
+   ],
+   "sha256": "c7fdb5aca63dedf3a94bd3c5b252377d5a2da79d7a548f111bfbd9d1f34bf1fd"
+  },
+  {
+   "id": "tabler:phone",
+   "path": "assets/svg_library/tabler/phone.svg",
+   "category": "Devices",
+   "tags": [
+    "answer",
+    "call",
+    "conversation",
+    "landline",
+    "mobile",
+    "number",
+    "phone"
+   ],
+   "sha256": "5a3e89b6a5ef56cf3fda0c740fb6a0119892c2d70cab39fb382e75145339df9c"
+  },
+  {
+   "id": "tabler:message",
+   "path": "assets/svg_library/tabler/message.svg",
+   "category": "Communication",
+   "tags": [
+    "chat",
+    "comment",
+    "communication",
+    "conversation",
+    "faq",
+    "message",
+    "reply"
+   ],
+   "sha256": "d80f6c36170bfb715d6df0e3636153e2c7ef8e0cfbc6b0846115d042bec12454"
+  },
+  {
+   "id": "tabler:mail",
+   "path": "assets/svg_library/tabler/mail.svg",
+   "category": "Communication",
+   "tags": [
+    "email",
+    "envelope",
+    "gmail",
+    "inbox",
+    "mail",
+    "message"
+   ],
+   "sha256": "96728c353019cdf5ec7391d233630ad87294b04a87d7732c41008fbe8cb58475"
+  }
+ ]
+}

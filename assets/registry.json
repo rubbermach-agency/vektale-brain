@@ -1,0 +1,11 @@
+{
+  "assets": [
+    {
+      "id": "cloud01",
+      "path": "assets/cloud01.svg",
+      "media_type": "image/svg+xml",
+      "license": "CC0-1.0",
+      "attribution": "Jon Phillips / Open Clip Art Library, via Wikimedia Commons File:Cloud01.svg. Source: https://commons.wikimedia.org/wiki/File:Cloud01.svg. Runtime adaptation: vektale.illustration.parts('cloud01')."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "format": "vektale-scene",
+  "version": 2,
+  "id": "migration-camera-demo",
+  "name": "Explicit v2 camera and definition instance",
+  "canvas": {"width": 640, "height": 360, "fps": 24, "duration": 2},
+  "definitions": {
+    "characters": [{"id": "hero", "name": "Hero", "root": {"type": "rect", "width": 48, "height": 72, "fill": "#45A3FF"}}],
+    "environments": []
+  },
+  "camera": {
+    "transform": {"x": 320, "y": 180, "zoom": 1},
+    "keyframes": [{"time": 0, "property": "x", "value": 320}, {"time": 2, "property": "zoom", "value": 1.25, "easing": "easeInOut"}]
+  },
+  "layers": [{
+    "id": "actors", "name": "Actors", "visible": true, "locked": false, "depth": 0, "parallax": 1,
+    "objects": [{"id": "hero-instance", "type": "instance", "ref": "hero", "transform": {"x": 320, "y": 180}}]
+  }],
+  "timeline": [{"id": "hold-pose", "type": "pose", "time": 0, "duration": 1, "target": "hero-instance", "parameters": {"pose": "idle"}}],
+  "transition": {"type": "fade", "duration": 0.25},
+  "styles": [{"id": "default-style", "fill": "#45A3FF"}],
+  "audio": [{"id": "music-bed", "type": "music", "time": 0, "duration": 2, "asset": "audio/theme.wav", "gain": 0.5}],
+  "effects": [{"id": "soft-glow", "type": "glow", "parameters": {"radius": 4}}]
+}

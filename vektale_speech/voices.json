@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "engine": "kyutai-pocket-tts",
+  "model": "kyutai/pocket-tts-without-voice-cloning",
+  "license": "CC-BY-4.0",
+  "attribution": "Neural speech synthesis by Kyutai Pocket TTS (CC-BY-4.0, 'without voice cloning'). Speaker presets are supplied by the model itself.",
+  "voice_prompt_style": "preset",
+  "voices": {
+    "atlas": {
+      "preset": "javert",
+      "label": "Atlas",
+      "tone": "Deeper, confident, composed"
+    },
+    "nova": {
+      "preset": "alba",
+      "label": "Nova",
+      "tone": "Bright, energetic, modern"
+    },
+    "mira": {
+      "preset": "fantine",
+      "label": "Mira",
+      "tone": "Warm, natural, conversational"
+    },
+    "vale": {
+      "preset": "marius",
+      "label": "Vale",
+      "tone": "Calm, refined, measured"
+    }
+  }
+}

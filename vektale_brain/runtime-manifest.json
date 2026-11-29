@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "runtime": {
+    "name": "llama.cpp",
+    "version": "b12843",
+    "platform": "windows-x86_64-cpu",
+    "license": "MIT",
+    "url": "https://github.com/ggml-org/llama.cpp/releases/download/b12843/llama-b12843-bin-win-cpu-x64.zip",
+    "sha256": "53cc9a5e7a796398a86b0665ff07a360735ad070ee13e4fdd69f68950ff1b44c",
+    "distribution": "opt-in external download, not included in Brain wheel"
+  },
+  "model": {
+    "name": "Feather / Qwen2.5-0.5B-Instruct Q4_K_M",
+    "path": "models/qwen2.5-0.5b-instruct-q4_k_m.gguf",
+    "sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+    "license": "Apache-2.0",
+    "distribution": "separate artifact, not included in Brain wheel"
+  }
+}

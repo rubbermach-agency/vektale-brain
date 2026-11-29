@@ -1,0 +1,5 @@
+# VEKTALE Brain public-preview notices
+
+Copyright 2026 Rubbermach Research. The Apache-2.0 grant is limited to first-party Brain SDK/runtime code and INKScript implementation as specified in `LICENSE_SCOPE.md`. This is not a repository-wide or third-party grant.
+
+The distribution also contains assets and declares optional dependencies with their own licenses. Preserve the upstream licenses and attributions in the release's `THIRD_PARTY_NOTICES.md`. No upstream model weights, native runtime, FFmpeg, operating-system voices, or recorded media are included in the wheel.

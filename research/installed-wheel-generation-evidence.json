@@ -1,0 +1,58 @@
+{
+  "verification": "Fresh virtual environment outside the development repository using the reviewed wheel. CLI generated and ffprobe-verified a local MP4. SDK generation did not finish within the 2400-second harness limit. The installed SDK and authenticated localhost API identities were verified independently; API generation was not reached.",
+  "wheel": {
+    "filename": "vektale_brain-1.0.0-py3-none-any.whl",
+    "sha256": "ec77c33686c92c31431d89ac85168c814fd33ab51af463679be869109e667307"
+  },
+  "identity": {
+    "name": "VEKTALE Brain",
+    "version": "1.0",
+    "generation": "VEKTALE I",
+    "developer": "Rubbermach Research",
+    "company": "Rubbermach",
+    "parent_company": "RUBBER",
+    "language_foundation": "Feather",
+    "intelligence_foundation": "Feather",
+    "architecture": "Feather language foundation integrated with Rubbermach specialist visual, animation, and audiovisual intelligence",
+    "specialization": "Local AI video generation, visual reasoning, animation, and audiovisual composition",
+    "motto": "ALLOW THE MACHINE DO THE WORK."
+  },
+  "identity_surfaces": {
+    "cli": "PASS",
+    "sdk": "PASS",
+    "authenticated_api": "PASS"
+  },
+  "surfaces": {
+    "cli": {
+      "status": "PASS",
+      "videos": [
+        {
+          "sha256": "5d6a621a53ce1f0ffd5ebfff9f9e4a27dc809f874f2413b24b7f5ed4b169a315",
+          "bytes": 514030,
+          "duration_seconds": 4.0,
+          "container": "mov,mp4,m4a,3gp,3g2,mj2",
+          "video": {
+            "codec_name": "h264",
+            "width": 1280,
+            "height": 720,
+            "r_frame_rate": "24/1"
+          },
+          "audio": {
+            "codec_name": "aac",
+            "sample_rate": "44100",
+            "channels": 2
+          }
+        }
+      ]
+    },
+    "sdk": {
+      "status": "TIMED_OUT",
+      "note": "The final-wheel SDK invocation remained in local Feather inference without producing an artifact until the 2400-second harness timeout. The wheel was installed in the fresh external virtual environment. Local Ollama reported feather-0.5b at 100% CPU. No SDK video is claimed."
+    },
+    "api": {
+      "status": "NOT_RUN",
+      "note": "The sequential acceptance harness timed out during the preceding SDK generation before it reached API generation. Authenticated API identity was verified separately; generation is not claimed."
+    }
+  },
+  "privacy": "Only file hashes and codec/container metadata are recorded here. Generated audio/video, local paths, prompts, server token, and job IDs are excluded."
+}

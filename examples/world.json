@@ -1,0 +1,13 @@
+{
+  "family": "urban",
+  "seed": 17,
+  "palette": ["#18243B", "#455B75", "#F5C96A"],
+  "density": 0.8,
+  "layers": [
+    {"id": "sky", "depth": 0, "parallax": 0.04, "elements": ["moon", "stars"]},
+    {"id": "skyline", "depth": 1, "parallax": 0.25, "elements": ["buildings"]},
+    {"id": "street", "depth": 2, "parallax": 1.0, "elements": ["road", "lights"]}
+  ],
+  "scene_output": "generate_environment('urban', seed=17)['scene']",
+  "asset_registry": []
+}
